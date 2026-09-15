@@ -3,7 +3,7 @@
  * Optimized settings to reduce forced reflows and improve animation performance
  */
 
-import type { Transition, Variant } from "framer-motion";
+import type { Transition } from "framer-motion";
 
 /**
  * Optimized transition settings
@@ -12,7 +12,7 @@ import type { Transition, Variant } from "framer-motion";
  */
 export const optimizedTransition: Transition = {
     type: "tween",
-    duration: 0.3,
+    duration: 0.2,
     ease: "easeOut",
 };
 
@@ -21,7 +21,7 @@ export const optimizedTransition: Transition = {
  */
 export const fastTransition: Transition = {
     type: "tween",
-    duration: 0.2,
+    duration: 0.15,
     ease: "easeInOut",
 };
 
@@ -52,7 +52,7 @@ export const fadeInVariants = {
  * Uses transform (GPU-accelerated, no reflow)
  */
 export const slideUpVariants = {
-    hidden: { opacity: 0, y: 20 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
         opacity: 1,
         y: 0,
@@ -64,7 +64,7 @@ export const slideUpVariants = {
  * Slide-in from left
  */
 export const slideInLeftVariants = {
-    hidden: { opacity: 0, x: -20 },
+    hidden: { opacity: 0, x: -12 },
     visible: {
         opacity: 1,
         x: 0,
@@ -76,7 +76,7 @@ export const slideInLeftVariants = {
  * Slide-in from right
  */
 export const slideInRightVariants = {
-    hidden: { opacity: 0, x: 20 },
+    hidden: { opacity: 0, x: 12 },
     visible: {
         opacity: 1,
         x: 0,
@@ -105,8 +105,8 @@ export const staggerContainerVariants = {
     visible: {
         opacity: 1,
         transition: {
-            staggerChildren: 0.1,
-            delayChildren: 0.1,
+            staggerChildren: 0.04,
+            delayChildren: 0,
         },
     },
 };
@@ -117,8 +117,8 @@ export const staggerContainerVariants = {
  */
 export const viewportConfig = {
     once: true, // Animate only once (performance)
-    amount: 0.3, // Trigger when 30% visible
-    margin: "0px 0px -100px 0px", // Trigger slightly before element is visible
+    amount: 0.2, // Trigger when 20% visible
+    margin: "0px 0px -40px 0px", // Trigger shortly before the element is visible
 };
 
 /**

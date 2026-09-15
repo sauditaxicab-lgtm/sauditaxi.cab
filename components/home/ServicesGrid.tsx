@@ -4,6 +4,7 @@ import { motion, useMotionValue, useAnimationFrame } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useState, useRef, useEffect } from "react";
+import { usePrefersReducedMotion } from "@/lib/motion-config";
 
 // Service Data with allocated images
 // Service Data with allocated images
@@ -59,6 +60,7 @@ export function ServicesGrid() {
     const containerRef = useRef<HTMLDivElement>(null);
     const [contentWidth, setContentWidth] = useState(0);
     const x = useMotionValue(0);
+    const prefersReducedMotion = usePrefersReducedMotion();
 
     // State to control animation
     const [isDragging, setIsDragging] = useState(false);
@@ -74,10 +76,9 @@ export function ServicesGrid() {
 
     // Animation Loop
     useAnimationFrame((time, delta) => {
-        if (!isDragging && !isHovering && contentWidth > 0) {
-            // Move left by 'speed' pixels per millisecond approximation (delta is tricky, using fixed step is smoother for marquees usually)
-            // But delta helps with frame rate independence.
-            const moveBy = (delta / 1000) * 100; // Speed: 100px per second. Adjust '100' to change speed.
+        if (!prefersReducedMotion && !isDragging && !isHovering && contentWidth > 0) {
+            // Move left by a gentler speed for a calmer homepage experience.
+            const moveBy = (delta / 1000) * 60;
 
             let newX = x.get() - moveBy;
 
@@ -148,7 +149,7 @@ export function ServicesGrid() {
                                 {/* Content Container */}
                                 <div className="absolute inset-x-0 bottom-0 p-8 flex flex-col justify-end h-full">
                                     <motion.div
-                                        className="transform translate-y-0 group-hover:-translate-y-2 transition-transform duration-500"
+                                        className="transform translate-y-0 group-hover:-translate-y-1 transition-transform duration-300"
                                     >
                                         <h3 className="text-2xl font-serif font-semibold text-white mb-2 group-hover:text-luxury-gold transition-colors duration-300">
                                             {service.title}

@@ -39,9 +39,9 @@ export function HeroSection() {
                     {/* Left Section: Heading & Content */}
                     <div className="text-center lg:text-left flex flex-col items-center lg:items-start max-w-2xl">
                         <motion.div
-                            initial={{ opacity: 0, x: -30 }}
+                            initial={{ opacity: 0, x: -12 }}
                             animate={{ opacity: 1, x: 0 }}
-                            transition={{ duration: 0.8 }}
+                            transition={{ duration: 0.45, ease: "easeOut" }}
                             className="flex flex-col items-center lg:items-start"
                         >
                             <span className="inline-block px-4 py-2 bg-luxury-gold text-black text-[10px] md:text-xs font-black uppercase tracking-[0.3em] rounded-sm mb-8 shadow-2xl shadow-gold/20 transform -rotate-1">
@@ -62,10 +62,7 @@ export function HeroSection() {
                             </p>
 
                             {/* Trust Badge - Enhanced Premium Look */}
-                            <motion.div
-                                initial={{ opacity: 0, scale: 0.9 }}
-                                animate={{ opacity: 1, scale: 1 }}
-                                transition={{ delay: 0.5 }}
+                            <div
                                 className="group relative flex flex-col md:flex-row items-center gap-6 p-1 rounded-3xl bg-gradient-to-r from-luxury-gold/40 via-white/10 to-transparent backdrop-blur-xl border border-white/10 shadow-3xl"
                             >
                                 <div className="bg-black/40 px-6 py-4 rounded-2xl flex flex-col items-center justify-center border border-white/5">
@@ -84,16 +81,16 @@ export function HeroSection() {
                                         Verified Saudi Umrah Taxi Booking
                                     </p>
                                 </div>
-                            </motion.div>
+                            </div>
                         </motion.div>
                     </div>
 
                     {/* Right Section: Widget Container */}
                     <div className="w-full lg:w-auto flex items-center justify-center lg:justify-end xl:pr-10">
                         <motion.div
-                            initial={{ opacity: 0, scale: 0.98, y: 20 }}
+                            initial={{ opacity: 0, scale: 0.99, y: 8 }}
                             animate={{ opacity: 1, scale: 1, y: 0 }}
-                            transition={{ duration: 0.8, delay: 0.2 }}
+                            transition={{ duration: 0.45, delay: 0.1 }}
                             className="w-full max-w-[360px] relative group"
                         >
                             {/* Visual Anchor: Animated Glow behind widget */}
@@ -120,18 +117,15 @@ export function HeroSection() {
                             { icon: Plane, text: "Airport Meet and Greet" },
                             { icon: Clock, text: "On-Time Guarantee" },
                         ].map((item, index) => (
-                            <motion.div
+                            <div
                                 key={index}
-                                initial={{ opacity: 0 }}
-                                animate={{ opacity: 1 }}
-                                transition={{ delay: 0.6 + (index * 0.1) }}
                                 className="flex items-center justify-center gap-2 text-white/70 hover:text-white transition-colors cursor-default"
                             >
                                 <item.icon className="text-luxury-gold/80 w-4 h-4" />
                                 <span className="text-[10px] md:text-xs font-semibold uppercase tracking-widest">
                                     {item.text}
                                 </span>
-                            </motion.div>
+                            </div>
                         ))}
                     </div>
                 </div>

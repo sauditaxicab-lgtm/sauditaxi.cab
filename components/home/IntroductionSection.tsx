@@ -20,23 +20,23 @@ export function IntroductionSection() {
                     <div className="w-full lg:w-1/2 space-y-12">
                         <div className="space-y-8">
                             <motion.div
-                                initial={{ opacity: 0, x: -20 }}
+                                initial={{ opacity: 0, x: -8 }}
                                 whileInView={{ opacity: 1, x: 0 }}
-                                viewport={{ once: true }}
+                                viewport={{ once: true, amount: 0.4 }}
+                                transition={{ duration: 0.35 }}
                                 className="inline-flex items-center gap-3 px-5 py-2 rounded-full bg-white shadow-xl shadow-black/5 border border-zinc-100"
                             >
                                 <span className="flex h-3 w-3 relative">
-                                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-luxury-gold opacity-75"></span>
                                     <span className="relative inline-flex rounded-full h-3 w-3 bg-luxury-gold"></span>
                                 </span>
                                 <span className="text-[10px] uppercase font-black tracking-[0.25em] text-zinc-900 font-sans">Premium Umrah Transport Makkah</span>
                             </motion.div>
 
                             <motion.h2
-                                initial={{ opacity: 0, y: 30 }}
+                                initial={{ opacity: 0, y: 12 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true }}
-                                transition={{ duration: 0.8 }}
+                                viewport={{ once: true, amount: 0.4 }}
+                                transition={{ duration: 0.4 }}
                                 className="font-serif font-thin text-black leading-[48px] tracking-tighter text-[36px] uppercase"
                             >
                                 Professional <span className="text-luxury-gold italic">Umrah Taxi Service</span> <br />
@@ -44,10 +44,10 @@ export function IntroductionSection() {
                             </motion.h2>
 
                             <motion.div
-                                initial={{ opacity: 0, y: 30 }}
+                                initial={{ opacity: 0, y: 12 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true }}
-                                transition={{ duration: 0.8, delay: 0.2 }}
+                                viewport={{ once: true, amount: 0.4 }}
+                                transition={{ duration: 0.35, delay: 0.08 }}
                                 className="text-[rgb(31,33,43)] text-[16px] leading-[24px] max-w-2xl font-normal"
                             >
                                 Experience seamless spiritual journeys with our specialized <Link href="/services/umrah-transfers" className="text-luxury-gold font-bold decoration-luxury-gold/30 underline decoration-2 underline-offset-4 hover:decoration-luxury-gold transition-colors">Umrah transport Makkah</Link> solutions. From <Link href="/jeddah/airport-taxi" className="text-luxury-gold font-bold decoration-luxury-gold/30 underline decoration-2 underline-offset-4 hover:decoration-luxury-gold transition-colors">taxi Jeddah to Makkah</Link> for <strong>KAIA Terminal 1</strong> arrivals to high-speed <Link href="/services/umrah-transfers" className="text-luxury-gold font-bold decoration-luxury-gold/30 underline decoration-2 underline-offset-4 hover:decoration-luxury-gold transition-colors">Makkah to Madinah taxi</Link> transfers near the <strong>Prophet's Mosque</strong>, <Link href="/" className="text-luxury-gold font-bold decoration-luxury-gold/30 underline decoration-2 underline-offset-4 hover:decoration-luxury-gold hover:text-luxury-gold-dark transition-colors">Saudi Taxi</Link> provides the reliability you deserve.
@@ -64,7 +64,8 @@ export function IntroductionSection() {
                             ].map((item, idx) => (
                                 <motion.div
                                     key={idx}
-                                    whileHover={{ y: -8, scale: 1.02 }}
+                                    whileHover={{ y: -3, scale: 1.01 }}
+                                    transition={{ duration: 0.18 }}
                                     className="p-6 rounded-[2rem] bg-white border border-zinc-100 shadow-xl shadow-black/[0.03] group transition-all"
                                 >
                                     <div className="flex justify-between items-start mb-4 font-sans">
@@ -83,10 +84,11 @@ export function IntroductionSection() {
                     {/* Right: Visual Experience */}
                     <div className="w-full lg:w-1/2 relative">
                         <motion.div
-                            initial={{ opacity: 0, scale: 0.9 }}
+                            initial={{ opacity: 0, scale: 0.98 }}
                             whileInView={{ opacity: 1, scale: 1 }}
-                            viewport={{ once: true }}
-                            className="relative rounded-[3rem] overflow-hidden shadow-[0_40px_100px_rgba(0,0,0,0.1)] border-[12px] border-white"
+                            viewport={{ once: true, amount: 0.45 }}
+                            transition={{ duration: 0.35 }}
+                            className="relative rounded-[3rem] overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.08)] border-[12px] border-white"
                         >
                             <div className="aspect-[4/5] relative">
                                 <Image

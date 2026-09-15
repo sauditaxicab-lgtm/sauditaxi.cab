@@ -155,28 +155,29 @@ export function FourPillars() {
             <div className="container mx-auto px-4 relative z-10">
                 <div className="text-center mb-16 max-w-4xl mx-auto">
                     <motion.span
-                        initial={{ opacity: 0, y: 10 }}
+                        initial={{ opacity: 0, y: 6 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
+                        viewport={{ once: true, amount: 0.5 }}
+                        transition={{ duration: 0.25 }}
                         className="text-luxury-gold uppercase tracking-[0.3em] text-[10px] font-bold block mb-4 border-b border-luxury-gold/20 pb-2 w-fit mx-auto"
                     >
                         The Pillar of Excellence
                     </motion.span>
                     <motion.h2
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: 0.1 }}
+                        viewport={{ once: true, amount: 0.5 }}
+                        transition={{ delay: 0.05, duration: 0.3 }}
                         className="text-[36px] font-serif text-white mb-6 leading-[48px] font-thin"
                     >
                         Why Pilgrims Trust <br />
                         <span className="text-luxury-gold">Saudi Taxi Transport?</span>
                     </motion.h2>
                     <motion.p
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: 0.2 }}
+                        viewport={{ once: true, amount: 0.5 }}
+                        transition={{ delay: 0.08, duration: 0.3 }}
                         className="text-white/50 max-w-2xl mx-auto font-normal leading-[24px] text-[16px] uppercase tracking-wider"
                     >
                         A service built on absolute punctuality, verified safety, and spiritual accountability.
@@ -192,11 +193,11 @@ export function FourPillars() {
                         return (
                             <motion.div
                                 key={index}
-                                initial={{ opacity: 0, scale: 0.95 }}
+                                initial={{ opacity: 0, scale: 0.98 }}
                                 whileInView={{ opacity: 1, scale: 1 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: index * 0.1, duration: 0.6 }}
-                                className={`min-w-[85vw] md:min-w-[45vw] lg:min-w-0 snap-center relative transition-all duration-500 group rounded-3xl p-1 ${isFeatured ? 'lg:col-span-1 border-2 border-luxury-gold/30' : ''}`}
+                                viewport={{ once: true, amount: 0.35 }}
+                                transition={{ delay: index * 0.05, duration: 0.28 }}
+                                className={`min-w-[85vw] md:min-w-[45vw] lg:min-w-0 snap-center relative transition-all duration-300 group rounded-3xl p-1 ${isFeatured ? 'lg:col-span-1 border-2 border-luxury-gold/30' : ''}`}
                             >
                                 {isFeatured && (
                                     <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-luxury-gold text-black text-[9px] font-black px-3 py-1 rounded-full uppercase tracking-widest z-30 shadow-xl">
@@ -204,9 +205,9 @@ export function FourPillars() {
                                     </div>
                                 )}
 
-                                <div className={`h-full flex flex-col p-8 md:p-10 rounded-[2rem] transition-all duration-500 border border-white/5 
+                                <div className={`h-full flex flex-col p-8 md:p-10 rounded-[2rem] transition-all duration-300 border border-white/5
                                     ${isFeatured ? 'bg-gradient-to-br from-luxury-gold/10 via-white/5 to-transparent' : 'bg-white/5'} 
-                                    hover:bg-white/[0.08] hover:border-luxury-gold/30 hover:-translate-y-2`}>
+                                    hover:bg-white/[0.06] hover:border-luxury-gold/20 hover:-translate-y-1`}>
 
                                     {/* Icon Pedestal */}
                                     <div className="relative mb-8 w-20 h-20 mx-auto flex items-center justify-center">
@@ -236,9 +237,10 @@ export function FourPillars() {
 
                 {/* Professional Conclusion Quote */}
                 <motion.div
-                    initial={{ opacity: 0, y: 20 }}
+                    initial={{ opacity: 0, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
+                    viewport={{ once: true, amount: 0.5 }}
+                    transition={{ duration: 0.3 }}
                     className="mt-20 relative px-8 py-10 md:py-12 bg-white/[0.02] border border-white/5 rounded-[3rem] max-w-4xl mx-auto overflow-hidden text-center group"
                 >
                     {/* Background Detail */}

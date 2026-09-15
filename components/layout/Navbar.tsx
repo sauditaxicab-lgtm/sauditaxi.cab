@@ -158,8 +158,12 @@ export function Navbar() {
 
                     <div className="h-6 w-[1px] bg-white/10 mx-4 hidden lg:block"></div>
 
-                    <Link href="/booking" className="hidden lg:block">
-                        <Button variant="gold" size="sm" className="bg-luxury-gold text-black hover:bg-white hover:text-luxury-black font-bold rounded-sm px-6">
+                    <Link href="/booking" className="hidden lg:block self-center">
+                        <Button
+                            variant="gold"
+                            size="sm"
+                            className="h-10 px-5 text-[10px] uppercase tracking-[0.22em] leading-none bg-luxury-gold text-black hover:bg-white hover:text-luxury-black font-black rounded-md shadow-none"
+                        >
                             Book Now
                         </Button>
                     </Link>
@@ -304,7 +308,7 @@ export function Navbar() {
                                             <Button
                                                 variant="gold"
                                                 size="lg"
-                                                className="w-full bg-luxury-gold text-black hover:bg-white hover:text-luxury-black font-bold text-base rounded-sm py-6 shadow-xl active:scale-95 transition-all"
+                                                className="w-full h-11 bg-luxury-gold text-black hover:bg-white hover:text-luxury-black font-black text-[11px] uppercase tracking-[0.2em] rounded-md shadow-xl active:scale-95 transition-all"
                                                 onClick={() => setMobileMenuOpen(false)}
                                             >
                                                 Book Now
@@ -326,7 +330,7 @@ export function Navbar() {
                         <Button
                             variant="gold"
                             size="lg"
-                            className="w-full bg-luxury-gold text-black hover:scale-[1.02] active:scale-95 transition-all font-bold text-base shadow-xl rounded-sm h-12"
+                            className="w-full h-11 bg-luxury-gold text-black hover:scale-[1.01] active:scale-95 transition-all font-black text-[11px] uppercase tracking-[0.2em] shadow-xl rounded-md"
                         >
                             Book Now
                         </Button>
