@@ -36,7 +36,8 @@ export async function updateSession(request: NextRequest) {
         } = await supabase.auth.getUser()
 
         // Allow access to login page even if not logged in
-        if (request.nextUrl.pathname === '/admin/login') {
+        // trailingSlash is enabled, so the path may arrive as /admin/login/
+        if (request.nextUrl.pathname.replace(/\/+$/, '') === '/admin/login') {
             // If already logged in, redirect to dashboard
             if (user) {
                 return NextResponse.redirect(new URL('/admin', request.url));
