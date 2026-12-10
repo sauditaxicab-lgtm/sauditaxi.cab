@@ -1,15 +1,17 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { toast } from 'sonner';
-import { Mail, Printer, Link2, Copy, Users, Truck, FileText, Trash2, Loader2, Send } from 'lucide-react';
+import { Mail, Printer, Link2, Copy, Users, Truck, FileText, Trash2, Loader2, Send, Receipt } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import {
     type AdminBooking, type DocKind, WHATSAPP_TEMPLATES, b2bMessage, clientDetailsMessage, driverMessage,
     docUrl, driverUrl, waLink, phoneDigits, bookingTotals,
 } from '@/lib/booking-admin';
 import { sendDocumentEmail, logBookingActivity, deleteBooking } from '@/actions/admin-bookings';
+import { invoiceFromBooking } from '@/actions/invoices';
 
 const DOCS: { key: DocKind; label: string }[] = [
     { key: 'quotation', label: 'Quotation' },
@@ -60,6 +62,14 @@ export default function BookingActionsPanel({ booking: b, disabled }: { booking:
         if (!res.success) return toast.error(res.error);
         toast.success(`${DOCS.find((d) => d.key === doc)!.label} emailed`);
         router.refresh();
+    };
+
+    const createInvoice = async () => {
+        setBusy('invoice');
+        const res = await invoiceFromBooking(b.id);
+        setBusy(null);
+        if (!res.success) return toast.error(res.error);
+        router.push(`/admin/invoices/${res.id}`);
     };
 
     const remove = async () => {
@@ -118,6 +128,16 @@ export default function BookingActionsPanel({ booking: b, disabled }: { booking:
                     {busy === 'email' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Mail className="w-4 h-4" />} Email {DOCS.find((d) => d.key === doc)!.label}
                 </button>
                 {!b.email && <p className="text-xs text-gray-500">Add the customer email to send by email.</p>}
+                <div className="border-t border-gray-100 pt-3">
+                    {b.invoice_id ? (
+                        <Link href={`/admin/invoices/${b.invoice_id}`} className={outline}><Receipt className="w-4 h-4" /> Open Numbered Invoice</Link>
+                    ) : (
+                        <button disabled={!hasPrice || busy === 'invoice'} onClick={createInvoice} className={outline}>
+                            {busy === 'invoice' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Receipt className="w-4 h-4" />} Create Numbered Invoice
+                        </button>
+                    )}
+                    <p className="text-[11px] text-gray-400 mt-1.5">Numbered invoice (INV-…) with payment tracking and receipts.</p>
+                </div>
             </Panel>
 
             <Panel title="Driver">

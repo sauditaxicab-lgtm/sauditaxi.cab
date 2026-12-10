@@ -57,6 +57,8 @@ export interface AdminBooking {
     quote_response: string | null;
     token: string | null;
     driver_token: string | null;
+    /** Numbered invoice this booking is billed on (supabase/invoices.sql). */
+    invoice_id?: string | null;
 }
 
 export interface Driver { id: string; name: string; phone: string | null; vehicle: string | null; plate: string | null; active: boolean }

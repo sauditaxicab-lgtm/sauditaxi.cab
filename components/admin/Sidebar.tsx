@@ -2,12 +2,15 @@
 
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { LayoutDashboard, Car, MessageSquare, FileText, LogOut, ExternalLink, X, Truck } from 'lucide-react';
+import { LayoutDashboard, Car, MessageSquare, FileText, LogOut, ExternalLink, X, Truck, Receipt, Building2, BarChart3 } from 'lucide-react';
 import { createClient } from '@/utils/supabase/client';
 
 const navigation = [
     { name: 'Dashboard', href: '/admin', icon: LayoutDashboard },
     { name: 'Bookings', href: '/admin/bookings', icon: Car },
+    { name: 'Invoices', href: '/admin/invoices', icon: Receipt },
+    { name: 'Companies', href: '/admin/companies', icon: Building2 },
+    { name: 'Reports', href: '/admin/reports', icon: BarChart3 },
     { name: 'Drivers', href: '/admin/drivers', icon: Truck },
     { name: 'Messages', href: '/admin/messages', icon: MessageSquare },
     { name: 'Blog', href: '/admin/blog', icon: FileText },

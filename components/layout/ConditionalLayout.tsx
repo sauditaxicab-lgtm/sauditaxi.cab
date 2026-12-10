@@ -10,7 +10,7 @@ export function ConditionalLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isAdmin = pathname?.startsWith('/admin');
   const isLandingPage = pathname?.startsWith('/lp');
-  const isDocument = pathname?.startsWith('/trip/') || pathname?.startsWith('/driver/');
+  const isDocument = pathname?.startsWith('/trip/') || pathname?.startsWith('/driver/') || pathname?.startsWith('/invoice/');
 
   if (isAdmin || isLandingPage || isDocument) {
     return <>{children}</>;
