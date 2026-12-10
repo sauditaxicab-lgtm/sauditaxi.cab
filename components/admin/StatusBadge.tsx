@@ -1,16 +1,16 @@
-const STYLES: Record<string, string> = {
-    confirmed: 'bg-green-100 text-green-800',
-    cancelled: 'bg-red-100 text-red-800',
-    pending: 'bg-yellow-100 text-yellow-800',
+import { BOOKING_STATUSES } from '@/lib/booking-admin';
+
+const EXTRA: Record<string, string> = {
     new: 'bg-blue-100 text-blue-800',
     read: 'bg-gray-100 text-gray-600',
 };
 
 export default function StatusBadge({ status }: { status?: string | null }) {
     const value = status || 'pending';
+    const known = BOOKING_STATUSES.find((s) => s.value === value);
     return (
-        <span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold uppercase tracking-wide ${STYLES[value] || STYLES.pending}`}>
-            {value}
+        <span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold uppercase tracking-wide whitespace-nowrap ${known?.cls || EXTRA[value] || 'bg-gray-100 text-gray-700'}`}>
+            {known?.label || value}
         </span>
     );
 }

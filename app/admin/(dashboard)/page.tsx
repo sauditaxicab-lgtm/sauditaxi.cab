@@ -54,7 +54,7 @@ export default async function AdminDashboard() {
                     </div>
                     <div className="divide-y divide-gray-100">
                         {(recentBookings.data || []).map((b) => (
-                            <Link key={b.id} href="/admin/bookings" className="p-4 flex items-center justify-between gap-3 hover:bg-gray-50">
+                            <Link key={b.id} href={`/admin/bookings/${b.id}`} className="p-4 flex items-center justify-between gap-3 hover:bg-gray-50">
                                 <div className="min-w-0">
                                     <div className="font-medium text-gray-900 text-sm truncate">{b.pickup_location} → {b.destination}</div>
                                     <div className="text-xs text-gray-500">{formatDateTime(b.created_at)} · {b.vehicle}</div>

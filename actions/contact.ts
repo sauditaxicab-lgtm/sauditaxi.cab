@@ -5,6 +5,7 @@ import { supabase } from '@/lib/supabase';
 import type { ContactFormData, ContactSubmissionResult } from '@/types/contact';
 import { ZodError } from 'zod';
 import { sendEmail } from '@/lib/email';
+import { escapeHtml } from '@/lib/booking-admin';
 
 /**
  * Submits the contact form.
@@ -38,11 +39,11 @@ export async function submitContactForm(
       subject: `New Contact Message: ${validatedData.subject}`,
       html: `
         <h1>New Contact Message</h1>
-        <p><strong>Name:</strong> ${validatedData.name}</p>
-        <p><strong>Email:</strong> ${validatedData.email}</p>
-        <p><strong>Subject:</strong> ${validatedData.subject}</p>
+        <p><strong>Name:</strong> ${escapeHtml(validatedData.name)}</p>
+        <p><strong>Email:</strong> ${escapeHtml(validatedData.email)}</p>
+        <p><strong>Subject:</strong> ${escapeHtml(validatedData.subject)}</p>
         <p><strong>Message:</strong></p>
-        <p>${validatedData.message}</p>
+        <p style="white-space:pre-wrap">${escapeHtml(validatedData.message)}</p>
       `,
       replyTo: validatedData.email,
     });

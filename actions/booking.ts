@@ -5,6 +5,7 @@ import { supabase } from '@/lib/supabase';
 import type { BookingFormData, BookingSubmissionResult } from '@/types/booking';
 import { ZodError } from 'zod';
 import { sendEmail } from '@/lib/email';
+import { escapeHtml } from '@/lib/booking-admin';
 
 /**
  * Submits the booking form.
@@ -15,7 +16,6 @@ export async function submitBookingForm(
   formData: BookingFormData
 ): Promise<BookingSubmissionResult> {
   try {
-    console.log('Booking form submission (No Database):', formData);
 
     // 1. Validate phone
     if (!formData.phone || formData.phone.trim() === '' || formData.phone === '+' || formData.phone.length < 6) {
@@ -24,14 +24,16 @@ export async function submitBookingForm(
 
     // 2. Normalize phone to E.164 format
     const normalizedPhone = normalizePhoneNumber(formData.phone);
-    console.log('Phone normalized:', formData.phone, '→', normalizedPhone);
 
     // Helper to extract destination string
     let destinationStr = '';
+    let returnTrip: { date: string; time: string } | null = null;
     if (Array.isArray(formData.destinations)) {
       destinationStr = formData.destinations.join(' -> ');
     } else if (typeof formData.destinations === 'object' && formData.destinations !== null) {
-      destinationStr = 'Return Trip';
+      const rt = formData.destinations;
+      destinationStr = rt.outbound?.destinations?.length ? rt.outbound.destinations.join(' -> ') : 'Return Trip';
+      returnTrip = { date: rt.return?.date || '', time: rt.return?.time || '' };
     }
 
     // Insert into Supabase
@@ -46,11 +48,16 @@ export async function submitBookingForm(
       status: 'pending'
     };
     // Extra details for the admin panel. These columns are added by
-    // supabase/admin_booking_columns.sql; until that runs, fall back to the base row
+    // supabase/booking_admin.sql; until that runs, fall back to the base row
     // so a booking is never lost.
     const extraRow = {
       name: formData.name || null,
+      email: formData.email || null,
       time: formData.time || null,
+      round_trip: !!returnTrip,
+      return_date: returnTrip?.date || null,
+      return_time: returnTrip?.time || null,
+      trip_type: formData.flightNumber ? 'airport' : 'point_to_point',
       flight_number: formData.flightNumber || null,
       service_type: formData.serviceType || null,
       notes: formData.driverInstructions || null,
@@ -70,19 +77,19 @@ export async function submitBookingForm(
       subject: `New Booking Request: ${formData.pickupLocation} to ${destinationStr}`,
       html: `
         <h1>New Booking Request</h1>
-        <p><strong>Vehicle:</strong> ${formData.vehicle || formData.vehicleName || formData.vehicleType || 'Any'}</p>
-        <p><strong>Pickup:</strong> ${formData.pickupLocation}</p>
-        <p><strong>Destination:</strong> ${destinationStr}</p>
-        <p><strong>Date:</strong> ${formData.date}</p>
-        <p><strong>Time:</strong> ${formData.time || 'Not specified'}</p>
-        <p><strong>Passengers:</strong> ${formData.passengers}</p>
-        <p><strong>Luggage:</strong> ${formData.luggage}</p>
-        <p><strong>Phone:</strong> ${normalizedPhone}</p>
-        <p><strong>Name:</strong> ${formData.name || 'WhatsApp User'}</p>
+        <p><strong>Vehicle:</strong> ${escapeHtml(formData.vehicle || formData.vehicleName || formData.vehicleType || 'Any')}</p>
+        <p><strong>Pickup:</strong> ${escapeHtml(formData.pickupLocation)}</p>
+        <p><strong>Destination:</strong> ${escapeHtml(destinationStr)}</p>
+        <p><strong>Date:</strong> ${escapeHtml(formData.date)}</p>
+        <p><strong>Time:</strong> ${escapeHtml(formData.time || 'Not specified')}</p>
+        <p><strong>Passengers:</strong> ${escapeHtml(formData.passengers)}</p>
+        <p><strong>Luggage:</strong> ${escapeHtml(formData.luggage)}</p>
+        <p><strong>Phone:</strong> ${escapeHtml(normalizedPhone)}</p>
+        <p><strong>Name:</strong> ${escapeHtml(formData.name || 'WhatsApp User')}</p>
         <h2>Other Details</h2>
-        <p><strong>Service Type:</strong> ${formData.serviceType || 'Standard'}</p>
-        <p><strong>Flight Number:</strong> ${formData.flightNumber || 'N/A'}</p>
-        <p><strong>Instructions:</strong> ${formData.driverInstructions || 'N/A'}</p>
+        <p><strong>Service Type:</strong> ${escapeHtml(formData.serviceType || 'Standard')}</p>
+        <p><strong>Flight Number:</strong> ${escapeHtml(formData.flightNumber || 'N/A')}</p>
+        <p><strong>Instructions:</strong> ${escapeHtml(formData.driverInstructions || 'N/A')}</p>
       `,
     });
 
