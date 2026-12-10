@@ -19,7 +19,7 @@ function Field({ label, children, className = '' }: { label: string; children: R
     );
 }
 
-export type PickableBooking = Pick<AdminBooking, 'id' | 'name' | 'phone' | 'date' | 'time' | 'pickup_location' | 'destination' | 'vehicle' | 'quote_total' | 'add_vat' | 'deposit_paid' | 'trip_cost' | 'currency' | 'status'>;
+export type PickableBooking = Pick<AdminBooking, 'id' | 'name' | 'phone' | 'email' | 'date' | 'time' | 'pickup_location' | 'destination' | 'vehicle' | 'quote_total' | 'add_vat' | 'deposit_paid' | 'trip_cost' | 'currency' | 'status'>;
 
 const bookingLine = (b: PickableBooking): InvoiceItem => ({
     description: `${bookingRef(b)} · ${formatTripDate(b.date, b.time) || 'date TBC'} · ${b.pickup_location || '?'} → ${b.destination || '?'}${b.vehicle ? ` · ${b.vehicle}` : ''}${b.name ? ` · ${b.name}` : ''}`,
@@ -64,8 +64,18 @@ export default function InvoiceForm({ invoiceId, initial, companies, bookings, l
         const lines = list.map(bookingLine);
         // Replace an empty placeholder line, if any.
         const kept = inv.items.filter((i) => i.description || i.unit_price);
-        set('items', [...kept, ...lines]);
-        if (!inv.currency && list[0]?.currency) set('currency', list[0].currency);
+        const first = list[0];
+        setInv((x) => ({
+            ...x,
+            items: [...kept, ...lines],
+            currency: kept.length ? x.currency : first?.currency || x.currency,
+            // Individual customer: pick their details up from the booking.
+            ...(mode === 'person' && first ? {
+                customer_name: x.customer_name || first.name || '',
+                customer_phone: x.customer_phone || first.phone || '',
+                customer_email: x.customer_email || first.email || '',
+            } : {}),
+        }));
         toast.success(`${list.length} booking(s) added`);
     };
 

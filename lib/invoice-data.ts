@@ -2,7 +2,7 @@ import { createClient } from '@/utils/supabase/server';
 import { type Company, type Invoice, type Payment, monthRange } from '@/lib/invoices';
 import type { PickableBooking } from '@/components/admin/invoice/InvoiceForm';
 
-const BOOKING_COLS = 'id, name, phone, date, time, pickup_location, destination, vehicle, quote_total, add_vat, deposit_paid, trip_cost, currency, status, invoice_id';
+const BOOKING_COLS = 'id, name, phone, email, date, time, pickup_location, destination, vehicle, quote_total, add_vat, deposit_paid, trip_cost, currency, status, invoice_id';
 
 /** Companies plus the priced bookings not yet on another invoice. */
 export async function invoiceFormData(invoiceId?: string) {

@@ -144,6 +144,56 @@ export async function invoiceFromBooking(bookingId: string): Promise<Result<{ id
     return res;
 }
 
+/**
+ * One-click flow from a booking: makes (or reuses) its numbered invoice, issues it,
+ * and optionally confirms the booking and emails the invoice to the customer.
+ */
+export async function bookingInvoice(bookingId: string, opts: { confirm?: boolean; email?: boolean; cc?: string } = {}):
+    Promise<Result<{ id: string; token: string; emailed: boolean; emailError?: string }>> {
+    const supabase = await admin();
+    if (!supabase) return { success: false, error: 'Unauthorized' };
+    try {
+        const made = await invoiceFromBooking(bookingId);
+        if (!made.success) return made;
+        const { data: inv } = await supabase.from('invoices').select('id, token, status, invoice_number').eq('id', made.id).single();
+        if (!inv) return { success: false, error: 'Invoice not found' };
+        if (inv.status === 'void') return { success: false, error: 'This booking\'s invoice is void. Open it to restore it.' };
+        if (inv.status === 'draft') {
+            await supabase.from('invoices').update({ status: 'issued', issued_at: new Date().toISOString() }).eq('id', inv.id);
+            await recalc(supabase, inv.id);
+        }
+
+        const { data: b } = await supabase.from('bookings').select('status, activity').eq('id', bookingId).single();
+        const log: string[] = [];
+        const patch: Record<string, unknown> = {};
+        if (opts.confirm && b && ['pending', 'quoted', 'accepted', null, ''].includes(b.status)) {
+            patch.status = 'confirmed';
+            log.push('✅ Booking confirmed');
+        }
+
+        let emailed = false;
+        let emailError: string | undefined;
+        if (opts.email) {
+            const sent = await sendInvoiceEmail(inv.id, opts.cc);
+            emailed = sent.success;
+            if (!sent.success) emailError = sent.error;
+            log.push(sent.success ? `📧 Invoice INV-${inv.invoice_number} emailed` : `❌ Invoice INV-${inv.invoice_number} email FAILED (${sent.error})`);
+        }
+        if (log.length && b) {
+            const now = new Date().toISOString();
+            await supabase.from('bookings').update({
+                ...patch, updated_at: now,
+                activity: [...((b.activity as unknown[]) || []), ...log.map((text) => ({ at: now, text }))],
+            }).eq('id', bookingId);
+        }
+        touch(inv.id);
+        revalidatePath(`/admin/bookings/${bookingId}`);
+        return { success: true, id: String(inv.id), token: String(inv.token), emailed, emailError };
+    } catch (err) {
+        return { success: false, error: errMsg(err) };
+    }
+}
+
 export async function setInvoiceStatus(id: string, action: 'issue' | 'void' | 'draft'): Promise<Result> {
     const supabase = await admin();
     if (!supabase) return { success: false, error: 'Unauthorized' };
