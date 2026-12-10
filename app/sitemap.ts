@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { supabase } from '@/lib/supabase'
+import { GCC_ROUTES } from '@/lib/gcc-routes'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const baseUrl = 'https://sauditaxi.cab'
@@ -39,6 +40,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         '/madinah/airport-taxi',
         '/makkah',
         '/taif',
+        '/riyadh',
         '/makkah-to-madinah-taxi',
         '/jeddah-to-makkah-taxi',
         '/fleet/toyota-camry-4-seater-taxi',
@@ -47,6 +49,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         '/fleet/toyota-hiace-11-seater-taxi',
         '/fleet/hyundai-h1-starex-7-seater-taxi',
         '/fleet/toyota-coaster-17-seater-taxi',
+        ...GCC_ROUTES.map((r) => `/${r.slug}`),
     ]
 
     const staticRoutes: MetadataRoute.Sitemap = routes.map((route) => ({

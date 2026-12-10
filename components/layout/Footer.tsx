@@ -49,7 +49,8 @@ export function Footer() {
                                 { name: "Intercity Taxi", href: "/services/intercity-taxi" },
                                 { name: "Family Travel", href: "/services/family-travel" },
                                 { name: "Ziyarat Tours", href: "/services/ziyarat-tours" },
-                                { name: "VIP Transport", href: "/services/vip-transport" }
+                                { name: "VIP Transport", href: "/services/vip-transport" },
+                                { name: "Riyadh to GCC Taxi", href: "/riyadh" }
                             ].map(service => (
                                 <li key={service.name}>
                                     <Link href={service.href} className="hover:text-white transition-colors block py-1">{service.name}</Link>
