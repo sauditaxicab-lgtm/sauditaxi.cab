@@ -1,10 +1,11 @@
 "use client";
 
-import { Trash2, Check, X } from 'lucide-react';
+import { Trash2, Check, X, RotateCcw, Loader2 } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { createClient } from '@/utils/supabase/client';
 import { useRouter } from 'next/navigation';
+import { toast } from 'sonner';
 
 interface BookingActionsProps {
     id: string;
@@ -12,82 +13,56 @@ interface BookingActionsProps {
 }
 
 export default function BookingActions({ id, currentStatus }: BookingActionsProps) {
-    const [isDeleting, setIsDeleting] = useState(false);
-    const [isUpdating, setIsUpdating] = useState(false);
+    const [busy, setBusy] = useState<string | null>(null);
     const router = useRouter();
-    const supabase = createClient();
 
-    const handleDelete = async () => {
-        if (!confirm('Are you sure you want to delete this booking?')) return;
-
-        setIsDeleting(true);
-        const { error } = await supabase
-            .from('bookings')
-            .delete()
-            .eq('id', id);
-
+    const run = async (key: string, action: () => PromiseLike<{ error: { message: string } | null }>, success: string) => {
+        setBusy(key);
+        const { error } = await action();
+        setBusy(null);
         if (error) {
-            alert('Error deleting booking: ' + error.message);
-        } else {
-            router.refresh();
+            toast.error(`${success.split(' ')[0]} failed: ${error.message}`);
+            return;
         }
-        setIsDeleting(false);
+        toast.success(success);
+        router.refresh();
     };
 
-    const handleStatusUpdate = async (newStatus: string) => {
-        setIsUpdating(true);
-        const { error } = await supabase
-            .from('bookings')
-            .update({ status: newStatus })
-            .eq('id', id);
+    const setStatus = (status: string) =>
+        run(status, () => createClient().from('bookings').update({ status }).eq('id', id), `Booking marked as ${status}`);
 
-        if (error) {
-            alert('Error updating status: ' + error.message);
-        } else {
-            router.refresh();
-        }
-        setIsUpdating(false);
+    const handleDelete = () => {
+        if (!confirm('Delete this booking permanently?')) return;
+        run('delete', () => createClient().from('bookings').delete().eq('id', id), 'Booking deleted');
     };
+
+    const status = currentStatus || 'pending';
+    const icon = (key: string, Icon: typeof Check) =>
+        busy === key ? <Loader2 className="w-4 h-4 animate-spin" /> : <Icon className="w-4 h-4" />;
 
     return (
         <div className="flex items-center justify-end gap-2">
-            {/* Status Toggle Buttons */}
-            {currentStatus !== 'confirmed' && (
-                <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => handleStatusUpdate('confirmed')}
-                    disabled={isUpdating}
-                    className="text-green-600 border-green-200 hover:bg-green-50"
-                    title="Mark as Confirmed"
-                >
-                    <Check className="w-4 h-4" />
+            {status !== 'confirmed' && (
+                <Button size="sm" variant="outline" onClick={() => setStatus('confirmed')} disabled={!!busy}
+                    className="text-green-700 border-green-200 hover:bg-green-50" title="Confirm booking">
+                    {icon('confirmed', Check)}<span className="ml-1 hidden lg:inline">Confirm</span>
                 </Button>
             )}
-
-            {currentStatus !== 'cancelled' && (
-                <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => handleStatusUpdate('cancelled')}
-                    disabled={isUpdating}
-                    className="text-red-600 border-red-200 hover:bg-red-50"
-                    title="Mark as Cancelled"
-                >
-                    <X className="w-4 h-4" />
+            {status !== 'cancelled' && (
+                <Button size="sm" variant="outline" onClick={() => setStatus('cancelled')} disabled={!!busy}
+                    className="text-orange-600 border-orange-200 hover:bg-orange-50" title="Cancel booking">
+                    {icon('cancelled', X)}<span className="ml-1 hidden lg:inline">Cancel</span>
                 </Button>
             )}
-
-            {/* Delete Button */}
-            <Button
-                size="sm"
-                variant="outline"
-                onClick={handleDelete}
-                disabled={isDeleting}
-                className="text-red-600 border-red-200 hover:bg-red-50"
-                title="Delete Booking"
-            >
-                <Trash2 className="w-4 h-4" />
+            {status !== 'pending' && (
+                <Button size="sm" variant="outline" onClick={() => setStatus('pending')} disabled={!!busy}
+                    className="text-gray-600 border-gray-200 hover:bg-gray-50" title="Move back to pending">
+                    {icon('pending', RotateCcw)}
+                </Button>
+            )}
+            <Button size="sm" variant="outline" onClick={handleDelete} disabled={!!busy}
+                className="text-red-600 border-red-200 hover:bg-red-50" title="Delete booking">
+                {icon('delete', Trash2)}
             </Button>
         </div>
     );

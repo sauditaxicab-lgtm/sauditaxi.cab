@@ -1,22 +1,34 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { createClient } from '@/utils/supabase/client';
 import { toast } from 'sonner';
 import { useRouter } from 'next/navigation';
 
 export default function NotificationListener() {
     const router = useRouter();
-    const supabase = createClient();
+    // One client per mount, otherwise the realtime channel re-subscribes on every render.
+    const [supabase] = useState(() => createClient());
 
-    // Sound effect URL (Simple ding)
+    // Two-tone chime generated in the browser (an external sound file is blocked by the CSP media-src rule).
     const playNotificationSound = () => {
         try {
-            const audio = new Audio('https://assets.mixkit.co/active_storage/sfx/2869/2869-preview.mp3');
-            audio.volume = 0.5;
-            audio.play().catch(e => console.log('Audio play failed', e));
-        } catch (e) {
-            console.error('Sound error', e);
+            const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+            const ctx = new Ctx();
+            [880, 1320].forEach((freq, i) => {
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                const start = ctx.currentTime + i * 0.18;
+                osc.frequency.value = freq;
+                gain.gain.setValueAtTime(0.25, start);
+                gain.gain.exponentialRampToValueAtTime(0.001, start + 0.35);
+                osc.connect(gain).connect(ctx.destination);
+                osc.start(start);
+                osc.stop(start + 0.35);
+            });
+            setTimeout(() => ctx.close(), 1000);
+        } catch {
+            // Browsers may block audio until the admin has interacted with the page.
         }
     };
 
@@ -32,7 +44,7 @@ export default function NotificationListener() {
                     table: 'bookings'
                 },
                 (payload) => {
-                    console.log('New booking!', payload);
+                    
                     playNotificationSound();
                     toast.success('🚗 New Booking Received!', {
                         description: `From: ${payload.new.pickup_location} | To: ${payload.new.destination}`,
@@ -53,7 +65,7 @@ export default function NotificationListener() {
                     table: 'contact_submissions'
                 },
                 (payload) => {
-                    console.log('New message!', payload);
+                    
                     playNotificationSound();
                     toast.success('💬 New Message Received!', {
                         description: `From: ${payload.new.name} | Subject: ${payload.new.subject}`,

@@ -1,132 +1,94 @@
 import { createClient } from '@/utils/supabase/server';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { MessageSquare, Car, FileText, ArrowUpRight, ArrowRight } from 'lucide-react';
-import { redirect } from 'next/navigation';
+import { MessageSquare, Car, FileText, ArrowRight, Clock, PenSquare, Inbox } from 'lucide-react';
 import Link from 'next/link';
+import StatusBadge, { formatDateTime } from '@/components/admin/StatusBadge';
 
 export const revalidate = 0;
 
 export default async function AdminDashboard() {
     const supabase = await createClient();
 
-    // Check Auth
-    const { data: { user } } = await supabase.auth.getUser();
-    if (!user) {
-        redirect('/admin/login');
-    }
+    const [bookings, pending, messages, unread, posts, recentBookings, recentMessages] = await Promise.all([
+        supabase.from('bookings').select('*', { count: 'exact', head: true }),
+        supabase.from('bookings').select('*', { count: 'exact', head: true }).eq('status', 'pending'),
+        supabase.from('contact_submissions').select('*', { count: 'exact', head: true }),
+        supabase.from('contact_submissions').select('*', { count: 'exact', head: true }).or('status.is.null,status.neq.read'),
+        supabase.from('posts').select('*', { count: 'exact', head: true }),
+        supabase.from('bookings').select('id, pickup_location, destination, vehicle, status, created_at').order('created_at', { ascending: false }).limit(5),
+        supabase.from('contact_submissions').select('id, name, subject, status, created_at').order('created_at', { ascending: false }).limit(5),
+    ]);
 
-    // Fetch Stats
-    const { count: bookingsCount } = await supabase.from('bookings').select('*', { count: 'exact', head: true });
-    const { count: messagesCount } = await supabase.from('contact_submissions').select('*', { count: 'exact', head: true });
-    const { count: postsCount } = await supabase.from('posts').select('*', { count: 'exact', head: true });
-
-    // Fetch Recent Activity
-    const { data: recentBookings } = await supabase.from('bookings').select('*').order('created_at', { ascending: false }).limit(5);
+    const stats = [
+        { label: 'Pending Bookings', value: pending.count ?? 0, sub: `${bookings.count ?? 0} total bookings`, icon: Clock, href: '/admin/bookings', accent: 'border-l-yellow-400 text-yellow-600' },
+        { label: 'Unread Messages', value: unread.count ?? 0, sub: `${messages.count ?? 0} total messages`, icon: MessageSquare, href: '/admin/messages?filter=unread', accent: 'border-l-blue-500 text-blue-600' },
+        { label: 'Blog Posts', value: posts.count ?? 0, sub: 'Manage content', icon: FileText, href: '/admin/blog', accent: 'border-l-purple-500 text-purple-600' },
+    ];
 
     return (
         <div className="space-y-8">
-
-            {/* Header */}
             <div>
-                <h1 className="text-3xl font-serif font-bold text-luxury-black">Dashboard Overview</h1>
-                <p className="text-gray-500 mt-1">Welcome back to your control center.</p>
+                <h1 className="text-2xl md:text-3xl font-serif font-bold text-luxury-black">Dashboard</h1>
+                <p className="text-gray-500 mt-1">What needs your attention today.</p>
             </div>
 
-            {/* Metrics Grid */}
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                <Card className="border-l-4 border-l-luxury-gold shadow-sm hover:shadow-md transition-shadow">
-                    <CardHeader className="flex flex-row items-center justify-between pb-2">
-                        <CardTitle className="text-sm font-medium text-gray-500 uppercase tracking-widest">Total Bookings</CardTitle>
-                        <Car className="h-4 w-4 text-luxury-gold" />
-                    </CardHeader>
-                    <CardContent>
-                        <div className="text-3xl font-bold text-gray-900">{bookingsCount || 0}</div>
-                        <p className="text-xs text-green-600 mt-1 flex items-center font-medium">
-                            <ArrowUpRight className="w-3 h-3 mr-1" /> Updated just now
-                        </p>
-                    </CardContent>
-                </Card>
-
-                <Card className="border-l-4 border-l-blue-500 shadow-sm hover:shadow-md transition-shadow">
-                    <CardHeader className="flex flex-row items-center justify-between pb-2">
-                        <CardTitle className="text-sm font-medium text-gray-500 uppercase tracking-widest">Inquiries</CardTitle>
-                        <MessageSquare className="h-4 w-4 text-blue-500" />
-                    </CardHeader>
-                    <CardContent>
-                        <div className="text-3xl font-bold text-gray-900">{messagesCount || 0}</div>
-                        <p className="text-xs text-gray-400 mt-1">Total messages received</p>
-                    </CardContent>
-                </Card>
-
-                <Link href="/admin/blog">
-                    <Card className="border-l-4 border-l-purple-500 shadow-sm hover:shadow-md transition-shadow cursor-pointer h-full group">
-                        <CardHeader className="flex flex-row items-center justify-between pb-2">
-                            <CardTitle className="text-sm font-medium text-gray-500 uppercase tracking-widest group-hover:text-purple-600 transition-colors">Blog Posts</CardTitle>
-                            <FileText className="h-4 w-4 text-purple-500" />
-                        </CardHeader>
-                        <CardContent>
-                            <div className="text-3xl font-bold text-gray-900">{postsCount || 0}</div>
-                            <div className="flex items-center text-xs text-purple-600 mt-1 font-medium">
-                                Manage Content <ArrowRight className="w-3 h-3 ml-1 group-hover:translate-x-1 transition-transform" />
-                            </div>
-                        </CardContent>
-                    </Card>
-                </Link>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {stats.map((s) => (
+                    <Link key={s.label} href={s.href} className={`group bg-white rounded-xl border border-gray-200 border-l-4 ${s.accent.split(' ')[0]} p-5 shadow-sm hover:shadow-md transition-shadow`}>
+                        <div className="flex items-center justify-between">
+                            <span className="text-xs font-semibold text-gray-500 uppercase tracking-widest">{s.label}</span>
+                            <s.icon className={`h-5 w-5 ${s.accent.split(' ')[1]}`} />
+                        </div>
+                        <div className="text-3xl font-bold text-gray-900 mt-2">{s.value}</div>
+                        <div className="flex items-center text-xs text-gray-500 mt-1">
+                            {s.sub}<ArrowRight className="w-3 h-3 ml-1 group-hover:translate-x-1 transition-transform" />
+                        </div>
+                    </Link>
+                ))}
             </div>
 
-            {/* Quick Actions / Recent Activity */}
-            <div className="grid lg:grid-cols-2 gap-8">
-                {/* Recent Bookings Table */}
+            <div className="grid lg:grid-cols-2 gap-6">
                 <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-                    <div className="px-6 py-4 border-b border-gray-100 flex justify-between items-center bg-gray-50/50">
-                        <h3 className="font-bold text-gray-900 flex items-center gap-2">
-                            <Car className="w-4 h-4 text-gray-400" /> Recent Bookings
-                        </h3>
-                        <Link href="/admin/bookings" className="text-xs font-semibold text-luxury-gold hover:underline">View All</Link>
+                    <div className="px-5 py-4 border-b border-gray-100 flex justify-between items-center">
+                        <h2 className="font-bold text-gray-900 flex items-center gap-2"><Car className="w-4 h-4 text-gray-400" /> Latest Bookings</h2>
+                        <Link href="/admin/bookings" className="text-xs font-semibold text-luxury-gold hover:underline">View all</Link>
                     </div>
                     <div className="divide-y divide-gray-100">
-                        {recentBookings?.map((booking) => (
-                            <div key={booking.id} className="p-4 flex items-center justify-between hover:bg-gray-50 transition-colors">
-                                <div>
-                                    <div className="font-medium text-gray-900 text-sm">{booking.pickup_location} → {booking.destination}</div>
-                                    <div className="text-xs text-gray-500">{new Date(booking.created_at).toLocaleDateString()} • {booking.vehicle}</div>
+                        {(recentBookings.data || []).map((b) => (
+                            <Link key={b.id} href="/admin/bookings" className="p-4 flex items-center justify-between gap-3 hover:bg-gray-50">
+                                <div className="min-w-0">
+                                    <div className="font-medium text-gray-900 text-sm truncate">{b.pickup_location} → {b.destination}</div>
+                                    <div className="text-xs text-gray-500">{formatDateTime(b.created_at)} · {b.vehicle}</div>
                                 </div>
-                                <span className={`px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide
-                                    ${booking.status === 'confirmed' ? 'bg-green-100 text-green-700' :
-                                        booking.status === 'cancelled' ? 'bg-red-100 text-red-700' :
-                                            'bg-yellow-100 text-yellow-700'}`}>
-                                    {booking.status}
-                                </span>
-                            </div>
+                                <StatusBadge status={b.status} />
+                            </Link>
                         ))}
-                        {recentBookings?.length === 0 && (
-                            <div className="p-8 text-center text-gray-400 text-sm">No recent activity.</div>
-                        )}
+                        {(recentBookings.data || []).length === 0 && <div className="p-8 text-center text-gray-400 text-sm">No bookings yet.</div>}
                     </div>
                 </div>
 
-                {/* Quick Shortcuts */}
                 <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
-                    <div className="px-6 py-4 border-b border-gray-100 bg-gray-50/50">
-                        <h3 className="font-bold text-gray-900">Quick Actions</h3>
+                    <div className="px-5 py-4 border-b border-gray-100 flex justify-between items-center">
+                        <h2 className="font-bold text-gray-900 flex items-center gap-2"><Inbox className="w-4 h-4 text-gray-400" /> Latest Messages</h2>
+                        <Link href="/admin/messages" className="text-xs font-semibold text-luxury-gold hover:underline">View all</Link>
                     </div>
-                    <div className="p-6 grid grid-cols-2 gap-4">
-                        <Link href="/admin/blog/create" className="p-4 border border-gray-200 rounded-lg hover:border-luxury-gold hover:shadow-md transition-all flex flex-col items-center justify-center text-center gap-2 group bg-gray-50 hover:bg-white">
-                            <div className="h-10 w-10 rounded-full bg-purple-100 text-purple-600 flex items-center justify-center group-hover:scale-110 transition-transform">
-                                <FileText className="w-5 h-5" />
-                            </div>
-                            <span className="text-sm font-medium text-gray-900">Write New Post</span>
-                        </Link>
-
-                        <Link href="/admin/messages" className="p-4 border border-gray-200 rounded-lg hover:border-luxury-gold hover:shadow-md transition-all flex flex-col items-center justify-center text-center gap-2 group bg-gray-50 hover:bg-white">
-                            <div className="h-10 w-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center group-hover:scale-110 transition-transform">
-                                <MessageSquare className="w-5 h-5" />
-                            </div>
-                            <span className="text-sm font-medium text-gray-900">Check Inbox</span>
-                        </Link>
+                    <div className="divide-y divide-gray-100">
+                        {(recentMessages.data || []).map((m) => (
+                            <Link key={m.id} href="/admin/messages" className="p-4 flex items-center justify-between gap-3 hover:bg-gray-50">
+                                <div className="min-w-0">
+                                    <div className={`text-sm truncate ${m.status === 'read' ? 'text-gray-700' : 'font-semibold text-gray-900'}`}>{m.name} — {m.subject}</div>
+                                    <div className="text-xs text-gray-500">{formatDateTime(m.created_at)}</div>
+                                </div>
+                                {m.status !== 'read' && <span className="h-2 w-2 rounded-full bg-luxury-gold shrink-0" />}
+                            </Link>
+                        ))}
+                        {(recentMessages.data || []).length === 0 && <div className="p-8 text-center text-gray-400 text-sm">No messages yet.</div>}
                     </div>
                 </div>
             </div>
+
+            <Link href="/admin/blog/create" className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-luxury-gold text-black font-semibold text-sm hover:bg-luxury-gold/90">
+                <PenSquare className="w-4 h-4" /> Write a new blog post
+            </Link>
         </div>
     );
 }

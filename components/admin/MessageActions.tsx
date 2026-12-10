@@ -1,77 +1,63 @@
 "use client";
 
-import { Trash2, Check } from 'lucide-react';
+import { Trash2, Check, Mail, Loader2, MailOpen } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { createClient } from '@/utils/supabase/client';
 import { useRouter } from 'next/navigation';
+import { toast } from 'sonner';
 
 interface MessageActionsProps {
     id: string;
+    email?: string | null;
+    subject?: string | null;
+    isRead: boolean;
 }
 
-export default function MessageActions({ id }: MessageActionsProps) {
-    const [isDeleting, setIsDeleting] = useState(false);
-    const [isMarking, setIsMarking] = useState(false);
+// contact_submissions has no `read` column: read state is stored in `status` ('new' | 'read').
+export default function MessageActions({ id, email, subject, isRead }: MessageActionsProps) {
+    const [busy, setBusy] = useState<string | null>(null);
     const router = useRouter();
-    const supabase = createClient();
 
-    const handleDelete = async () => {
-        if (!confirm('Are you sure you want to delete this message?')) return;
-
-        setIsDeleting(true);
-        const { error } = await supabase
+    const toggleRead = async () => {
+        setBusy('read');
+        const { error } = await createClient()
             .from('contact_submissions')
-            .delete()
+            .update({ status: isRead ? 'new' : 'read' })
             .eq('id', id);
-
-        if (error) {
-            alert('Error deleting message: ' + error.message);
-        } else {
-            router.refresh();
-        }
-        setIsDeleting(false);
+        setBusy(null);
+        if (error) return toast.error('Update failed: ' + error.message);
+        router.refresh();
     };
 
-    const handleMarkAsRead = async () => {
-        setIsMarking(true);
-        const { error } = await supabase
-            .from('contact_submissions')
-            .update({ read: true })
-            .eq('id', id);
-
-        if (error) {
-            alert('Error marking as read: ' + error.message);
-        } else {
-            router.refresh();
-        }
-        setIsMarking(false);
+    const handleDelete = async () => {
+        if (!confirm('Delete this message permanently?')) return;
+        setBusy('delete');
+        const { error } = await createClient().from('contact_submissions').delete().eq('id', id);
+        setBusy(null);
+        if (error) return toast.error('Delete failed: ' + error.message);
+        toast.success('Message deleted');
+        router.refresh();
     };
 
     return (
-        <div className="flex items-center justify-end gap-2">
-            {/* Mark as Read */}
-            <Button
-                size="sm"
-                variant="outline"
-                onClick={handleMarkAsRead}
-                disabled={isMarking}
-                className="text-green-600 border-green-200 hover:bg-green-50"
-                title="Mark as Read"
-            >
-                <Check className="w-4 h-4" />
+        <div className="flex md:flex-col gap-2">
+            {email && (
+                <a
+                    href={`mailto:${email}?subject=${encodeURIComponent('Re: ' + (subject || 'Your enquiry'))}`}
+                    className="inline-flex items-center justify-center gap-1.5 px-3 h-8 rounded-md bg-luxury-black text-white text-xs font-medium hover:bg-black/80"
+                >
+                    <Mail className="w-4 h-4" /> Reply
+                </a>
+            )}
+            <Button size="sm" variant="outline" onClick={toggleRead} disabled={!!busy}
+                className="text-green-700 border-green-200 hover:bg-green-50" title={isRead ? 'Mark as unread' : 'Mark as read'}>
+                {busy === 'read' ? <Loader2 className="w-4 h-4 animate-spin" /> : isRead ? <MailOpen className="w-4 h-4" /> : <Check className="w-4 h-4" />}
+                <span className="ml-1">{isRead ? 'Unread' : 'Read'}</span>
             </Button>
-
-            {/* Delete Button */}
-            <Button
-                size="sm"
-                variant="outline"
-                onClick={handleDelete}
-                disabled={isDeleting}
-                className="text-red-600 border-red-200 hover:bg-red-50"
-                title="Delete Message"
-            >
-                <Trash2 className="w-4 h-4" />
+            <Button size="sm" variant="outline" onClick={handleDelete} disabled={!!busy}
+                className="text-red-600 border-red-200 hover:bg-red-50" title="Delete message">
+                {busy === 'delete' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Trash2 className="w-4 h-4" />}
             </Button>
         </div>
     );

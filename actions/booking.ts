@@ -35,7 +35,7 @@ export async function submitBookingForm(
     }
 
     // Insert into Supabase
-    const { error: dbError } = await supabase.from('bookings').insert([{
+    const baseRow = {
       pickup_location: formData.pickupLocation,
       destination: destinationStr,
       date: formData.date,
@@ -44,7 +44,21 @@ export async function submitBookingForm(
       vehicle: formData.vehicle || formData.vehicleName || formData.vehicleType || 'Any',
       phone: normalizedPhone,
       status: 'pending'
-    }]);
+    };
+    // Extra details for the admin panel. These columns are added by
+    // supabase/admin_booking_columns.sql; until that runs, fall back to the base row
+    // so a booking is never lost.
+    const extraRow = {
+      name: formData.name || null,
+      time: formData.time || null,
+      flight_number: formData.flightNumber || null,
+      service_type: formData.serviceType || null,
+      notes: formData.driverInstructions || null,
+    };
+    let { error: dbError } = await supabase.from('bookings').insert([{ ...baseRow, ...extraRow }]);
+    if (dbError && (dbError.code === 'PGRST204' || dbError.code === '42703')) {
+      ({ error: dbError } = await supabase.from('bookings').insert([baseRow]));
+    }
 
     if (dbError) {
       console.error('Supabase booking insert error:', dbError);

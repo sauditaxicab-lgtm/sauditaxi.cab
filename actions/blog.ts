@@ -3,7 +3,19 @@
 import { createClient } from '@/utils/supabase/server';
 import { revalidatePath } from 'next/cache';
 
-export async function createPost(data: any) {
+export interface PostInput {
+    title: string;
+    slug: string;
+    excerpt: string;
+    content: string;
+    coverImage: string;
+    published?: boolean;
+}
+
+const message = (err: unknown) =>
+    err && typeof err === 'object' && 'message' in err ? String((err as { message: unknown }).message) : String(err);
+
+export async function createPost(data: PostInput) {
     const supabase = await createClient();
 
     // Check Auth
@@ -19,7 +31,7 @@ export async function createPost(data: any) {
             excerpt: data.excerpt,
             content: data.content,
             cover_image: data.coverImage,
-            published: true
+            published: data.published ?? true
         }]);
 
         if (error) {
@@ -30,8 +42,8 @@ export async function createPost(data: any) {
         revalidatePath('/blog');
         revalidatePath('/admin/blog');
         return { success: true };
-    } catch (err: any) {
-        return { success: false, error: err.message };
+    } catch (err: unknown) {
+        return { success: false, error: message(err) };
     }
 }
 
@@ -50,12 +62,12 @@ export async function deletePost(id: string) {
         revalidatePath('/blog');
         revalidatePath('/admin/blog');
         return { success: true };
-    } catch (err: any) {
-        return { success: false, error: err.message };
+    } catch (err: unknown) {
+        return { success: false, error: message(err) };
     }
 }
 
-export async function updatePost(id: string, data: any) {
+export async function updatePost(id: string, data: PostInput) {
     const supabase = await createClient();
 
     // Check Auth
@@ -83,7 +95,7 @@ export async function updatePost(id: string, data: any) {
         revalidatePath('/admin/blog');
         revalidatePath(`/blog/${data.slug}`);
         return { success: true };
-    } catch (err: any) {
-        return { success: false, error: err.message };
+    } catch (err: unknown) {
+        return { success: false, error: message(err) };
     }
 }

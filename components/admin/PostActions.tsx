@@ -30,7 +30,7 @@ export default function PostActions({ id, title }: PostActionsProps) {
             } else {
                 toast.error(result.error || "Failed to delete post");
             }
-        } catch (error) {
+        } catch {
             toast.error("An error occurred");
         } finally {
             setIsDeleting(false);
