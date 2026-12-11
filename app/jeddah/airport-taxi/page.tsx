@@ -238,10 +238,10 @@ export default function JeddahAirportTaxiPage() {
                             <h2 className="text-4xl font-serif mb-10">Common Airport Taxi Problems We Solve</h2>
                             <div className="space-y-6 text-zinc-600 leading-relaxed">
                                 <p>
-                                    Landing at King Abdulaziz International Airport often presents a unique set of challenges that can derail your travel plans. Most travelers face the **language barrier** with local taxi drivers who may not be familiar with international requirements or specific hotel locations in Makkah. Our multilingual drivers eliminate this hurdle, ensuring clear communication from the start.
+                                    Landing at King Abdulaziz International Airport often presents a unique set of challenges that can derail your travel plans. Most travelers face the <strong>language barrier</strong> with local taxi drivers who may not be familiar with international requirements or specific hotel locations in Makkah. Our multilingual drivers eliminate this hurdle, ensuring clear communication from the start.
                                 </p>
                                 <p>
-                                    Another frequent issue is **hidden extra costs**. Standard Jeddah airport taxis might charge extra for airport parking fees, luggage, or road tolls. At Saudi Taxi, our flat-rate quote includes every single fee—no hidden surprises.
+                                    Another frequent issue is <strong>hidden extra costs</strong>. Standard Jeddah airport taxis might charge extra for airport parking fees, luggage, or road tolls. At Saudi Taxi, our flat-rate quote includes every single fee—no hidden surprises.
                                 </p>
                                 <ul className="space-y-4 pt-4 border-t border-zinc-100">
                                     {[
@@ -298,7 +298,7 @@ export default function JeddahAirportTaxiPage() {
                             <h4 className="font-bold text-2xl mb-4">Track</h4>
                             <p className="text-zinc-500">We monitor your flight status and Jeddah traffic, texting you your driver's exact location upon arrival.</p>
                         </div>
-                        <div className="p-8 rounded-2xl bg-zinc-50 border border-zinc-100 shadow-sm hover:shadow-md transition-shadow text-white bg-luxury-black">
+                        <div className="p-8 rounded-2xl border border-luxury-black shadow-sm hover:shadow-md transition-shadow text-white bg-luxury-black">
                             <span className="w-16 h-16 rounded-full bg-luxury-gold text-black font-serif text-3xl flex items-center justify-center mx-auto mb-6">3</span>
                             <h4 className="font-bold text-2xl mb-4">Ride</h4>
                             <p className="text-white/60">Relax in a clean, air-conditioned sedan or SUV. Your driver handles the bags and the local navigation.</p>
@@ -386,19 +386,19 @@ export default function JeddahAirportTaxiPage() {
                     <h2 className="text-2xl font-serif mb-8 text-black">Plan Your Full Journey</h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
                         <Link href="/services/umrah-transfers" className="p-6 bg-white rounded-xl shadow-sm border border-zinc-100 hover:border-luxury-gold transition-colors block">
-                            <h5 className="font-bold mb-2">Umrah Transfers</h5>
+                            <h5 className="font-bold mb-2 text-black text-lg leading-snug font-sans">Umrah Transfers</h5>
                             <p className="text-xs text-zinc-500">Explore dedicated Jeddah to Makkah taxi routes.</p>
                         </Link>
                         <Link href="/services/vip-transport" className="p-6 bg-white rounded-xl shadow-sm border border-zinc-100 hover:border-luxury-gold transition-colors block">
-                            <h5 className="font-bold mb-2">Business Transport</h5>
+                            <h5 className="font-bold mb-2 text-black text-lg leading-snug font-sans">Business Transport</h5>
                             <p className="text-xs text-zinc-500">GMC Yukon and executive sedans for business leaders.</p>
                         </Link>
                         <Link href="/services/ziyarat-tours" className="p-6 bg-white rounded-xl shadow-sm border border-zinc-100 hover:border-luxury-gold transition-colors block">
-                            <h5 className="font-bold mb-2">Makkah and Madinah Tours</h5>
+                            <h5 className="font-bold mb-2 text-black text-lg leading-snug font-sans">Makkah and Madinah Tours</h5>
                             <p className="text-xs text-zinc-500">Discover holy sites with local expert guides.</p>
                         </Link>
                         <Link href="/fleet" className="p-6 bg-white rounded-xl shadow-sm border border-zinc-100 hover:border-luxury-gold transition-colors block">
-                            <h5 className="font-bold mb-2">View the Full Fleet</h5>
+                            <h5 className="font-bold mb-2 text-black text-lg leading-snug font-sans">View the Full Fleet</h5>
                             <p className="text-xs text-zinc-500">Choose between economy sedans and quality high-roof vans.</p>
                         </Link>
                     </div>

@@ -2,4 +2,6 @@
 @import "./critical.css";
 
 /* Import deferred CSS for below-the-fold and secondary styles */
-@import "./deferred.css" layer(deferred);
+/* No layer() wrapper: it put these base styles above Tailwind utilities, so
+   classes like text-black or text-xl on headings were ignored. */
+@import "./deferred.css";

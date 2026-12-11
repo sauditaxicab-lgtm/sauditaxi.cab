@@ -41,7 +41,8 @@
     font-size: 16px;
     font-weight: 400;
     line-height: 24px;
-    color: rgb(31, 33, 43);
+    /* Inherit so paragraphs follow their section (was always dark grey). */
+    color: inherit;
     @apply opacity-90;
   }
 }

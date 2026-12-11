@@ -303,7 +303,7 @@ export function HyundaiStariaContent() {
                         </div>
                     </motion.div>
                     <div className="mt-12">
-                        <Link href="/fleet" className="inline-flex items-center gap-2 text-luxury-gold/60 hover:text-luxury-gold transition-colors text-xs uppercase tracking-widest font-bold">
+                        <Link href="/fleet" className="inline-flex items-center gap-2 text-luxury-gold-dark hover:text-black transition-colors text-xs uppercase tracking-widest font-bold">
                             <ArrowLeftIcon size={14} className="mr-2" /> Back to Fleet
                         </Link>
                     </div>

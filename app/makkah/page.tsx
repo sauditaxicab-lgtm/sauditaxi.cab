@@ -173,8 +173,8 @@ export default function MakkahCityPage() {
                         <div>
                             <h2 className="text-4xl font-serif mb-10">Pilgrimage Travel Challenges We Solve</h2>
                             <div className="space-y-6 text-zinc-600">
-                                <p>Finding a reliable taxi in Makkah during **peak Ramadan or Hajj** is one of the biggest challenges for visitors. Many local taxis do not have the capacity for large families or the heavy luggage that comes with international travel. Our fleet is specifically selected to handle these volume requirements.</p>
-                                <p>We also solve the problem of **navigation confusion**. Makkah's roads frequently change due to expansion projects and prayer-time closures. Our drivers receive live updates, ensuring you take the most efficient route possible to your hotel or the Meeqat.</p>
+                                <p>Finding a reliable taxi in Makkah during <strong>peak Ramadan or Hajj</strong> is one of the biggest challenges for visitors. Many local taxis do not have the capacity for large families or the heavy luggage that comes with international travel. Our fleet is specifically selected to handle these volume requirements.</p>
+                                <p>We also solve the problem of <strong>navigation confusion</strong>. Makkah's roads frequently change due to expansion projects and prayer-time closures. Our drivers receive live updates, ensuring you take the most efficient route possible to your hotel or the Meeqat.</p>
                                 <ul className="space-y-4 pt-4 border-t border-zinc-100 text-sm">
                                     <li>Automated flight tracking for JED to Makkah arrivals.</li>
                                     <li>Dedicated waiting at Meeqat points for Umrah preparation.</li>

@@ -250,7 +250,7 @@ export default function MadinahAirportTaxiPage() {
             {/* Internal Links */}
             <section className="py-16 bg-white border-t border-zinc-100">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
-                    <div className="space-y-4">
+                    <div className="space-y-4 text-zinc-700">
                         <p>Planning your spiritual journey? Book our <Link href="/services/umrah-transfers" className="text-luxury-gold font-bold hover:underline">Madinah to Makkah taxi</Link> for a peaceful transfer.</p>
                         <p>Discover the holy sites with a <Link href="/services/ziyarat-tours" className="text-luxury-gold font-bold hover:underline">Madinah Ziyarat tour</Link> with local guides.</p>
                         <p>Need a large vehicle? Explore our <Link href="/services/family-travel" className="text-luxury-gold font-bold hover:underline">10-seater and 12-seater vans</Link> for group travel.</p>

@@ -33,7 +33,12 @@ export function ContentBlock({ title, content, imageSrc, imageAlt, isReversed = 
                         </h2>
                         <div className="w-20 h-1 bg-luxury-gold" />
                         <div className="text-white/70 text-lg leading-relaxed space-y-4 whitespace-pre-wrap">
-                            {content}
+                            {/* Content strings use **bold**; render it instead of showing the asterisks. */}
+                            {content.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+                                part.startsWith("**") && part.endsWith("**")
+                                    ? <strong key={i} className="text-white font-semibold">{part.slice(2, -2)}</strong>
+                                    : part
+                            )}
                         </div>
                     </motion.div>
 
