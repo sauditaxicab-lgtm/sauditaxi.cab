@@ -16,6 +16,22 @@ export default function LoginPage() {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
 
+    const handleReset = async () => {
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+            toast.error('Type your email address above first.');
+            return;
+        }
+        setLoading(true);
+        const { error } = await supabase.auth.resetPasswordForEmail(email, {
+            redirectTo: `${window.location.origin}/auth/callback/?next=${encodeURIComponent('/admin/settings/?reset=1')}`,
+        });
+        setLoading(false);
+        // Same message either way, so the form does not reveal which emails have accounts.
+        if (error && !/rate|limit/i.test(error.message)) console.error(error);
+        if (error && /rate|limit/i.test(error.message)) toast.error('Too many attempts. Try again in a few minutes.');
+        else toast.success('If this email has an admin account, a reset link has been sent.');
+    };
+
     const handleLogin = async (e: React.FormEvent) => {
         e.preventDefault();
         setLoading(true);
@@ -94,8 +110,11 @@ export default function LoginPage() {
                         disabled={loading}
                         className="w-full bg-luxury-gold text-black hover:bg-white font-bold"
                     >
-                        {loading ? 'Authenticating...' : 'Sign In'}
+                        {loading ? 'Please wait...' : 'Sign In'}
                     </Button>
+                    <button type="button" onClick={handleReset} disabled={loading} className="w-full text-center text-sm text-white/50 hover:text-luxury-gold">
+                        Forgot password?
+                    </button>
                 </form>
 
             </div>

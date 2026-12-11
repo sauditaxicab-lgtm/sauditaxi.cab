@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { LayoutDashboard, Car, MessageSquare, FileText, LogOut, ExternalLink, X, Truck, Receipt, Building2, BarChart3 } from 'lucide-react';
+import { LayoutDashboard, Car, MessageSquare, FileText, LogOut, ExternalLink, X, Truck, Receipt, Building2, BarChart3, Settings } from 'lucide-react';
 import { createClient } from '@/utils/supabase/client';
 
 const navigation = [
@@ -14,6 +14,7 @@ const navigation = [
     { name: 'Drivers', href: '/admin/drivers', icon: Truck },
     { name: 'Messages', href: '/admin/messages', icon: MessageSquare },
     { name: 'Blog', href: '/admin/blog', icon: FileText },
+    { name: 'Settings', href: '/admin/settings', icon: Settings },
 ];
 
 interface SidebarProps {
