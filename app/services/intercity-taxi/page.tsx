@@ -339,7 +339,7 @@ export default function IntercityTaxiPage() {
             <ContentBlock
                 title="Your Private Long-Distance Transfer"
                 content={`Experience the convenience of private road travel with our comprehensive intercity taxi service.\n\nKingdom-Wide Routes:\n• Jeddah to Riyadh Executive Car Hire\n• Jeddah to Taif (perfect for cool-weather retreats)\n• Jeddah to Yanbu Industrial City Transfers\n• Makkah/Madinah to any city in KSA\n\nOur drivers are experienced in long-haul driving, ensuring your safety and comfort throughout the journey. We use modern, high-spec vehicles equipped with effective air conditioning and entertainment systems to handle the Saudi terrain and climate.`}
-                imageSrc="/hero_bg.png"
+                imageSrc="/services/intercity_jeddah_madinah.png"
                 imageAlt="Intercity Travel"
             />
 

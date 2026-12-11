@@ -361,7 +361,7 @@ export default function UmrahTransfersPage() {
             <ContentBlock
                 title="Comfortable Intercity Travel"
                 content={`Travel between Jeddah, Makkah, and Madinah with total peace of mind.\n\nOur Umrah Transfer service is designed for pilgrims who value comfort and reliability. We understand the importance of punctuality for your prayers and rituals. All our vehicles are well-maintained, clean, and driven by professionals who respect the sanctity of your journey.\n\nKey Routes Covered:\n• Madinah to Makkah Taxi (with Meeqat stop)\n• Jeddah Airport to Makkah VIP Transfers\n• Makkah to Madinah Intercity Private Hire\n• Taif to Makkah Sightseeing and Ziyarat`}
-                imageSrc="/hero_bg.png"
+                imageSrc="/services/umrah_makkah.png"
                 imageAlt="Umrah Transfer"
             />
 

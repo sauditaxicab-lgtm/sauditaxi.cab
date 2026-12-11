@@ -49,7 +49,7 @@ export default function FamilyTravelPage() {
                 title="Family Umrah Transfers – Convenient Large Group Taxi Saudi Arabia"
                 subtitle="Comfortable and Spacious"
                 description="Spacious vehicles for the whole family. From GMC Yukons to HiAce buses, we ensure a comfortable journey for pilgrims of all ages."
-                backgroundImage="/services/family_travel.png"
+                backgroundImage="/services/family_transfer.png"
             />
 
             {/* Breadcrumbs */}
@@ -92,7 +92,7 @@ export default function FamilyTravelPage() {
             <ContentBlock
                 title="Your Family's Comfort is Our Priority"
                 content={`At Saudi Taxi, we understand that family travel requires extra care and space.\n\n• Spacious Vehicles: Our fleet includes GMC Yukon XLs and Hyundai Starias, perfect for families of up to 7 passengers with luggage.\n• Child Friendly: We can provide child seats upon request to ensure the safety of your little ones.\n• Door-to-Door Service: We pick you up from your hotel or airport terminal and drop you off exactly where you need to be, minimizing walking for elders and children.\n• Professional Drivers: Our staff is trained to assist with luggage and provide a courteous experience for the whole family.`}
-                imageSrc="/hero_bg.png"
+                imageSrc="/staria/staria-front-2.jpeg"
                 imageAlt="Safe Family Travel"
             />
 

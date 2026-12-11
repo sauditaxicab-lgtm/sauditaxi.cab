@@ -14,7 +14,8 @@ import { Logo } from "@/components/ui/Logo";
 import { BUSINESS_CONFIG, contactHelpers } from "@/lib/constants";
 
 // English pages that have an Arabic twin under /ar (see app/ar).
-const AR_TWINS = ['/', '/booking/', '/contact/', '/about/', '/services/', '/fleet/', '/makkah/', '/madinah/', '/jeddah/', '/taif/', '/jeddah-to-makkah-taxi/', '/makkah-to-madinah-taxi/'];
+const AR_TWINS = ['/', '/booking/', '/contact/', '/about/', '/services/', '/fleet/', '/makkah/', '/madinah/', '/jeddah/', '/taif/', '/jeddah-to-makkah-taxi/', '/makkah-to-madinah-taxi/',
+    '/riyadh-taxi/', '/dammam/', '/al-khobar/', '/jubail/', '/al-ahsa/', '/alula/', '/tabuk/', '/abha/', '/jazan/', '/najran/', '/hail/', '/qassim/', '/yanbu/', '/riyadh/airport-taxi/', '/dammam/airport-taxi/', '/taif/airport-taxi/'];
 function arabicHref(pathname: string) {
     const p = pathname.endsWith('/') ? pathname : pathname + '/';
     return AR_TWINS.includes(p) ? (p === '/' ? '/ar/' : '/ar' + p) : '/ar/';

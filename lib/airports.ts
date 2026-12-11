@@ -97,7 +97,7 @@ export const AIRPORTS: AirportInfo[] = [
         code: 'DMM',
         title: 'Dammam Airport Taxi – King Fahd (DMM) Transfers | Saudi Taxi',
         description: 'Private Dammam airport taxi from King Fahd International Airport (DMM) to Dammam, Al Khobar, Dhahran, Jubail, Al Ahsa and Bahrain. Fixed fares, meet and greet, 24/7.',
-        heroImage: '/services/airport_transfer.png',
+        heroImage: '/services/airport_transfer_luxury.png',
         tagline: 'King Fahd International Airport (DMM)',
         intro: [
             'King Fahd International Airport (DMM) serves the whole Eastern Province, including Dammam, Al Khobar, Dhahran, Qatif and Jubail. The airport is a long way from the cities it serves, so booking a private car in advance saves time and money.',

@@ -92,7 +92,7 @@ export default function VIPTransportPage() {
             <ContentBlock
                 title="Executive Transfer Services"
                 content={`Whether attending a conference in Riyadh, performing a VIP Umrah, or needing a reliable driver for a series of meetings in Jeddah, we have you covered.\n\nOur VIP fleet features immaculate GMC Yukons and executive sedans. Your driver will be immaculately presented, punctual, and knowledgeable about the best routes.\n\nOur Services include:\n• Airport VIP arrivals with terminal assistance\n• Corporate roadshows across major business hubs\n• Event transportation for high-profile summits\n• VIP Umrah and Spiritual Ziyarat with dedicated care`}
-                imageSrc="/hero_bg.png"
+                imageSrc="/gmc/gmc-main.jpg"
                 imageAlt="VIP Transport"
             />
 

@@ -69,7 +69,7 @@ export default function MakkahCityPage() {
                 title="Makkah Taxi Service"
                 subtitle="Al-Masjid al-Haram and Beyond"
                 description="Experience respectful, reliable transportation in the Holiest City. From Jeddah Airport (JED) to your Makkah doorstep. Professional drivers dedicated to your spiritual journey."
-                backgroundImage="/makkah/makkah_hero.png"
+                backgroundImage="/hero_premium_bg.png"
             />
 
             <div className="bg-zinc-900 border-b border-white/5">

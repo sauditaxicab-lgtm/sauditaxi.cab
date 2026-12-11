@@ -9,6 +9,7 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { CTASection } from "@/components/home/CTASection";
 import { getAirport } from "@/lib/airports";
 import { BUSINESS_CONFIG } from "@/lib/constants";
+import { enAlternates } from "@/lib/ar/content";
 
 const BASE = "https://sauditaxi.cab";
 
@@ -18,7 +19,7 @@ export function airportMetadata(citySlug: string): Metadata {
     return {
         title: { absolute: a.title },
         description: a.description,
-        alternates: { canonical: path },
+        alternates: enAlternates(`/${a.citySlug}/airport-taxi`),
         openGraph: { title: a.title, description: a.description, url: `${BASE}${path}`, siteName: "Saudi Taxi", type: "website", images: [{ url: "/og-image.png", width: 1200, height: 630 }] },
     };
 }

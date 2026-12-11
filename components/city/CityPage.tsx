@@ -10,6 +10,7 @@ import { CTASection } from "@/components/home/CTASection";
 import { getCity, type SaudiCity } from "@/lib/cities";
 import { BUSINESS_CONFIG } from "@/lib/constants";
 import { AIRPORTS } from "@/lib/airports";
+import { enAlternates } from "@/lib/ar/content";
 
 const BASE = "https://sauditaxi.cab";
 
@@ -19,7 +20,7 @@ export function cityMetadata(slug: string): Metadata {
     return {
         title: c.title,
         description: c.description,
-        alternates: { canonical: path },
+        alternates: enAlternates(`/${c.slug}`),
         openGraph: { title: c.title, description: c.description, url: `${BASE}${path}`, siteName: "Saudi Taxi", type: "website", images: [{ url: "/og-image.png", width: 1200, height: 630 }] },
     };
 }

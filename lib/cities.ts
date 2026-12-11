@@ -199,7 +199,7 @@ export const SAUDI_CITIES: SaudiCity[] = [
         tagline: 'The Great Oasis',
         title: 'Al Ahsa Taxi – Hofuf, Dammam & Riyadh | Saudi Taxi',
         description: 'Private Al Ahsa (Hofuf) taxi for airport transfers, oasis tours and trips to Dammam, Al Khobar and Riyadh. Fixed fares and professional drivers.',
-        heroImage: '/services/luxury_tour.png',
+        heroImage: '/gmc/gmc-main.jpg',
         airport: { name: 'Al Ahsa International Airport', code: 'HOF', drive: '20–30 mins' },
         intro: [
             'Al Ahsa is one of the largest palm oases in the world and a UNESCO World Heritage site. Saudi Taxi offers private transfers in Hofuf and Al Mubarraz, airport pickups from Al Ahsa International Airport (HOF) and intercity trips to Dammam, Al Khobar and Riyadh.',
@@ -234,7 +234,7 @@ export const SAUDI_CITIES: SaudiCity[] = [
         tagline: 'Hegra & Ancient Heritage',
         title: 'AlUla Taxi – Hegra Tours & Madinah Transfers | Saudi Taxi',
         description: 'Private AlUla taxi for AlUla airport (ULH) transfers, Hegra and Elephant Rock tours, and trips from Madinah. Comfortable cars and local drivers. Ask for a quote.',
-        heroImage: '/services/luxury_tour.png',
+        heroImage: '/services/intercity_jeddah_madinah.png',
         airport: { name: 'AlUla International Airport', code: 'ULH', drive: '30–45 mins' },
         intro: [
             'AlUla is home to Hegra, Saudi Arabia\'s first UNESCO World Heritage site, along with dramatic sandstone canyons and ancient oasis towns. Saudi Taxi provides private transfers from AlUla International Airport (ULH), sightseeing between AlUla\'s main sites, and long-distance trips from Madinah.',
@@ -305,7 +305,7 @@ export const SAUDI_CITIES: SaudiCity[] = [
         tagline: 'Mountain City of Asir',
         title: 'Abha Taxi – Airport, Al Soudah & Khamis Mushait | Saudi Taxi',
         description: 'Private Abha taxi for Abha Airport (AHB) transfers, Al Soudah and Habala tours, Khamis Mushait and Jazan trips. Experienced mountain drivers, 24/7.',
-        heroImage: '/services/family_travel.png',
+        heroImage: '/staria/staria-front-2.jpeg',
         airport: { name: 'Abha International Airport', code: 'AHB', drive: '20–30 mins' },
         intro: [
             'Abha sits high in the Asir mountains and is one of Saudi Arabia\'s favourite summer destinations thanks to its cool weather and green landscapes. Saudi Taxi provides transfers from Abha International Airport (AHB), mountain sightseeing and trips to Khamis Mushait, Jazan and Najran.',
@@ -342,7 +342,7 @@ export const SAUDI_CITIES: SaudiCity[] = [
         tagline: 'Red Sea South & Farasan Islands',
         title: 'Jazan Taxi – Airport, Farasan Ferry & Abha | Saudi Taxi',
         description: 'Private Jazan taxi for airport transfers, Jazan port for the Farasan Islands ferry, and trips to Abha and Khamis Mushait. Fixed fares, 24/7 drivers.',
-        heroImage: '/services/family_transfer.png',
+        heroImage: '/hiace/hiace-main.jpeg',
         airport: { name: 'King Abdullah bin Abdulaziz Airport', code: 'GIZ', drive: '15–25 mins' },
         intro: [
             'Jazan lies on the southern Red Sea coast and is the starting point for trips to the Farasan Islands. Saudi Taxi provides airport transfers, rides to Jazan port for the Farasan ferry, and intercity trips to Abha, Khamis Mushait and the Fayfa mountains.',
@@ -408,7 +408,7 @@ export const SAUDI_CITIES: SaudiCity[] = [
         tagline: 'Rock Art & Desert Heritage',
         title: 'Hail Taxi – Airport, Jubbah & Intercity | Saudi Taxi',
         description: 'Private Hail taxi for Hail Airport (HAS) transfers, Jubbah rock art tours, and trips to Qassim, Madinah and AlUla. Fixed fares and reliable drivers.',
-        heroImage: '/services/luxury_tour.png',
+        heroImage: '/starax/starex-main.jpg',
         airport: { name: 'Hail International Airport', code: 'HAS', drive: '15–20 mins' },
         intro: [
             'Hail is a historic city in northern Saudi Arabia, surrounded by the Aja and Salma mountains and close to the UNESCO-listed rock art at Jubbah. Saudi Taxi provides airport transfers, local rides and long-distance trips to Qassim, Madinah and AlUla.',
@@ -476,7 +476,7 @@ export const SAUDI_CITIES: SaudiCity[] = [
         tagline: 'Red Sea Port City',
         title: 'Yanbu Taxi – Airport, Madinah & Jeddah | Saudi Taxi',
         description: 'Private Yanbu taxi for Yanbu Airport (YNB) transfers, Red Sea beaches, and intercity trips to Madinah and Jeddah. Fixed fares and professional drivers.',
-        heroImage: '/services/family_travel.png',
+        heroImage: '/coaster/coaster-main.jpg',
         airport: { name: 'Prince Abdul Mohsin bin Abdulaziz Airport', code: 'YNB', drive: '15–20 mins' },
         intro: [
             'Yanbu is a Red Sea port and industrial city, popular for diving, beaches and as a short trip from Madinah. Saudi Taxi provides transfers from Yanbu Airport (YNB), rides in Yanbu Al Bahr and Yanbu Industrial City, and trips to Madinah and Jeddah.',

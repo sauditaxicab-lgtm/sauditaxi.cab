@@ -51,7 +51,7 @@ export default function ZiyaratToursPage() {
                 title="Makkah and Madinah Ziyarat Tours – Spiritual Guided Private Trips"
                 subtitle="Spiritual Sightseeing"
                 description="Experience the history of Islam with our private Ziyarat tours. Visit holy sites in comfort with knowledgeable drivers."
-                backgroundImage="/services/luxury_tour.png"
+                backgroundImage="/hero_premium_bg.png"
             />
 
             {/* Breadcrumbs */}
@@ -346,7 +346,7 @@ export default function ZiyaratToursPage() {
             <ContentBlock
                 title="A Spiritual Journey Through History"
                 content={`Our Ziyarat tours are designed to give you peace of mind and comfort as you visit the holy landmarks.\n\nMakkah Ziyarat: Visit Jabal Al-Noor (Cave Hira), Jabal Thawr, Jannat al-Mu'alla, Masjid Jinn, and the rites of Hajj sites (Mina, Arafat, Muzdalifah).\n\nMadinah Ziyarat: Visit Masjid Quba (the first mosque in Islam), Mount Uhud (site of the Battle of Uhud), Masjid Al-Qiblatayn (Mosque of the Two Qiblas), and the Seven Mosques (Site of the Battle of the Trench).`}
-                imageSrc="/hero_bg.png"
+                imageSrc="/services/ziyarat_holy_sites.png"
                 imageAlt="Ziyarat Tour"
             />
 

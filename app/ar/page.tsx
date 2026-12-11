@@ -21,6 +21,22 @@ const CITIES = [
   { name: "الطائف", href: "/ar/taif/" },
   { name: "من جدة إلى مكة", href: "/ar/jeddah-to-makkah-taxi/" },
   { name: "من مكة إلى المدينة", href: "/ar/makkah-to-madinah-taxi/" },
+  { name: "الرياض", href: "/ar/riyadh-taxi/" },
+  { name: "الدمام", href: "/ar/dammam/" },
+  { name: "الخبر", href: "/ar/al-khobar/" },
+  { name: "الجبيل", href: "/ar/jubail/" },
+  { name: "الأحساء", href: "/ar/al-ahsa/" },
+  { name: "العلا", href: "/ar/alula/" },
+  { name: "تبوك", href: "/ar/tabuk/" },
+  { name: "أبها", href: "/ar/abha/" },
+  { name: "جازان", href: "/ar/jazan/" },
+  { name: "نجران", href: "/ar/najran/" },
+  { name: "حائل", href: "/ar/hail/" },
+  { name: "القصيم", href: "/ar/qassim/" },
+  { name: "ينبع", href: "/ar/yanbu/" },
+  { name: "مطار الرياض", href: "/ar/riyadh/airport-taxi/" },
+  { name: "مطار الدمام", href: "/ar/dammam/airport-taxi/" },
+  { name: "مطار الطائف", href: "/ar/taif/airport-taxi/" },
 ];
 
 export default function ArabicHome() {

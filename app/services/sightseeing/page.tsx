@@ -94,7 +94,7 @@ export default function SightseeingPage() {
             <ContentBlock
                 title="Jeddah: Bridging Heritage and Modernity"
                 content={`Explore the Bride of the Red Sea with our dedicated transport service. Our Jeddah City Tour covers the essential landmarks:\n\n**Al-Balad (Historical District):** Walk through the UNESCO World Heritage site featuring ancient coral stone buildings with intricate wooden Roshan balconies.\n\n**Jeddah Corniche:** Enjoy a relaxing drive along the beautiful Red Sea waterfront, dotted with sculptures and parks.\n\n**King Fahd's Fountain:** Witness the tallest fountain in the world, a spectacular 312-meter water jet visible from across the city.\n\n**Red Sea Mall:** Experience world-class shopping and dining in one of the region's premier destinations.`}
-                imageSrc="/hero_bg.png"
+                imageSrc="/services/vip_transport.png"
                 imageAlt="Jeddah Sightseeing"
             />
 

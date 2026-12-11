@@ -69,6 +69,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const arabicRoutes: MetadataRoute.Sitemap = [
         '', '/booking', '/contact', '/about', '/services', '/fleet',
         '/makkah', '/madinah', '/jeddah', '/taif', '/jeddah-to-makkah-taxi', '/makkah-to-madinah-taxi',
+        '/riyadh-taxi', '/dammam', '/al-khobar', '/jubail', '/al-ahsa', '/alula', '/tabuk', '/abha', '/jazan', '/najran', '/hail', '/qassim', '/yanbu', '/riyadh/airport-taxi', '/dammam/airport-taxi', '/taif/airport-taxi',
     ].map((route) => ({
         url: `${baseUrl}/ar${route}/`,
         lastModified: new Date(),

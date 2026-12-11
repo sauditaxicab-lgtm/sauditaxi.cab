@@ -12,6 +12,9 @@ const ROUTE_LINKS = [
   { name: "تاكسي المدينة المنورة", href: "/ar/madinah/" },
   { name: "تاكسي جدة", href: "/ar/jeddah/" },
   { name: "تاكسي الطائف", href: "/ar/taif/" },
+  { name: "تاكسي الرياض", href: "/ar/riyadh-taxi/" },
+  { name: "تاكسي الدمام", href: "/ar/dammam/" },
+  { name: "تاكسي العلا", href: "/ar/alula/" },
 ];
 
 export function ArFooter() {

@@ -55,7 +55,7 @@ export default function AirportTransfersPage() {
                 title="Airport Taxi Saudi Arabia – Jeddah and Madinah Fixed Rate Transfers | Saudi Taxi"
                 subtitle="Dedicated Airport Transfers"
                 description="The most reliable Jeddah Airport Taxi and Madinah Airport transfers to Makkah. Book your private pickup with real-time flight tracking and professional meet-and-greet."
-                backgroundImage="/services/airport_transfer.png"
+                backgroundImage="/services/airport_transfer_luxury.png"
             />
 
             {/* Breadcrumbs - VISIBLE */}

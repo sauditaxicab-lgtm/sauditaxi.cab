@@ -46,7 +46,7 @@ export default function MakkahToMadinahPage() {
                 title="Makkah to Madinah Taxi"
                 subtitle="The Spiritual Migration"
                 description="Experience a comfortable, scenic drive between the Two Holy Cities. Door-to-door service tailored for pilgrims."
-                backgroundImage="/services/intercity_transfer.png"
+                backgroundImage="/services/intercity_jeddah_madinah.png"
             />
 
             <div className="bg-zinc-900 border-b border-white/5">
