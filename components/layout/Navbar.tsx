@@ -46,6 +46,12 @@ const locationsList = [
     { name: "Madinah Taxi", href: "/madinah" },
     { name: "Taif Taxi", href: "/taif" },
     { name: "Riyadh to GCC Taxi", href: "/riyadh" },
+    { name: "Dammam Taxi", href: "/dammam" },
+    { name: "Al Khobar Taxi", href: "/al-khobar" },
+    { name: "AlUla Taxi", href: "/alula" },
+    { name: "Abha Taxi", href: "/abha" },
+    { name: "Tabuk Taxi", href: "/tabuk" },
+    { name: "Yanbu Taxi", href: "/yanbu" },
 ];
 
 const navLinks = [

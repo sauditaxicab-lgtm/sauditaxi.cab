@@ -80,9 +80,9 @@ export default function MakkahCityPage() {
             {/* 1. ABOVE THE FOLD - INTRO SECTION */}
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
-                    <h1 className="text-[36px] font-serif font-normal mb-8 text-black leading-[48px]">
+                    <h2 className="text-[36px] font-serif font-normal mb-8 text-black leading-[48px]">
                         Reliable <strong>Makkah Taxi</strong> for Umrah and Ziyarat Transfers
-                    </h1>
+                    </h2>
                     <div className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] mb-12 border-l-4 border-luxury-gold pl-6 bg-zinc-50 py-4 rounded-r-xl text-left">
                         <p>
                             Saudi Taxi provides specialized <strong>Makkah Taxi</strong> services with 24/7 coverage of the <strong>Masjid Al-Haram (Grand Mosque)</strong> central zone. We offer guaranteed pickups from <strong>Jeddah Airport (JED) Terminal 1 (Gate 4)</strong> with fixed-rate transfers. Our fleet of <Link href="/fleet" className="text-luxury-gold hover:underline font-bold">private GMC Yukons</Link> and <strong>Toyota Camrys</strong> ensures seamless transfers to the <strong>King Abdulaziz Gate</strong>, <strong>Jabal Omar</strong>, and <strong>Abraj Al-Bait</strong> hotels.

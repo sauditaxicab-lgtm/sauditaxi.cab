@@ -98,9 +98,9 @@ export default function MadinahAirportTaxiPage() {
             {/* Above the Fold SEO Text */}
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
-                    <h1 className="text-3xl md:text-5xl font-serif mb-6 text-black">
+                    <h2 className="text-3xl md:text-5xl font-serif mb-6 text-black">
                         Reliable Madinah Airport Taxi — Start Your Ziyarat Comfortably
-                    </h1>
+                    </h2>
                     <p className="text-zinc-600 text-lg leading-relaxed mb-8">
                         Experience peace of mind from the moment you land in the City of the Prophet. Saudi Taxi provides dedicated Prince Mohammad Bin Abdulaziz International Airport (MED) transfers with licensed drivers who understand the needs of pilgrims and visitors.
                     </p>

@@ -50,16 +50,18 @@ export function HeroSection() {
                                 Premium KSA Transport
                             </span>
 
-                            <h1 className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] mb-6 text-[34px] sm:text-5xl lg:text-[56px] uppercase font-serif tracking-tight leading-[1.12] font-normal">
-                                <span className="text-luxury-gold italic block text-lg sm:text-2xl tracking-[0.2em] font-serif mb-3 lowercase">Experience the best</span>
-                                SAUDI <br />
-                                <span className="underline decoration-luxury-gold/40 underline-offset-[12px]">UMRAH TAXI SERVICE</span>
+                            <p className="text-luxury-gold italic text-lg sm:text-2xl font-serif mb-3">Experience the best</p>
+                            <h1 className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] mb-6 font-serif tracking-tight font-normal">
+                                <span className="block text-[38px] sm:text-5xl lg:text-[60px] leading-[1.1]">Saudi Taxi Service</span>
+                                <span className="block mt-4 text-xl sm:text-2xl lg:text-[28px] leading-snug text-white/90">
+                                    Umrah, Airport &amp; Intercity Transfers <span className="text-luxury-gold">Across Saudi Arabia</span>
+                                </span>
                             </h1>
 
                             <div className="h-1 w-24 bg-luxury-gold mb-7 rounded-full"></div>
 
                             <p className="text-white/80 text-[16px] font-normal leading-[24px] max-w-2xl mb-8 drop-shadow-md text-center lg:text-left">
-                                Book your <strong>private Umrah taxi</strong> with ease. We specialize in <strong>airport taxi Jeddah to Makkah</strong>, reliable <strong>Makkah to Madinah taxi</strong> transfers, <strong>Taif taxi</strong> services, and <strong>umrah transport Makkah</strong> tours.
+                                Book your <strong>private Umrah taxi</strong> with ease. We specialize in <strong>airport taxi Jeddah to Makkah</strong>, reliable <strong>Makkah to Madinah taxi</strong> transfers, <strong>Taif taxi</strong> services and <strong>umrah transport Makkah</strong> tours, plus Riyadh, Dammam, AlUla, Abha and every major city in the Kingdom.
                                 <span className="block mt-4 text-luxury-gold font-bold uppercase tracking-widest text-sm">✓ Fixed 2026 Rates ✓ Professional Drivers</span>
                             </p>
 

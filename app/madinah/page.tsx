@@ -80,7 +80,7 @@ export default function MadinahCityPage() {
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
                     <span className="text-luxury-gold uppercase tracking-[0.2em] font-bold text-xs mb-4 block">Destination: Madinah</span>
-                    <h1 className="text-[36px] font-serif font-normal mb-6 text-black leading-[48px]">Spiritual Transport in <span className="text-luxury-gold">The Radiant City</span></h1>
+                    <h2 className="text-[36px] font-serif font-normal mb-6 text-black leading-[48px]">Spiritual Transport in <span className="text-luxury-gold">The Radiant City</span></h2>
                     <div className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] mb-12 border-l-4 border-luxury-gold pl-6 bg-zinc-50 py-4 rounded-r-xl text-left">
                         <p>
                             Saudi Taxi offers premium <strong>Madinah Taxi</strong> services specializing in transfers from <strong>Prince Mohammad Bin Abdulaziz Airport (MED)</strong> to the <strong>Al-Masjid an-Nabawi (Prophet's Mosque)</strong> central area. We provide 24/7 private rides for <strong>Madinah Ziyarat tours</strong>, with direct access to <strong>Gate 25</strong> and <strong>Gate 7</strong> of the Haram. Our fleet includes <Link href="/fleet" className="text-luxury-gold hover:underline font-bold">7-seater SUVs</Link> and <strong>luxury sedans</strong> for seamless travel to Makkah.

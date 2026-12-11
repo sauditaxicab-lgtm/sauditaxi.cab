@@ -37,7 +37,7 @@ export function EEATBlock() {
                     <div className="lg:w-1/2 space-y-8 text-black">
                         <div>
                             <span className="text-luxury-gold font-bold uppercase tracking-widest text-xs mb-4 block">Our Authority</span>
-                            <h2 className="text-[36px] font-normal font-serif mb-6 leading-[48px]">Elite <span className="text-luxury-gold italic">Taxi Service</span> with Professional Drivers</h2>
+                            <h2 className="text-[36px] font-normal font-serif mb-6 leading-[48px] text-black">Elite <span className="text-luxury-gold italic">Taxi Service</span> with Professional Drivers</h2>
                             <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px]">
                                 Led by industry veterans with over 15 years of experience in Saudi Arabian logistics, Saudi Taxi represents the pinnacle of reliability. We are a specialized taxi service providing professional drivers for all your travel needs, specifically for long-distance routes like <strong>Makkah to Madinah (450km)</strong>, <strong>Madinah to Taif (480km)</strong>, and <strong>Makkah to Jeddah (90km)</strong>. Every guest is treated with the highest level of hospitality and safety, aligned with Vision 2030 transport standards.
                             </p>
@@ -49,7 +49,7 @@ export function EEATBlock() {
                                     <ShieldCheck className="text-luxury-gold" />
                                 </div>
                                 <div>
-                                    <h4 className="font-bold">Fully Licensed</h4>
+                                    <h3 className="text-black text-lg leading-snug font-sans font-bold mb-1">Fully Licensed</h3>
                                     <p className="text-zinc-500 text-sm">GACA and TGA certified for absolute legal compliance.</p>
                                 </div>
                             </div>
@@ -58,7 +58,7 @@ export function EEATBlock() {
                                     <Award className="text-luxury-gold" />
                                 </div>
                                 <div>
-                                    <h4 className="font-bold">15+ Yrs Experience</h4>
+                                    <h3 className="text-black text-lg leading-snug font-sans font-bold mb-1">15+ Yrs Experience</h3>
                                     <p className="text-zinc-500 text-sm">Decades of navigating the Makkah and Madinah routes.</p>
                                 </div>
                             </div>
@@ -67,7 +67,7 @@ export function EEATBlock() {
                                     <Users className="text-luxury-gold" />
                                 </div>
                                 <div>
-                                    <h4 className="font-bold">Pilgrim First</h4>
+                                    <h3 className="text-black text-lg leading-snug font-sans font-bold mb-1">Pilgrim First</h3>
                                     <p className="text-zinc-500 text-sm">Specialized training for Umrah and Hajj hospitality.</p>
                                 </div>
                             </div>
@@ -76,7 +76,7 @@ export function EEATBlock() {
                                     <Star className="text-luxury-gold" />
                                 </div>
                                 <div>
-                                    <h4 className="font-bold">5-Star Rated</h4>
+                                    <h3 className="text-black text-lg leading-snug font-sans font-bold mb-1">5-Star Rated</h3>
                                     <p className="text-zinc-500 text-sm">Consistently top-rated across all local reviewing platforms.</p>
                                 </div>
                             </div>

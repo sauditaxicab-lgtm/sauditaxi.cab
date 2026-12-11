@@ -15,6 +15,8 @@ import { EEATBlock } from "@/components/home/EEATBlock";
 import { ComparisonChart } from "@/components/home/ComparisonChart";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { GccRoutesBanner } from "@/components/home/GccRoutesBanner";
+import { CitiesWeCover } from "@/components/home/CitiesWeCover";
+import { ALL_CITY_LINKS } from "@/lib/cities";
 import { enAlternates } from '@/lib/ar/content';
 
 // Server component: the Navbar and Footer come from ConditionalLayout (rendering
@@ -29,13 +31,14 @@ export default function Home() {
 
       {/* 2. What we do and what it costs */}
       <ServicesGrid />
-      <PopularRoutesTable />
+      <PopularRoutesTable title="Popular Taxi Routes in Saudi Arabia" />
       <HowItWorks />
 
       {/* 3. Cars and proof */}
       <VehicleFleet />
       <FourPillars />
       <ReviewsSection />
+      <CitiesWeCover />
       <GccRoutesBanner />
 
       {/* 4. Detail for readers and search engines */}
@@ -59,12 +62,7 @@ export default function Home() {
           "description": "Professional 24/7 taxi service in Saudi Arabia specializing in Jeddah Airport transfers, Makkah Umrah transport, and Madinah Ziyarat tours.",
           "url": "https://sauditaxi.cab",
           "logo": "https://sauditaxi.cab/logo.png",
-          "areaServed": [
-            { "@type": "City", "name": "Makkah" },
-            { "@type": "City", "name": "Madinah" },
-            { "@type": "City", "name": "Jeddah" },
-            { "@type": "City", "name": "Taif" }
-          ],
+          "areaServed": [{ "@type": "Country", "name": "Saudi Arabia" }, ...ALL_CITY_LINKS.map((c) => ({ "@type": "City", "name": c.name }))],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "Transport Categories",

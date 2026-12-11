@@ -74,7 +74,7 @@ export function IntroductionSection() {
                                         </div>
                                         <span className="text-[10px] font-black uppercase tracking-widest text-luxury-gold">{item.price}</span>
                                     </div>
-                                    <h4 className="text-lg font-bold text-black mb-2">{item.title}</h4>
+                                    <h3 className="text-lg leading-snug font-sans font-bold text-black mb-2">{item.title}</h3>
                                     <p className="text-xs text-zinc-400 leading-relaxed uppercase tracking-wider font-sans">{item.desc}</p>
                                 </motion.div>
                             ))}

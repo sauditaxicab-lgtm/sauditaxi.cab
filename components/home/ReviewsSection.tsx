@@ -57,7 +57,7 @@ export function ReviewsSection() {
                             className="text-[36px] font-serif font-normal text-black leading-[48px]"
                         >
                             Trusted by <span className="text-luxury-gold italic">Thousands</span> <br />
-                            of Sacred Travelers.
+                            of Sacred Travelers
                         </motion.h2>
                     </div>
 

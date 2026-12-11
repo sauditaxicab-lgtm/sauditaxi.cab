@@ -91,9 +91,9 @@ export default function JeddahAirportTaxiPage() {
             {/* 1. ABOVE THE FOLD - INTRO SECTION */}
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
-                    <h1 className="text-3xl md:text-5xl font-serif mb-8 text-black leading-tight">
+                    <h2 className="text-3xl md:text-5xl font-serif mb-8 text-black leading-tight">
                         Trusted <strong>Jeddah Airport Taxi</strong> Service for Umrah and Business (JED)
-                    </h1>
+                    </h2>
                     <div className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] mb-12 border-l-4 border-luxury-gold pl-6 bg-zinc-50 py-4 rounded-r-xl text-left">
                         <p>
                             Saudi Taxi provides premium <strong>Jeddah Airport Taxi (JED)</strong> services with fixed-rate transfers to Makkah and Jeddah city hotels. We operate 24/7 at <strong>Terminal 1 (Gate 4)</strong> and the <strong>North Terminal</strong>, offering real-time flight tracking, 60 minutes of free waiting time, and <strong>GMC Yukon</strong> or <strong>Toyota Camry</strong> fleets for group and individual travel. Our licensed drivers ensure a 15-minute average response time for all <Link href="/services/airport-transfers" className="text-luxury-gold hover:underline font-bold">airport pickups</Link>.

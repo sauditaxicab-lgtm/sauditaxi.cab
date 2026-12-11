@@ -102,7 +102,7 @@ export function SaudiArabiaSection() {
                                 >
                                     <div className="flex items-center gap-3">
                                         <div className="text-luxury-gold">{pillar.icon}</div>
-                                        <h4 className="text-lg font-bold text-black font-sans">{pillar.title}</h4>
+                                        <h3 className="text-lg leading-snug font-bold text-black font-sans mb-0">{pillar.title}</h3>
                                     </div>
                                     <p className="text-sm text-zinc-400 leading-relaxed font-sans">{pillar.desc}</p>
                                 </motion.div>

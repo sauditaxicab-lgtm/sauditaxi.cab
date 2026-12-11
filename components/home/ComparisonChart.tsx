@@ -16,7 +16,7 @@ export function ComparisonChart() {
         <section className="py-24 bg-white text-black">
             <div className="container mx-auto px-6 max-w-4xl">
                 <div className="text-center mb-16">
-                    <h2 className="text-[36px] font-normal font-serif mb-4 leading-[48px]">The Benefit of <span className="text-luxury-gold italic">Private Booking</span></h2>
+                    <h2 className="text-[36px] font-normal font-serif mb-4 leading-[48px] text-black">The Benefit of <span className="text-luxury-gold italic">Private Booking</span></h2>
                     <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] max-w-2xl mx-auto">Why travelers choose Saudi Taxi over standard street cabs or unregulated apps for their spiritual journeys.</p>
                 </div>
 

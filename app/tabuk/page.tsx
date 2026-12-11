@@ -1,0 +1,7 @@
+import { CityPage, cityMetadata } from "@/components/city/CityPage";
+
+export const metadata = cityMetadata("tabuk");
+
+export default function Page() {
+    return <CityPage slug="tabuk" />;
+}

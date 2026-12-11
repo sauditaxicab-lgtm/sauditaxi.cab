@@ -54,9 +54,9 @@ export default function TaifCityPage() {
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
                     <span className="text-luxury-gold uppercase tracking-[0.2em] font-bold text-xs mb-4 block">Destination: Taif</span>
-                    <h1 className="text-[36px] font-serif font-normal mb-8 text-black leading-[48px]">
+                    <h2 className="text-[36px] font-serif font-normal mb-8 text-black leading-[48px]">
                         Professional <strong>Taif Taxi</strong> for City Tours and Transfers
-                    </h1>
+                    </h2>
                     <div className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] space-y-6 text-justify md:text-center">
                         <p>
                             Taif, known for its pleasant weather and stunning mountain landscapes, is a premier destination for both relaxation and spiritual journeys. <Link href="/" className="text-luxury-gold hover:underline font-bold">Saudi Taxi</Link> offers expert transportation services across Taif, ensuring you can visit the <strong>Shubra Palace</strong>, enjoy the <strong>Al Hada</strong> mountain views, or transfer seamlessly to <strong>Makkah</strong> and <strong>Jeddah</strong>.
