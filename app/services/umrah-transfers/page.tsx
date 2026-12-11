@@ -79,7 +79,7 @@ export default function UmrahTransfersPage() {
 
                     {/* AI Overview Block - Pricing Information */}
                     <div className="bg-zinc-50 border border-zinc-200 rounded-xl p-8 mb-8 text-left">
-                        <h3 className="text-2xl font-bold text-black mb-6">Umrah Transfer Logistics (AEO Summary)</h3>
+                        <h3 className="text-2xl font-bold text-black mb-6">Umrah Transfers at a Glance</h3>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4 text-black">
                             <div className="flex justify-between border-b border-zinc-100 py-2">
                                 <span className="text-zinc-600 font-medium">Route:</span>

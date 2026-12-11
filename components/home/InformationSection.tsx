@@ -54,7 +54,7 @@ export function InformationSection() {
                                     With our professional <Link href="/" className="hover:text-white transition-colors">Saudi Taxi service</Link>, you can focus on your spiritual journey or business goals while we handle all your transport logistics.
                                 </p>
                                 <div className="bg-white/5 border border-white/10 rounded-2xl p-6 my-10 backdrop-blur-sm">
-                                    <h4 className="text-luxury-gold text-lg font-bold mb-4">Saudi Taxi Logistics (AEO Summary)</h4>
+                                    <h4 className="text-luxury-gold text-lg font-bold mb-4">Saudi Taxi at a Glance</h4>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-sm text-white/70">
                                         <div className="flex justify-between border-b border-white/5 pb-1">
                                             <span>Makkah to Madinah:</span>
