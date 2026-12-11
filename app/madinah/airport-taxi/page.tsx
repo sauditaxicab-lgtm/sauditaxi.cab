@@ -5,7 +5,6 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
-import Script from 'next/script';
 import Link from 'next/link';
 import { Plane, Building2, MapPin, Shield, Clock, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -232,20 +231,6 @@ export default function MadinahAirportTaxiPage() {
             {/* PAA / FAQs */}
             <FAQSection items={madinahFAQs} title="Madinah Airport Taxi FAQ" className="bg-zinc-900" />
 
-            <Script id="madinah-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": madinahFAQs.map(faq => ({
-                        "@type": "Question",
-                        "name": faq.question,
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": faq.answer
-                        }
-                    }))
-                })
-            }} />
 
             {/* EEAT Section */}
             <section className="py-24 bg-white text-black border-y border-zinc-100">

@@ -5,7 +5,6 @@ import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { MapPin, Shield, Clock, Award, Landmark, Mountain } from "lucide-react";
-import Script from 'next/script';
 import { CTASection } from "@/components/home/CTASection";
 import { enAlternates } from '@/lib/ar/content';
 
@@ -106,7 +105,7 @@ export default function TaifCityPage() {
                 </div>
             </section>
             {/* Local Business Schema - Taif Hub */}
-            <Script id="local-business-taif" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="local-business-taif" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "TaxiService",

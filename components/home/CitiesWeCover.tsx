@@ -5,7 +5,7 @@ import { ALL_CITY_LINKS } from "@/lib/cities";
 // Four display zones keep the grid even; each lists its city pages.
 const ZONES: { name: string; cities: string[] }[] = [
     { name: 'Holy Cities & West Coast', cities: ['Makkah', 'Madinah', 'Jeddah', 'Taif', 'Yanbu'] },
-    { name: 'Central & North', cities: ['Riyadh', 'Qassim', 'Hail', 'Tabuk', 'AlUla'] },
+    { name: 'Central & North', cities: ['Riyadh', 'Riyadh to GCC', 'Qassim', 'Hail', 'Tabuk', 'AlUla'] },
     { name: 'Eastern Province', cities: ['Dammam', 'Al Khobar', 'Jubail', 'Al Ahsa'] },
     { name: 'South & Asir', cities: ['Abha', 'Jazan', 'Najran'] },
 ];

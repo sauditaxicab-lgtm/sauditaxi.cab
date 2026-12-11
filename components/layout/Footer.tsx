@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Youtube, MapPin, Phone, Mail, ArrowRight, Star } from "lucide-react";
-import { FaSnapchat, FaQuora, FaPinterest, FaLinkedin, FaTiktok, FaGoogle, FaFacebookF, FaInstagram, FaTwitter, FaTripadvisor } from "react-icons/fa";
+import { FaSnapchat, FaQuora, FaPinterest, FaLinkedin, FaTiktok, FaGoogle } from "react-icons/fa";
 import { SiTrustpilot } from "react-icons/si";
 import { PaymentIcons } from "./PaymentIcons";
 import { Logo } from "@/components/ui/Logo";
@@ -133,10 +133,6 @@ export function Footer() {
                 {/* Social Icons Grid */}
                 <div className="flex flex-wrap justify-center gap-4 mb-16">
                     {[
-                        { Icon: FaFacebookF, label: 'Facebook', href: '#', color: 'bg-[#3b5998]' },
-                        { Icon: FaInstagram, label: 'Instagram', href: '#', color: 'bg-[#E1306C]' },
-                        { Icon: FaTwitter, label: 'Twitter', href: '#', color: 'bg-[#1DA1F2]' },
-                        { Icon: FaTripadvisor, label: 'TripAdvisor', href: '#', color: 'bg-[#00AF87]' },
                         { Icon: SiTrustpilot, label: 'Trustpilot', href: 'https://www.trustpilot.com/review/sauditaxi.cab', color: 'bg-[#00b67a]' },
                         { Icon: FaGoogle, label: 'Google', href: 'https://g.page/r/CbVn_1c_mHFrEAE', color: 'bg-[#4285F4]' },
                         { Icon: Youtube, label: 'YouTube', href: 'https://www.youtube.com/channel/UCJFtqjUo7W899VhS2tzpujw', color: 'bg-[#FF0000]' },

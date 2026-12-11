@@ -5,7 +5,6 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
-import Script from 'next/script';
 import Link from 'next/link';
 import { Building2, MapPin, Shield, Clock, Star, AlertCircle, CheckCircle2, Award, Landmark } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -290,7 +289,7 @@ export default function MakkahCityPage() {
             />
 
             {/* Local Business Schema - Makkah Hub */}
-            <Script id="local-business-makkah" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="local-business-makkah" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "TaxiService",

@@ -8,7 +8,6 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { Plane, Building2, MapPin, CheckCircle2, DollarSign, Clock, ShieldCheck, User, Car } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import Script from 'next/script';
 import { enAlternates } from '@/lib/ar/content';
 import { ComparisonChart } from "@/components/home/ComparisonChart"; // Reusing this is smart
 
@@ -183,7 +182,7 @@ export default function JeddahToMakkahPage() {
             />
 
             {/* Structured Data for this specific Route Service */}
-            <Script id="route-schema-jeddah-makkah" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="route-schema-jeddah-makkah" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "Service",

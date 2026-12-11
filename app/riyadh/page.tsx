@@ -5,12 +5,11 @@ import { FleetGrid } from "@/components/services/FleetGrid";
 import { FAQSection } from "@/components/home/FAQSection";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { Plane, MapPin, ShieldCheck, Clock, Car } from "lucide-react";
 import { GCC_COUNTRIES, GCC_PLACES, COUNTRY_ORDER, placeLabel, routeHref } from "@/lib/gcc-routes";
 
 export const metadata: Metadata = {
-    title: { absolute: "Riyadh Taxi to Dubai, Doha, Bahrain and Kuwait – GCC Transfers | Saudi Taxi" },
+    title: { absolute: "Riyadh to Dubai, Doha, Bahrain & Kuwait Taxi | Saudi Taxi" },
     description:
         "Private cross-border taxi from Riyadh to every GCC city and airport: Dubai, Abu Dhabi, Doha, Manama, Kuwait City and Muscat, and back to Riyadh. Fixed fares, 24/7.",
     alternates: { canonical: "/riyadh" },
@@ -127,7 +126,7 @@ export default function RiyadhPage() {
                 showFeatures={true}
             />
 
-            <Script
+            <script
                 id="riyadh-gcc-schema"
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{

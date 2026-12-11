@@ -7,7 +7,6 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Script from "next/script";
 import { Plane, MapPin, Clock, Route as RouteIcon, ShieldCheck, Car, FileText, Coffee, Users, ArrowRight, Building2 } from "lucide-react";
 import {
     GCC_COUNTRIES,
@@ -44,7 +43,8 @@ export async function generateMetadata({ params }: { params: Promise<{ route: st
     const route = getGccRoute(slug);
     if (!route) return {};
     const d = describe(route);
-    const title = `${d.routeName} Taxi – Private Cross-Border Car 24/7 | Saudi Taxi`;
+    const long = `${d.routeName} Taxi – Private Cross-Border Car | Saudi Taxi`;
+    const title = long.length <= 65 ? long : `${d.routeName} Taxi | Saudi Taxi`;
     const description = d.fromRiyadh
         ? `Book a private taxi from Riyadh to ${d.label}${d.countrySuffix}. Approx. ${d.place.distanceKm} km, ${d.place.duration} via ${d.country.borderCrossing}. Door-to-door, fixed fare, sedans, GMC and vans.`
         : `Book a private taxi from ${d.label}${d.countrySuffix} to Riyadh. Approx. ${d.place.distanceKm} km, ${d.place.duration} via ${d.country.borderCrossing}. Door-to-door, fixed fare, sedans, GMC and vans.`;
@@ -307,7 +307,7 @@ export default async function GccRoutePage({ params }: { params: Promise<{ route
                 showFeatures={true}
             />
 
-            <Script
+            <script
                 id={`route-schema-${route.slug}`}
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{

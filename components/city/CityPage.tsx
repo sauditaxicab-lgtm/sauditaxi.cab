@@ -164,7 +164,8 @@ export function CityPage({ slug }: { slug: string }) {
                                 </Link>
                             );
                         })}
-                        <Link href="/riyadh/" className="px-5 py-3 rounded-full border border-white/15 text-white hover:border-luxury-gold hover:text-luxury-gold">Riyadh Taxi</Link>
+                        {c.slug !== "riyadh-taxi" && <Link href="/riyadh-taxi/" className="px-5 py-3 rounded-full border border-white/15 text-white hover:border-luxury-gold hover:text-luxury-gold">Riyadh Taxi</Link>}
+                        <Link href="/riyadh/" className="px-5 py-3 rounded-full border border-white/15 text-white hover:border-luxury-gold hover:text-luxury-gold">Riyadh to GCC</Link>
                         <Link href="/makkah/" className="px-5 py-3 rounded-full border border-white/15 text-white hover:border-luxury-gold hover:text-luxury-gold">Makkah Taxi</Link>
                         <Link href="/madinah/" className="px-5 py-3 rounded-full border border-white/15 text-white hover:border-luxury-gold hover:text-luxury-gold">Madinah Taxi</Link>
                     </div>

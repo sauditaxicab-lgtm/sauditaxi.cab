@@ -8,7 +8,6 @@ import { ComparisonChart } from "@/components/home/ComparisonChart";
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { MapPin, Clock, Coffee, ShieldCheck, Armchair, Car } from "lucide-react";
-import Script from 'next/script';
 import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
@@ -169,7 +168,7 @@ export default function MakkahToMadinahPage() {
                 showFeatures={true}
             />
 
-            <Script id="route-schema-makkah-madinah" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="route-schema-makkah-madinah" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "Service",

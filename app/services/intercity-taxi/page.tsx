@@ -9,7 +9,6 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PricingInclusion } from "@/components/services/PricingInclusion";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
-import Script from 'next/script';
 
 export const metadata: Metadata = {
     title: 'Intercity Private Taxi – Luxury Long-Distance Travel across KSA',
@@ -64,7 +63,7 @@ export default function IntercityTaxiPage() {
                 <div className="container mx-auto px-4 text-center max-w-4xl">
                     <h2 className="text-3xl md:text-5xl font-serif mb-6 text-black">Private Transfers from <span className="text-luxury-gold">Mecca to Jeddah</span> and Beyond</h2>
                     <p className="text-black text-lg leading-relaxed mb-8">
-                        Need a reliable <Link href="/jeddah" className="text-luxury-gold hover:underline font-bold">Mecca to Jeddah transfer</Link>? Or looking for comfortable <Link href="/madinah" className="text-luxury-gold hover:underline font-bold">Makkah to Madinah transport</Link> for your large group? <Link href="/" className="text-luxury-gold hover:underline font-bold">Saudi Taxi</Link> offers a dedicated intercity transport booking service that covers every corner of the Kingdom. Avoid the hassle of public transport and enjoy the scenic drive between <Link href="/makkah" className="text-luxury-gold hover:underline">Makkah</Link> and <Link href="/madinah" className="text-luxury-gold hover:underline">Madinah</Link> in the comfort of our modern fleet including <Link href="/fleet/gmc-yukon-xl-luxury-suv-taxi" className="text-luxury-gold hover:underline font-semibold">GMC Yukon XL</Link>, <Link href="/fleet/hyundai-staria-family-van-taxi" className="text-luxury-gold hover:underline font-semibold">Hyundai Staria</Link>, or specialized large-capacity vans.
+                        Need a reliable <Link href="/jeddah" className="text-luxury-gold hover:underline font-bold">Mecca to Jeddah transfer</Link>? Or looking for comfortable <Link href="/madinah" className="text-luxury-gold hover:underline font-bold">Makkah to Madinah transport</Link> for your large group? <Link href="/" className="text-luxury-gold hover:underline font-bold">Saudi Taxi</Link> offers a dedicated intercity transport booking service that covers every corner of the Kingdom. Avoid the hassle of public transport and enjoy the scenic drive between <Link href="/makkah" className="text-luxury-gold hover:underline">Makkah</Link> and <Link href="/madinah" className="text-luxury-gold hover:underline">Madinah</Link> in the comfort of our modern fleet including <Link href="/fleet/gmc-yukon-xl-7-seater-taxi" className="text-luxury-gold hover:underline font-semibold">GMC Yukon XL</Link>, <Link href="/fleet/hyundai-staria-7-seater-taxi" className="text-luxury-gold hover:underline font-semibold">Hyundai Staria</Link>, or specialized large-capacity vans.
                     </p>
 
                     {/* Primary CTAs - Above the Fold */}
@@ -396,20 +395,6 @@ export default function IntercityTaxiPage() {
             {/* FAQ Section with Schema */}
             <FAQSection items={intercityFAQs} title="Intercity Travel FAQ" className="bg-zinc-900" />
 
-            <Script id="intercity-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": intercityFAQs.map(faq => ({
-                        "@type": "Question",
-                        "name": faq.question,
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": faq.answer
-                        }
-                    }))
-                })
-            }} />
 
             {/* Bottom CTA */}
             <CTASection

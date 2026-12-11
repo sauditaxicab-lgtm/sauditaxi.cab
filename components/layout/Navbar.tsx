@@ -45,6 +45,7 @@ const locationsList = [
     { name: "Jeddah Taxi", href: "/jeddah" },
     { name: "Madinah Taxi", href: "/madinah" },
     { name: "Taif Taxi", href: "/taif" },
+    { name: "Riyadh Taxi", href: "/riyadh-taxi" },
     { name: "Riyadh to GCC Taxi", href: "/riyadh" },
     { name: "Dammam Taxi", href: "/dammam" },
     { name: "Al Khobar Taxi", href: "/al-khobar" },

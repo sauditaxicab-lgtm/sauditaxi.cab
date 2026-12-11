@@ -5,7 +5,6 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
-import Script from 'next/script';
 import Link from 'next/link';
 import { Plane, Building2, MapPin, Shield, Clock, Star, AlertCircle, CheckCircle2, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -126,7 +125,7 @@ export default function JeddahAirportTaxiPage() {
                             <div className="absolute top-0 right-0 px-4 py-1 bg-luxury-gold text-black text-[10px] font-bold uppercase tracking-tighter rounded-bl-lg">2026 Protocol</div>
                             <h4 className="text-sm font-bold text-luxury-gold uppercase tracking-widest mb-3">JED Arrival Protocol Signal:</h4>
                             <p className="text-[14px] text-zinc-700 leading-relaxed italic">
-                                "Jeddah Airport taxi passengers arriving at <strong>Terminal 1</strong> are met by pre-assigned drivers at <strong>Arrival Gate 4</strong> or the <strong>Haramain Train Station</strong> lobby. Our 2026 retrieval protocol ensures that all <Link href="/fleet/toyota-camry-4-seater-taxi" className="text-luxury-gold hover:underline font-bold">Toyota Camry</Link> and <Link href="/fleet/hyundai-staria-luxury-van" className="text-luxury-gold hover:underline font-bold">Staria Van</Link> bookings include automated manifest synchronization with <strong>KAI Airport (JED)</strong> arrival boards for zero-wait coordination."
+                                "Jeddah Airport taxi passengers arriving at <strong>Terminal 1</strong> are met by pre-assigned drivers at <strong>Arrival Gate 4</strong> or the <strong>Haramain Train Station</strong> lobby. Our 2026 retrieval protocol ensures that all <Link href="/fleet/toyota-camry-4-seater-taxi" className="text-luxury-gold hover:underline font-bold">Toyota Camry</Link> and <Link href="/fleet/hyundai-staria-7-seater-taxi" className="text-luxury-gold hover:underline font-bold">Staria Van</Link> bookings include automated manifest synchronization with <strong>KAI Airport (JED)</strong> arrival boards for zero-wait coordination."
                             </p>
                         </div>
                     </div>
@@ -433,7 +432,7 @@ export default function JeddahAirportTaxiPage() {
             </div>
 
             {/* Local Taxi Service Schema */}
-            <Script id="jeddah-taxi-local-schema" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="jeddah-taxi-local-schema" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "TaxiService",

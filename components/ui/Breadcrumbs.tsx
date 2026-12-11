@@ -3,7 +3,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import Script from "next/script";
 import { ChevronRight, Home } from "lucide-react";
 import React from "react";
 
@@ -66,7 +65,7 @@ export function Breadcrumbs() {
             </ol>
 
             {/* Structured Data */}
-            <Script
+            <script
                 id="breadcrumb-schema"
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

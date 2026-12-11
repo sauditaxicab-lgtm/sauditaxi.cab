@@ -6,7 +6,6 @@ import { Button } from '@/components/ui/button';
 import { CTASection } from "@/components/home/CTASection";
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { Metadata } from 'next';
-import Script from 'next/script';
 import { BUSINESS_CONFIG } from '@/lib/constants';
 import { FAQAccordion } from '@/components/ui/FAQAccordion';
 import { TableOfContents } from '@/components/ui/TableOfContents';
@@ -317,7 +316,7 @@ export default async function BlogPostPage(props: BlogPostProps) {
             />
 
             {/* Article Schema */}
-            <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify([
                     {
                         "@context": "https://schema.org",

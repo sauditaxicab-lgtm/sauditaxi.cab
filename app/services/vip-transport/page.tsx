@@ -8,10 +8,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PricingInclusion } from "@/components/services/PricingInclusion";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
-import Script from 'next/script';
 
 export const metadata: Metadata = {
-    title: 'VIP Business and Executive Transport – Luxury GMC Yukon and Sedan Service',
+    title: 'VIP Executive Transport – GMC Yukon & Luxury Sedans | Saudi Taxi',
     description: 'Elite VIP transport in Saudi Arabia. Book reliable GMC Yukons and luxury executive sedans for business meetings, diplomatic travel, and VIP Umrah transfers. 24/7 dedicated VIP support.',
     alternates: {
         canonical: '/services/vip-transport',
@@ -125,20 +124,6 @@ export default function VIPTransportPage() {
             {/* FAQ Section with Schema */}
             <FAQSection items={vipFAQs} title="VIP Transport FAQ" className="bg-zinc-900" />
 
-            <Script id="vip-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": vipFAQs.map(faq => ({
-                        "@type": "Question",
-                        "name": faq.question,
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": faq.answer
-                        }
-                    }))
-                })
-            }} />
 
             {/* Bottom CTA */}
             <CTASection

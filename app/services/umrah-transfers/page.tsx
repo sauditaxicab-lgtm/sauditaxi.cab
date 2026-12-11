@@ -8,7 +8,6 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PricingInclusion } from "@/components/services/PricingInclusion";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
-import Script from 'next/script';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -418,7 +417,7 @@ export default function UmrahTransfersPage() {
             {/* FAQ Section with Schema */}
             <FAQSection items={umrahFAQs} title="Umrah Transfers FAQ" className="bg-zinc-900" />
 
-            <Script id="umrah-transfer-schema" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="umrah-transfer-schema" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "TaxiService",
@@ -456,17 +455,7 @@ export default function UmrahTransfersPage() {
                         "description": "Fixed rate private transfers with Meeqat stopover",
                         "priceCurrency": "SAR"
                     },
-                    "mainEntityOfPage": {
-                        "@type": "FAQPage",
-                        "mainEntity": umrahFAQs.map(faq => ({
-                            "@type": "Question",
-                            "name": faq.question,
-                            "acceptedAnswer": {
-                                "@type": "Answer",
-                                "text": faq.answer
-                            }
-                        }))
-                    }
+                    "mainEntityOfPage": "https://sauditaxi.cab/services/umrah-transfers/"
                 })
             }} />
 

@@ -62,7 +62,7 @@ export default function Home() {
           "description": "Professional 24/7 taxi service in Saudi Arabia specializing in Jeddah Airport transfers, Makkah Umrah transport, and Madinah Ziyarat tours.",
           "url": "https://sauditaxi.cab",
           "logo": "https://sauditaxi.cab/logo.png",
-          "areaServed": [{ "@type": "Country", "name": "Saudi Arabia" }, ...ALL_CITY_LINKS.map((c) => ({ "@type": "City", "name": c.name }))],
+          "areaServed": [{ "@type": "Country", "name": "Saudi Arabia" }, ...ALL_CITY_LINKS.filter((c) => !c.name.includes(" to ")).map((c) => ({ "@type": "City", "name": c.name }))],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "Transport Categories",

@@ -8,7 +8,6 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { Plane, Building2, MapPin, Car, Shield, Clock, AlertCircle, CheckCircle2, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import Script from 'next/script';
 import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
@@ -163,7 +162,7 @@ export default function MadinahCityPage() {
                             <div className="absolute top-0 right-0 px-4 py-1 bg-luxury-gold text-black text-[10px] font-bold uppercase tracking-tighter rounded-bl-lg">2026 Protocol</div>
                             <h4 className="text-sm font-bold text-luxury-gold uppercase tracking-widest mb-3">Ziyarat Retrieval Signal:</h4>
                             <p className="text-[14px] text-zinc-700 leading-relaxed italic">
-                                "Madinah Taxi passengers booking <Link href="/services/ziyarat-tours" className="text-luxury-gold hover:underline font-bold">Ziyarat Tours</Link> are provided with 24/7 dedicated dispatch for the <strong>Quba Mosque</strong>, <strong>Seven Mosques</strong>, and <strong>Uhud Martyrs</strong> sites. Our 2026 service protocol includes prioritized parking access for <Link href="/fleet/gmc-yukon-luxury-taxi" className="text-luxury-gold hover:underline font-bold">GMC luxury taxis</Link> at the <strong>MED Airport</strong> VIP terminal and direct drop-off at the <strong>Haramain Train Station</strong>."
+                                "Madinah Taxi passengers booking <Link href="/services/ziyarat-tours" className="text-luxury-gold hover:underline font-bold">Ziyarat Tours</Link> are provided with 24/7 dedicated dispatch for the <strong>Quba Mosque</strong>, <strong>Seven Mosques</strong>, and <strong>Uhud Martyrs</strong> sites. Our 2026 service protocol includes prioritized parking access for <Link href="/fleet/gmc-yukon-xl-7-seater-taxi" className="text-luxury-gold hover:underline font-bold">GMC luxury taxis</Link> at the <strong>MED Airport</strong> VIP terminal and direct drop-off at the <strong>Haramain Train Station</strong>."
                             </p>
                         </div>
                     </div>
@@ -306,7 +305,7 @@ export default function MadinahCityPage() {
             />
 
             {/* Local Business Schema - Madinah Hub */}
-            <Script id="local-business-madinah" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="local-business-madinah" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "TaxiService",

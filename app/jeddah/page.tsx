@@ -8,7 +8,6 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { Plane, Building2, MapPin, Car, Shield, Clock, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import Script from 'next/script';
 import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
@@ -235,7 +234,7 @@ export default function JeddahCityPage() {
             />
 
             {/* Local Business Schema - Jeddah Hub */}
-            <Script id="local-business-jeddah" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="local-business-jeddah" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "TaxiService",

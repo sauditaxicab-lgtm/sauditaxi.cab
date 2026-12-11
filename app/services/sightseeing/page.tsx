@@ -10,7 +10,6 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { PricingInclusion } from "@/components/services/PricingInclusion";
 import { Metadata } from 'next';
-import Script from 'next/script';
 
 export const metadata: Metadata = {
     title: 'Sightseeing Tours | Makkah, Madinah and Jeddah City Tours – Saudi Taxi',
@@ -196,20 +195,6 @@ export default function SightseeingPage() {
             {/* FAQ Section with Schema */}
             <FAQSection items={tourFAQs} title="Frequently Asked Questions" className="bg-zinc-900" />
 
-            <Script id="sightseeing-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": tourFAQs.map(faq => ({
-                        "@type": "Question",
-                        "name": faq.question,
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": faq.answer
-                        }
-                    }))
-                })
-            }} />
 
             {/* How It Works */}
             <ProcessSteps steps={processSteps} title="Start Your City Tour" />

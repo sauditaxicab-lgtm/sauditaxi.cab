@@ -8,12 +8,11 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { PricingInclusion } from "@/components/services/PricingInclusion";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
 import { Metadata } from 'next';
-import Script from 'next/script';
 import Link from 'next/link';
 import { Plane } from "lucide-react";
 
 export const metadata: Metadata = {
-    title: 'Airport Taxi Jeddah and Madinah – Fixed Rate JED/MED Transfers | Saudi Taxi',
+    title: 'Jeddah & Madinah Airport Taxi – JED/MED Transfers | Saudi Taxi',
     description: 'Looking for a reliable Airport Taxi in Jeddah? Saudi Taxi offers the best Jeddah Airport Taxi (JED) and Madinah (MED) transfers at flat rates. 24/7 service, professional drivers, and meet and greet. Book your private ride today.',
     alternates: {
         canonical: '/services/airport-transfers',
@@ -475,23 +474,9 @@ export default function AirportTransfersPage() {
             <FAQSection items={airportFAQs} title="Jeddah and Madinah Airport Taxi FAQ" className="bg-zinc-900" />
 
             {/* FAQ JSON-LD Schema */}
-            <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org",
-                    "@type": "FAQPage",
-                    "mainEntity": airportFAQs.map(faq => ({
-                        "@type": "Question",
-                        "name": faq.question,
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": faq.answer
-                        }
-                    }))
-                })
-            }} />
 
             {/* Service Schema */}
-            <Script id="service-schema" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script id="service-schema" type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "Service",
