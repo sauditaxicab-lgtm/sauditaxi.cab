@@ -3,13 +3,12 @@ import BookingForm from "@/components/booking/BookingForm";
 import { ServiceHero } from "@/components/services/ServiceHero";
 import { Phone, Mail, ShieldCheck, Gem, Clock, Star } from "lucide-react";
 import { CTASection } from "@/components/home/CTASection";
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: "Book Saudi Taxi | Instant Umrah and Airport Transfer",
     description: "Book reliable taxi in Saudi Arabia instantly. Reliable Umrah, airport and intercity transfers in Makkah, Madinah and Jeddah. 24/7 availability.",
-    alternates: {
-        canonical: '/booking',
-    },
+    alternates: enAlternates('/booking'),
 };
 
 

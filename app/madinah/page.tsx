@@ -9,13 +9,12 @@ import Link from 'next/link';
 import { Plane, Building2, MapPin, Car, Shield, Clock, AlertCircle, CheckCircle2, Award } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Script from 'next/script';
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: 'Madinah Taxi Service – Reliable Ziyarat and Airport Transfers',
     description: 'Book a reliable Madinah Taxi. Transfers from Prince Mohammad Airport (MED) to Masjid Nabawi and Makkah. Professional drivers for Ziyarat tours.',
-    alternates: {
-        canonical: '/madinah',
-    },
+    alternates: enAlternates('/madinah'),
 };
 
 const madinahSummaryRoutes = [

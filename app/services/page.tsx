@@ -4,13 +4,12 @@ import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Metadata } from "next";
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: 'Saudi Taxi Services – Reliable Umrah and KSA Transport',
     description: 'Explore the full range of Saudi Taxi services including Jeddah Airport transfers, Umrah transport (Makkah to Madinah), family travel, and VIP intercity rides across the Kingdom.',
-    alternates: {
-        canonical: '/services',
-    },
+    alternates: enAlternates('/services'),
 };
 
 const services = [

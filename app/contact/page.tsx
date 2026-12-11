@@ -5,13 +5,12 @@ import ReadyToBook from "@/components/about/ReadyToBook";
 import { LocationMap } from "@/components/home/LocationMap";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Metadata } from "next";
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: "Contact Saudi Taxi | 24/7 Umrah and Airport Support",
     description: "Contact Saudi Taxi for reliable transport. Available 24/7 for airport transfers and Makkah and Madinah taxi bookings. Instant WhatsApp support.",
-    alternates: {
-        canonical: '/contact',
-    },
+    alternates: enAlternates('/contact'),
 };
 
 export default function ContactPage() {

@@ -8,13 +8,12 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
 import { Metadata } from 'next';
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: 'Saudi Taxi Fleet: Premium Umrah & Airport Transport Fares 2026',
     description: 'Explore our luxury taxi fleet in Saudi Arabia. Professional Toyota Camry, Hyundai Staria, and GMC Yukon transfers. Fixed rates for Jeddah Airport, Makkah, and Madinah.',
-    alternates: {
-        canonical: '/fleet',
-    },
+    alternates: enAlternates('/fleet'),
     openGraph: {
         title: 'Saudi Taxi Fleet | Premium Pilgrimage Transport',
         description: 'Elite vehicle fleet for Umrah and Airport transfers in Saudi Arabia.',

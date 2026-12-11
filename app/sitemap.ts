@@ -59,5 +59,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: route === '' ? 1 : 0.8,
     }))
 
-    return [...staticRoutes, ...blogRoutes]
+    // Arabic twins (see app/ar)
+    const arabicRoutes: MetadataRoute.Sitemap = [
+        '', '/booking', '/contact', '/about', '/services', '/fleet',
+        '/makkah', '/madinah', '/jeddah', '/taif', '/jeddah-to-makkah-taxi', '/makkah-to-madinah-taxi',
+    ].map((route) => ({
+        url: `${baseUrl}/ar${route}/`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly',
+        priority: route === '' ? 0.9 : 0.7,
+    }))
+
+    return [...staticRoutes, ...arabicRoutes, ...blogRoutes]
 }

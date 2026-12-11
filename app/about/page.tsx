@@ -9,13 +9,12 @@ import OurChauffeurs from "@/components/about/OurChauffeurs";
 import WhyChooseUs from "@/components/about/WhyChooseUs";
 import ReadyToBook from "@/components/about/ReadyToBook";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: "About Saudi Taxi | Reliable Umrah and Airport Transport",
     description: "Dedicated taxi service in Saudi Arabia. Trusted for Umrah transfers, airport pickups and intercity travel in Makkah, Madinah and Jeddah.",
-    alternates: {
-        canonical: '/about',
-    },
+    alternates: enAlternates('/about'),
 };
 
 

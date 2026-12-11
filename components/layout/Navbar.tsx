@@ -13,6 +13,14 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Logo } from "@/components/ui/Logo";
 import { BUSINESS_CONFIG, contactHelpers } from "@/lib/constants";
 
+// English pages that have an Arabic twin under /ar (see app/ar).
+const AR_TWINS = ['/', '/booking/', '/contact/', '/about/', '/services/', '/fleet/', '/makkah/', '/madinah/', '/jeddah/', '/taif/', '/jeddah-to-makkah-taxi/', '/makkah-to-madinah-taxi/'];
+function arabicHref(pathname: string) {
+    const p = pathname.endsWith('/') ? pathname : pathname + '/';
+    return AR_TWINS.includes(p) ? (p === '/' ? '/ar/' : '/ar' + p) : '/ar/';
+}
+
+
 const fleetList = [
     { name: "Toyota Camry", href: "/fleet/toyota-camry-4-seater-taxi" },
     { name: "Hyundai Staria", href: "/fleet/hyundai-staria-7-seater-taxi" },
@@ -157,6 +165,11 @@ export function Navbar() {
                         ))}
                     </nav>
 
+                    <Link href={arabicHref(pathname)} hrefLang="ar" lang="ar" dir="rtl"
+                        className="hidden lg:inline-flex items-center h-9 px-3 ml-2 rounded-md border border-white/15 text-white/80 hover:text-white hover:border-white/40 text-sm">
+                        العربية
+                    </Link>
+
                     <div className="h-6 w-[1px] bg-white/10 mx-4 hidden lg:block"></div>
 
                     <Link href="/booking" className="hidden lg:block self-center">
@@ -276,6 +289,12 @@ export function Navbar() {
                                                 )
                                             ))}
                                         </nav>
+
+                                        <Link href={arabicHref(pathname)} hrefLang="ar" lang="ar" dir="rtl"
+                                            onClick={() => setMobileMenuOpen(false)}
+                                            className="mt-6 inline-flex items-center justify-center h-11 w-full rounded-md border border-white/15 text-white text-base">
+                                            النسخة العربية
+                                        </Link>
 
                                         {/* Contact Info in Mobile Menu */}
                                         <div className="mt-10 space-y-6 pt-8 border-t border-white/5">

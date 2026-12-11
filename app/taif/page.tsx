@@ -7,13 +7,12 @@ import Link from 'next/link';
 import { MapPin, Shield, Clock, Award, Landmark, Mountain } from "lucide-react";
 import Script from 'next/script';
 import { CTASection } from "@/components/home/CTASection";
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: 'Taif Taxi Service – Reliable Transfers and City Tours | Saudi Taxi',
     description: 'Book a reliable Taif Taxi for city tours and intercity transfers. Fixed rates for Taif to Makkah, Jeddah Airport, and local sightseeing. Professional drivers available 24/7.',
-    alternates: {
-        canonical: '/taif',
-    },
+    alternates: enAlternates('/taif'),
 };
 
 const taifRoutes = [

@@ -9,13 +9,12 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { MapPin, Clock, Coffee, ShieldCheck, Armchair, Car } from "lucide-react";
 import Script from 'next/script';
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: 'Makkah to Madinah Taxi - Fixed Rates Available | Saudi Taxi',
     description: 'Book a comfortable private taxi from Makkah to Madinah. 4.5-hour journey in GMC/Starias. Door-to-door service, SASCO rest stops, and reliable fixed rates.',
-    alternates: {
-        canonical: '/makkah-to-madinah-taxi',
-    },
+    alternates: enAlternates('/makkah-to-madinah-taxi'),
 };
 
 const routeFAQs = [

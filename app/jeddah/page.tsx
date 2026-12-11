@@ -9,13 +9,12 @@ import Link from 'next/link';
 import { Plane, Building2, MapPin, Car, Shield, Clock, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Script from 'next/script';
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: 'Jeddah Taxi Service – Airport Transfers and Private Rides | Saudi Taxi',
     description: 'Book the best Jeddah Taxi Service. Reliable Airport Transfers (JED), Makkah Umrah Rides, and City Tours. Fixed rates, professional drivers, and 24/7 availability.',
-    alternates: {
-        canonical: '/jeddah',
-    },
+    alternates: enAlternates('/jeddah'),
 };
 
 const jeddahSummaryRoutes = [

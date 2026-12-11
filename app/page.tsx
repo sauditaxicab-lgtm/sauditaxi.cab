@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { HeroSection } from "@/components/home/HeroSection";
 import { SaudiArabiaSection } from "@/components/home/SaudiArabiaSection";
 import { IntroductionSection } from "@/components/home/IntroductionSection";
@@ -14,9 +15,12 @@ import { EEATBlock } from "@/components/home/EEATBlock";
 import { ComparisonChart } from "@/components/home/ComparisonChart";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { GccRoutesBanner } from "@/components/home/GccRoutesBanner";
+import { enAlternates } from '@/lib/ar/content';
 
 // Server component: the Navbar and Footer come from ConditionalLayout (rendering
 // them here too put two navbars on the homepage).
+export const metadata: Metadata = { alternates: enAlternates('') };
+
 export default function Home() {
   return (
     <div className="min-h-screen relative selection:bg-luxury-gold selection:text-black">

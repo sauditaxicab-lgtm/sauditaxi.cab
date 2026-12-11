@@ -9,13 +9,12 @@ import Script from 'next/script';
 import Link from 'next/link';
 import { Building2, MapPin, Shield, Clock, Star, AlertCircle, CheckCircle2, Award, Landmark } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { enAlternates } from '@/lib/ar/content';
 
 export const metadata: Metadata = {
     title: 'Makkah Taxi Service – Reliable Umrah Transfers and Holy Site Tours',
     description: 'Book a reliable Makkah Taxi for Umrah. Fixed rates for Jeddah to Makkah, Holy Mosque transfers, and Ziyarat tours. Professional drivers and quality fleet available 24/7.',
-    alternates: {
-        canonical: '/makkah',
-    },
+    alternates: enAlternates('/makkah'),
 };
 
 const makkahRoutes = [

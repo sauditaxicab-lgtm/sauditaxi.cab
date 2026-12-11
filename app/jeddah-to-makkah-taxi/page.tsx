@@ -9,14 +9,13 @@ import Link from 'next/link';
 import { Plane, Building2, MapPin, CheckCircle2, DollarSign, Clock, ShieldCheck, User, Car } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Script from 'next/script';
+import { enAlternates } from '@/lib/ar/content';
 import { ComparisonChart } from "@/components/home/ComparisonChart"; // Reusing this is smart
 
 export const metadata: Metadata = {
     title: 'Jeddah Airport to Makkah Taxi - Fixed Rates Available | Saudi Taxi',
     description: 'Book a private taxi from Jeddah Airport (JED) to Makkah Hotels and Haram. 24/7 Service, Reliable Fixed Rates, GMC SUVs available. Request a quote now.',
-    alternates: {
-        canonical: '/jeddah-to-makkah-taxi',
-    },
+    alternates: enAlternates('/jeddah-to-makkah-taxi'),
 };
 
 const routeFAQs = [
