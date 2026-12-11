@@ -26,7 +26,7 @@ export function EEATBlock() {
                             />
                             {/* Overlay Trust Banner */}
                             <div className="absolute bottom-0 left-0 right-0 bg-luxury-gold p-6 text-black">
-                                <p className="text-xl font-serif font-thin italic">"Trusted by 5,000+ pilgrims since 2015"</p>
+                                <p className="text-xl font-serif font-normal italic">"Trusted by 5,000+ pilgrims since 2015"</p>
                             </div>
                         </div>
                         {/* Decorative background circle */}
@@ -37,7 +37,7 @@ export function EEATBlock() {
                     <div className="lg:w-1/2 space-y-8 text-black">
                         <div>
                             <span className="text-luxury-gold font-bold uppercase tracking-widest text-xs mb-4 block">Our Authority</span>
-                            <h2 className="text-[36px] font-thin font-serif mb-6 leading-[48px]">Elite <span className="text-luxury-gold italic">Taxi Service</span> with Professional Drivers</h2>
+                            <h2 className="text-[36px] font-normal font-serif mb-6 leading-[48px]">Elite <span className="text-luxury-gold italic">Taxi Service</span> with Professional Drivers</h2>
                             <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px]">
                                 Led by industry veterans with over 15 years of experience in Saudi Arabian logistics, Saudi Taxi represents the pinnacle of reliability. We are a specialized taxi service providing professional drivers for all your travel needs, specifically for long-distance routes like <strong>Makkah to Madinah (450km)</strong>, <strong>Madinah to Taif (480km)</strong>, and <strong>Makkah to Jeddah (90km)</strong>. Every guest is treated with the highest level of hospitality and safety, aligned with Vision 2030 transport standards.
                             </p>

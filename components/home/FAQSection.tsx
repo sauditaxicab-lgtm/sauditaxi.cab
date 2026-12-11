@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
-import Script from "next/script";
 
 const faqs = [
     {
@@ -75,7 +74,7 @@ export function FAQSection({ items, title = "Saudi Taxi FAQ", className = "bg-lu
                     <span className={`uppercase tracking-widest text-xs font-bold block mb-4 ${darkContent ? 'text-luxury-gold-dark' : 'text-luxury-gold'}`}>
                         Common Questions
                     </span>
-                    <h2 className={`text-[36px] font-serif font-thin leading-[48px] ${darkContent ? "text-black" : "text-white"}`}>
+                    <h2 className={`text-[36px] font-serif font-normal leading-[48px] ${darkContent ? "text-black" : "text-white"}`}>
                         {title}
                     </h2>
                 </div>
@@ -125,7 +124,7 @@ export function FAQSection({ items, title = "Saudi Taxi FAQ", className = "bg-lu
                 </div>
             </div>
 
-            <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{
+            <script type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "FAQPage",

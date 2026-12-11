@@ -1,4 +1,3 @@
-import Script from 'next/script'
 
 export default function SchemaOrg() {
     const taxiSchema = {
@@ -186,121 +185,16 @@ export default function SchemaOrg() {
         }
     }
 
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Can I Book A Saudi Taxi For Umrah & Makkah Ziyarat Places?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, we specialize in Umrah transfers between Jeddah, Makkah, and Madinah. We also provide full-day private tours to all major Makkah Ziyarat places including Jabal Al-Noor and Mount Arafat."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Do You Offer Child Seats?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, we provide safe child seats upon request. Please mention this requirement when you book your Saudi Taxi."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is The Price Final or Estimated?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The price you receive is fixed. There are no hidden charges or surge pricing, ensuring you can budget your trip effectively."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Are Your Drivers Licensed?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, all our drivers are fully licensed and experienced with the routes between holy cities. They are professional and respectful."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What If My Flight Is Delayed?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "We monitor flight arrivals at Jeddah and Madinah airports. Your driver will adjust the pickup time accordingly, so you don't need to worry about delays."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How Can I Find A Saudi Taxi Cab Near Me?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "If you need a taxi cab near you in Makkah, Madinah, or Jeddah, our online taxi service is available 24/7. We provide instant bookings and fixed-price cabs that are always near the main airports and holy sites."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the Best Taxi App in Saudi Arabia?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "While there are many taxi apps in Saudi Arabia, Saudi Taxi offers a superior experience for pilgrims and long-distance travelers by providing fixed rates, no surge pricing, and a specialized premium fleet that apps often lack."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Do you provide a 24 hour taxi service in Saudi Arabia?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, we are a fully operational 24 hour taxi service. Whether you require a luxury transfer at noon or a 24 hour airport taxi at midnight, our drivers are available around the clock to ensure your journey is never delayed."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How to Book a Taxi in Saudi Arabia for Umrah?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The easiest way for your Saudi Taxi booking is via our professional WhatsApp service or our online form. Simply provide your pickup point, flight details, and destination to receive an instant fixed-price quote."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is private taxi available from Jeddah to Mecca?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, we provide 24/7 private taxi services from Jeddah Airport (JED) directly to your hotel in Mecca. Our private hire vehicles are pre-booked to ensure a seamless arrival experience."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I book a private taxi from Madinah to Makkah?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Absolutely. We specialize in private taxi transfers from Madinah to Makkah. You can choose from our luxury fleet for a comfortable, non-stop journey between the holy cities."
-                }
-            }
-        ]
-    }
-
-
-
     return (
         <>
-            <Script
-                id="schema-taxi"
-                type="application/ld+json"
+            <script type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(taxiSchema) }}
             />
-            <Script
-                id="schema-org"
-                type="application/ld+json"
+            <script type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
             />
-
-            <Script
-                id="schema-faq"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-            />
+            {/* FAQPage schema is not added site-wide: each page's FAQSection adds one
+                that matches the questions shown on that page (two per page is an error). */}
         </>
     )
 }

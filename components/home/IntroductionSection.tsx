@@ -37,7 +37,7 @@ export function IntroductionSection() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, amount: 0.4 }}
                                 transition={{ duration: 0.4 }}
-                                className="font-serif font-thin text-black leading-[48px] tracking-tighter text-[36px] uppercase"
+                                className="font-serif font-normal text-black leading-[48px] tracking-tighter text-[36px] uppercase"
                             >
                                 Professional <span className="text-luxury-gold italic">Umrah Taxi Service</span> <br />
                                 and Private Transfers

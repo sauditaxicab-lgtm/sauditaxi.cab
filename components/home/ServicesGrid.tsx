@@ -102,7 +102,7 @@ export function ServicesGrid() {
                     <span className="text-luxury-gold uppercase tracking-[0.3em] text-[10px] font-bold block mb-4 border-b border-luxury-gold/20 pb-2 w-fit mx-auto">
                         Dedicated Mobility Solutions
                     </span>
-                    <h2 className="text-[36px] font-serif font-thin text-black mb-6 leading-[48px] uppercase">
+                    <h2 className="text-[36px] font-serif font-normal text-black mb-6 leading-[48px] uppercase">
                         Our Exclusive <span className="text-luxury-gold italic">Saudi Taxi</span> Services
                     </h2>
                     <p className="text-[rgb(31,33,43)] leading-[24px] text-[16px] font-normal max-w-2xl mx-auto">
@@ -126,8 +126,12 @@ export function ServicesGrid() {
                     onDragStart={() => setIsDragging(true)}
                     onDragEnd={() => setIsDragging(false)}
                 >
-                    {duplicatedServices.map((service, index) => (
-                        <Link href={service.link || "/booking"} key={`${service.id}-${index}`}>
+                    {duplicatedServices.map((service, index) => {
+                        // The second copy only exists for the endless scroll: hide it from screen readers and search engines.
+                        const copy = index >= services.length;
+                        const Title = copy ? "div" : "h3";
+                        return (
+                        <Link href={service.link || "/booking"} key={`${service.id}-${index}`} aria-hidden={copy || undefined} tabIndex={copy ? -1 : undefined}>
                             <div
                                 className="relative w-[300px] h-[450px] lg:w-[calc(100vw/5.2)] flex-shrink-0 rounded-md overflow-hidden group shadow-lg select-none"
                             >
@@ -151,9 +155,9 @@ export function ServicesGrid() {
                                     <motion.div
                                         className="transform translate-y-0 group-hover:-translate-y-1 transition-transform duration-300"
                                     >
-                                        <h3 className="text-2xl font-serif font-semibold text-white mb-2 group-hover:text-luxury-gold transition-colors duration-300">
+                                        <Title className="text-2xl font-serif font-semibold text-white mb-2 group-hover:text-luxury-gold transition-colors duration-300">
                                             {service.title}
-                                        </h3>
+                                        </Title>
 
                                         {/* Description */}
                                         <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-out">
@@ -170,7 +174,8 @@ export function ServicesGrid() {
                                 </div>
                             </div>
                         </Link>
-                    ))}
+                        );
+                    })}
                 </motion.div>
             </div>
 

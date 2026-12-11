@@ -25,7 +25,7 @@ export function TwentyFourSeven() {
                                 Always Available
                             </span>
 
-                            <h2 className="text-[36px] font-serif font-thin mb-8 leading-[48px] text-white">
+                            <h2 className="text-[36px] font-serif font-normal mb-8 leading-[48px] text-white">
                                 Reliable <span className="text-luxury-gold italic">24 Hour Taxi</span> <br className="hidden md:block" /> Across the Kingdom
                             </h2>
 
@@ -76,7 +76,7 @@ export function TwentyFourSeven() {
                                 <span className="text-[10px] text-white/70 uppercase font-bold tracking-widest">Operators Online</span>
                             </div>
 
-                            <h3 className="text-[36px] font-serif text-white mb-6 leading-[48px] font-thin">Need a 24 Hour Taxi?</h3>
+                            <h3 className="text-[36px] font-serif text-white mb-6 leading-[48px] font-normal">Need a 24 Hour Taxi?</h3>
 
                             <p className="text-white/60 text-base mb-10 leading-relaxed font-light">
                                 Don't rely on standard apps for late-night airport transfers. Our dedicated <strong>24 hour airport taxi</strong> service guarantees a driver will be waiting.

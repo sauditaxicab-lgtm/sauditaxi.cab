@@ -64,7 +64,7 @@ export function HyundaiStariaContent() {
                     <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-20">
                         <div className="lg:w-1/2 z-10 text-center lg:text-left order-2 lg:order-1">
                             <span className="text-luxury-gold uppercase tracking-[0.3em] font-bold text-[10px] mb-4 block">Luxury Family MPV</span>
-                            <h1 className="mb-6 leading-[48px] text-[36px] font-serif font-thin uppercase tracking-tight">Hyundai Staria – <span className="text-luxury-gold italic">VIP Family MPV</span></h1>
+                            <h1 className="mb-6 leading-[48px] text-[36px] font-serif font-normal uppercase tracking-tight">Hyundai Staria – <span className="text-luxury-gold italic">VIP Family MPV</span></h1>
                             <div className="text-[rgb(255,255,255)] text-[16px] font-normal leading-[24px] mb-8 border-l-4 border-luxury-gold pl-6 bg-white/5 py-4 rounded-r-xl text-left">
                                 <p>
                                     The <strong>Hyundai Staria</strong> is our signature 7-seater luxury MPV for family Umrah travel. We provide fixed-rate <strong>Staria Taxi</strong> services between <strong>Jeddah Airport (JED)</strong>, <strong>Makkah</strong>, and <strong>Madinah</strong>. Featuring futuristic design, dual-zone climate control, and capacity for 5-7 large suitcases, it is the highest-rated choice for families seeking a premium, spacious <strong>private van with driver</strong> in Saudi Arabia.

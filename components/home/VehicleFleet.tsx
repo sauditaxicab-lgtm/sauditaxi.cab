@@ -71,7 +71,7 @@ export function VehicleFleet() {
                     <span className="text-luxury-gold uppercase tracking-widest text-xs font-bold block mb-2">
                         Browse By Vehicle Type
                     </span>
-                    <h2 className="text-white mb-4 text-[36px] font-serif font-thin leading-[48px]">
+                    <h2 className="text-white mb-4 text-[36px] font-serif font-normal leading-[48px]">
                         Explore Our VIP Saudi Taxi Fleet
                     </h2>
                     <p className="text-white/80 text-[16px] font-normal mb-8 max-w-3xl mx-auto leading-[24px]">

@@ -54,7 +54,7 @@ export function ReviewsSection() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="text-[36px] font-serif font-thin text-black leading-[48px]"
+                            className="text-[36px] font-serif font-normal text-black leading-[48px]"
                         >
                             Trusted by <span className="text-luxury-gold italic">Thousands</span> <br />
                             of Sacred Travelers.

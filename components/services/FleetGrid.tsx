@@ -83,7 +83,7 @@ export function FleetGrid() {
                     <span className="text-luxury-gold uppercase tracking-widest text-sm font-bold mb-3 block">
                         Our Exclusive Fleet
                     </span>
-                    <h2 className="text-[36px] font-thin font-serif text-white leading-[48px]">
+                    <h2 className="text-[36px] font-normal font-serif text-white leading-[48px]">
                         Travel in <span className="text-luxury-gold">Quality Comfort</span>
                     </h2>
                 </div>

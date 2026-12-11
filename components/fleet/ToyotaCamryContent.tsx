@@ -64,7 +64,7 @@ export function ToyotaCamryContent() {
                                     <span className="text-[11px] font-black uppercase tracking-[0.2em] text-luxury-gold/90">Verified Fleet</span>
                                 </div>
 
-                                <h1 className="mb-6 md:mb-8 text-black text-[36px] font-serif font-thin leading-[48px] uppercase tracking-tight">Toyota Camry – <span className="text-luxury-gold italic">Elite Sedan</span></h1>
+                                <h1 className="mb-6 md:mb-8 text-black text-[36px] font-serif font-normal leading-[48px] uppercase tracking-tight">Toyota Camry – <span className="text-luxury-gold italic">Elite Sedan</span></h1>
 
                                 <div className="flex flex-wrap items-center gap-3 md:gap-4 mb-6 md:mb-8">
                                     <div className="flex gap-1">
@@ -215,7 +215,7 @@ export function ToyotaCamryContent() {
                 <div className="container mx-auto px-6">
                     <div className="text-center mb-12">
                         <span className="text-luxury-gold uppercase tracking-widest text-xs font-bold block mb-3">Versatile & Reliable</span>
-                        <h2 className="text-[36px] font-serif font-thin text-black leading-[48px]">Perfect For <span className="text-luxury-gold italic">Every Journey</span></h2>
+                        <h2 className="text-[36px] font-serif font-normal text-black leading-[48px]">Perfect For <span className="text-luxury-gold italic">Every Journey</span></h2>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
@@ -250,7 +250,7 @@ export function ToyotaCamryContent() {
             {/* Decision Logic: Trust Cards */}
             <section className="py-16 md:py-32 bg-white">
                 <div className="container mx-auto px-6">
-                    <h2 className="text-[36px] font-serif font-thin text-black mb-16 text-center leading-[48px]">Key Features</h2>
+                    <h2 className="text-[36px] font-serif font-normal text-black mb-16 text-center leading-[48px]">Key Features</h2>
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 md:gap-12">
                         {[
                             { icon: Zap, title: "Zero Wait Promise", desc: "Drivers tracked in real-time. We are at the arrivals gate before you exit.", highlight: false },
@@ -304,7 +304,7 @@ export function ToyotaCamryContent() {
                             </div>
                             <span className="text-white/60 text-[10px] md:text-xs font-bold tracking-widest uppercase">Verified 5.0 Rating</span>
                         </div>
-                        <h2 className="text-white mb-6 text-[36px] font-serif font-thin leading-[48px]">Real Trust From Real Pilgrims</h2>
+                        <h2 className="text-white mb-6 text-[36px] font-serif font-normal leading-[48px]">Real Trust From Real Pilgrims</h2>
                         <p className="text-white/40 text-sm md:text-lg uppercase tracking-widest font-black">Joining 1,200+ Successful Transfers This Month</p>
                     </div>
 
@@ -359,7 +359,7 @@ export function ToyotaCamryContent() {
                         <div className="size-16 md:size-20 bg-luxury-gold/10 rounded-2xl md:rounded-3xl flex items-center justify-center mx-auto mb-6 md:mb-8 border border-luxury-gold/10 animate-pulse">
                             <CheckCircle2 className="text-luxury-gold w-8 h-8 md:w-10 md:h-10" />
                         </div>
-                        <h2 className="text-black mb-4 text-[36px] font-serif font-thin leading-[48px]">We've Processed Your Concerns</h2>
+                        <h2 className="text-black mb-4 text-[36px] font-serif font-normal leading-[48px]">We've Processed Your Concerns</h2>
                         <p className="text-black/40 text-base md:text-lg font-light tracking-wide">Everything you need to know before your journey begins.</p>
                     </div>
 
@@ -410,7 +410,7 @@ export function ToyotaCamryContent() {
                             <Zap size={200} className="text-luxury-gold" />
                         </div>
 
-                        <h3 className="text-[36px] font-serif font-thin mb-10 text-white leading-[48px]">Start Your <span className="text-luxury-gold italic">Sacred Journey</span> Now</h3>
+                        <h3 className="text-[36px] font-serif font-normal mb-10 text-white leading-[48px]">Start Your <span className="text-luxury-gold italic">Sacred Journey</span> Now</h3>
                         <p className="text-white/40 text-[16px] font-normal uppercase tracking-[0.3em] md:tracking-[0.5em] mb-8 md:mb-12">Limited Availability for Next 48 Hours</p>
 
                         <div className="flex flex-col md:flex-row gap-4 md:gap-6 justify-center items-stretch relative z-10">

@@ -1,6 +1,3 @@
-"use client"
-
-import { Navbar } from "@/components/layout/Navbar";
 import { HeroSection } from "@/components/home/HeroSection";
 import { SaudiArabiaSection } from "@/components/home/SaudiArabiaSection";
 import { IntroductionSection } from "@/components/home/IntroductionSection";
@@ -11,40 +8,45 @@ import { VehicleFleet } from "@/components/home/VehicleFleet";
 import { ReviewsSection } from "@/components/home/ReviewsSection";
 import { InformationSection } from "@/components/home/InformationSection";
 import { PopularRoutesTable } from "@/components/services/PopularRoutesTable";
-
 import { FAQSection } from "@/components/home/FAQSection";
 import { CTASection } from "@/components/home/CTASection";
 import { EEATBlock } from "@/components/home/EEATBlock";
 import { ComparisonChart } from "@/components/home/ComparisonChart";
-import Script from "next/script";
+import { HowItWorks } from "@/components/home/HowItWorks";
+import { GccRoutesBanner } from "@/components/home/GccRoutesBanner";
 
+// Server component: the Navbar and Footer come from ConditionalLayout (rendering
+// them here too put two navbars on the homepage).
 export default function Home() {
   return (
-    <main className="min-h-screen relative selection:bg-luxury-gold selection:text-black">
-
-
-      <Navbar />
+    <div className="min-h-screen relative selection:bg-luxury-gold selection:text-black">
+      {/* 1. Book: hero with booking form */}
       <HeroSection />
+
+      {/* 2. What we do and what it costs */}
+      <ServicesGrid />
+      <PopularRoutesTable />
+      <HowItWorks />
+
+      {/* 3. Cars and proof */}
+      <VehicleFleet />
+      <FourPillars />
+      <ReviewsSection />
+      <GccRoutesBanner />
+
+      {/* 4. Detail for readers and search engines */}
       <SaudiArabiaSection />
       <IntroductionSection />
       <TwentyFourSeven />
       <EEATBlock />
-      <FourPillars />
-      <ServicesGrid />
-
-      {/* Route Pricing Table - Transparency Layer */}
-      <PopularRoutesTable />
-
       <ComparisonChart />
-      <VehicleFleet />
-      <ReviewsSection />
-
       <InformationSection />
+      <FAQSection />
 
       <CTASection />
 
       {/* AI-First SEO Schema Layer */}
-      <Script id="homepage-advanced-schema" type="application/ld+json" dangerouslySetInnerHTML={{
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "TaxiService",
@@ -89,6 +91,6 @@ export default function Home() {
           "priceRange": "$$$"
         })
       }} />
-    </main>
+    </div>
   );
 }

@@ -91,7 +91,7 @@ export default function JeddahCityPage() {
             <section className="py-24 bg-white text-black">
                 <div className="container mx-auto px-4 max-w-5xl text-center">
                     <span className="text-luxury-gold uppercase tracking-[0.2em] font-bold text-xs mb-4 block">Destination: Jeddah</span>
-                    <h2 className="text-[36px] font-serif font-thin mb-6 text-black leading-[48px]">Professional <span className="text-luxury-gold">Jeddah Taxi</span> Solutions</h2>
+                    <h2 className="text-[36px] font-serif font-normal mb-6 text-black leading-[48px]">Professional <span className="text-luxury-gold">Jeddah Taxi</span> Solutions</h2>
                     <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] mb-12 border-l-4 border-luxury-gold pl-6 bg-zinc-50 py-4 rounded-r-xl">
                         Saudi Taxi is the primary private transport provider for <Link href="/jeddah/airport-taxi" className="text-luxury-gold hover:underline font-bold">Jeddah Airport (JED)</Link>, with stationary dispatch at <strong>KAIA Terminal 1 (Gate 4)</strong> and the <strong>North Terminal</strong>. We offer guaranteed 60-minute transfers to Makkah at competitive fixed rates. Our Jeddah fleet includes <Link href="/fleet" className="text-luxury-gold hover:underline font-bold">luxury Camry sedans</Link>, <Link href="/fleet/gmc-yukon-xl-7-seater-taxi" className="text-luxury-gold hover:underline font-bold">GMC Yukon XLs</Link>, and <strong>Hyundai MPVs</strong> for families.
                     </p>
@@ -129,7 +129,7 @@ export default function JeddahCityPage() {
             <section className="py-16 bg-zinc-50 border-y border-zinc-200">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <div className="bg-white p-10 rounded-2xl shadow-xl border-l-[6px] border-luxury-gold">
-                        <h2 className="text-[36px] font-serif font-thin text-black mb-8 leading-[48px]">
+                        <h2 className="text-[36px] font-serif font-normal text-black mb-8 leading-[48px]">
                             <Car className="text-luxury-gold inline-block mr-3" />
                             Jeddah Taxi Rates & Quick Info
                         </h2>
@@ -178,7 +178,7 @@ export default function JeddahCityPage() {
             <section className="bg-white pb-24">
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-12">
-                        <h2 className="text-[36px] font-serif font-thin text-black mb-4 leading-[48px]">Available Fleet in Jeddah</h2>
+                        <h2 className="text-[36px] font-serif font-normal text-black mb-4 leading-[48px]">Available Fleet in Jeddah</h2>
                         <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px]">Modern vehicles ranging from sedans to 7-seater SUVs and vans.</p>
                     </div>
                     <FleetGrid />
@@ -190,7 +190,7 @@ export default function JeddahCityPage() {
                 <div className="container mx-auto px-4">
                     <div className="flex flex-col lg:flex-row items-center gap-16">
                         <div className="lg:w-1/2 space-y-8">
-                            <h2 className="text-[36px] font-serif font-thin text-white leading-[48px] pt-10">A Professional Hand in <br /><span className="text-luxury-gold">Jeddah’s Rush</span></h2>
+                            <h2 className="text-[36px] font-serif font-normal text-white leading-[48px] pt-10">A Professional Hand in <br /><span className="text-luxury-gold">Jeddah’s Rush</span></h2>
                             <p className="text-white/80 text-[16px] font-normal leading-[24px]">
                                 We know Jeddah’s traffic patterns, from the Tahliah Street hustle to the calm of the North Corniche. Our drivers use GPS-optimized routes to ensure you always arrive on time, whether for a flight or a prayer.
                             </p>

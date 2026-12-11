@@ -126,7 +126,7 @@ export function Footer() {
                 </p>
 
                 {/* Socials & Reviews Heading */}
-                <h3 className="text-[36px] font-thin font-serif text-white mb-8 leading-[48px]">
+                <h3 className="text-[36px] font-normal font-serif text-white mb-8 leading-[48px]">
                     Leave a Review and Follow Us
                 </h3>
 

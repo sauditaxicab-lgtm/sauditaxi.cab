@@ -168,7 +168,7 @@ export function FourPillars() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, amount: 0.5 }}
                         transition={{ delay: 0.05, duration: 0.3 }}
-                        className="text-[36px] font-serif text-white mb-6 leading-[48px] font-thin"
+                        className="text-[36px] font-serif text-white mb-6 leading-[48px] font-normal"
                     >
                         Why Pilgrims Trust <br />
                         <span className="text-luxury-gold">Saudi Taxi Transport?</span>

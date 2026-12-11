@@ -2,7 +2,9 @@
 
 import { BookingWidget } from "./BookingWidget";
 import { motion } from "framer-motion";
-import { ShieldCheck, Clock, UserCheck, Plane } from "lucide-react";
+import { ShieldCheck, Clock, UserCheck, Plane, Phone } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
+import { BUSINESS_CONFIG, contactHelpers } from "@/lib/constants";
 import Image from "next/image";
 
 export function HeroSection() {
@@ -48,18 +50,30 @@ export function HeroSection() {
                                 Premium KSA Transport
                             </span>
 
-                            <h1 className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] mb-6 text-[36px] uppercase font-serif tracking-tight leading-[48px] font-thin">
-                                <span className="text-luxury-gold italic block text-[24px] tracking-[0.2em] font-sans mb-3 lowercase">Experience the best</span>
+                            <h1 className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] mb-6 text-[34px] sm:text-5xl lg:text-[56px] uppercase font-serif tracking-tight leading-[1.12] font-normal">
+                                <span className="text-luxury-gold italic block text-lg sm:text-2xl tracking-[0.2em] font-serif mb-3 lowercase">Experience the best</span>
                                 SAUDI <br />
                                 <span className="underline decoration-luxury-gold/40 underline-offset-[12px]">UMRAH TAXI SERVICE</span>
                             </h1>
 
-                            <div className="h-1.5 w-32 bg-luxury-gold mb-8 rounded-full"></div>
+                            <div className="h-1 w-24 bg-luxury-gold mb-7 rounded-full"></div>
 
-                            <p className="text-white/80 text-[16px] font-normal leading-[24px] max-w-2xl mb-10 drop-shadow-md text-center lg:text-left">
+                            <p className="text-white/80 text-[16px] font-normal leading-[24px] max-w-2xl mb-8 drop-shadow-md text-center lg:text-left">
                                 Book your <strong>private Umrah taxi</strong> with ease. We specialize in <strong>airport taxi Jeddah to Makkah</strong>, reliable <strong>Makkah to Madinah taxi</strong> transfers, <strong>Taif taxi</strong> services, and <strong>umrah transport Makkah</strong> tours.
                                 <span className="block mt-4 text-luxury-gold font-bold uppercase tracking-widest text-sm">✓ Fixed 2026 Rates ✓ Professional Drivers</span>
                             </p>
+
+                            {/* Fast contact for people who prefer to talk */}
+                            <div className="flex flex-col sm:flex-row gap-3 mb-8 w-full sm:w-auto">
+                                <a href={contactHelpers.getWhatsAppUrl('Hi, I would like to book a taxi.')} target="_blank" rel="noopener noreferrer"
+                                    className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-[#25D366] text-white font-semibold shadow-lg shadow-black/30 hover:bg-[#1ebe5a] transition-colors">
+                                    <FaWhatsapp className="w-5 h-5" aria-hidden="true" /> WhatsApp Booking
+                                </a>
+                                <a href={contactHelpers.getPhoneUrl()}
+                                    className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full border border-white/25 bg-white/5 text-white font-semibold backdrop-blur hover:bg-white/10 transition-colors">
+                                    <Phone className="w-4 h-4 text-luxury-gold" aria-hidden="true" /> {BUSINESS_CONFIG.PHONE_DISPLAY}
+                                </a>
+                            </div>
 
                             {/* Trust Badge - Enhanced Premium Look */}
                             <div

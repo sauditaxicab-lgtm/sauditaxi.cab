@@ -81,7 +81,7 @@ export default function MakkahCityPage() {
             {/* 1. ABOVE THE FOLD - INTRO SECTION */}
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
-                    <h1 className="text-[36px] font-serif font-thin mb-8 text-black leading-[48px]">
+                    <h1 className="text-[36px] font-serif font-normal mb-8 text-black leading-[48px]">
                         Reliable <strong>Makkah Taxi</strong> for Umrah and Ziyarat Transfers
                     </h1>
                     <div className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] mb-12 border-l-4 border-luxury-gold pl-6 bg-zinc-50 py-4 rounded-r-xl text-left">
@@ -271,7 +271,7 @@ export default function MakkahCityPage() {
                 <div className="container mx-auto px-4 max-w-4xl">
                     <div className="p-10 rounded-3xl bg-luxury-black text-white relative overflow-hidden group">
                         <div className="relative z-10">
-                            <h3 className="text-[36px] font-serif font-thin text-luxury-gold mb-4 leading-[48px]">Case Study: Full Day Ziyarat Tour</h3>
+                            <h3 className="text-[36px] font-serif font-normal text-luxury-gold mb-4 leading-[48px]">Case Study: Full Day Ziyarat Tour</h3>
                             <p className="text-white/70 leading-relaxed max-w-2xl">
                                 <strong>Problem:</strong> A family of 8 needing to visit all major holy sites in Makkah within a 4-hour window before their departure.
                                 <br /><strong>Solution:</strong> A Toyota HiAce van with a local guide-driver who coordinated the visit to Hira, Thawr, and Arafat efficiently.

@@ -8,8 +8,8 @@
   --color-luxury-gold-light: #E0C691;
   --color-luxury-gold-dark: #8E7040;
 
-  --font-serif: Jotia, Verdana, Geneva, sans-serif;
-  --font-sans: Graphik, "Graphik Web", Arial, sans-serif;
+  --font-serif: var(--font-display), Jotia, Georgia, serif;
+  --font-sans: var(--font-body), Graphik, "Graphik Web", Arial, sans-serif;
 }
 
 @layer base {
@@ -29,7 +29,7 @@
   h1 {
     font-family: var(--font-serif);
     font-size: 36px;
-    font-weight: 100;
+    font-weight: 400;
     line-height: 48px;
     color: rgb(255, 255, 255);
     @apply mb-6 text-center;

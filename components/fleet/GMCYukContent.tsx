@@ -51,7 +51,7 @@ export function GMCYukonContent() {
                     <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-20">
                         <div className="lg:w-1/2 z-10 text-center lg:text-left order-2 lg:order-1">
                             <span className="text-luxury-gold uppercase tracking-[0.3em] font-bold text-[10px] mb-4 block">VIP Executive SUV</span>
-                            <h1 className="mb-6 leading-[48px] text-[36px] font-serif font-thin uppercase tracking-tight">GMC Yukon XL – <span className="text-luxury-gold italic">Elite VIP SUV</span></h1>
+                            <h1 className="mb-6 leading-[48px] text-[36px] font-serif font-normal uppercase tracking-tight">GMC Yukon XL – <span className="text-luxury-gold italic">Elite VIP SUV</span></h1>
                             <div className="text-[rgb(255,255,255)] text-[16px] font-normal leading-[24px] mb-8 border-l-4 border-luxury-gold pl-6 bg-white/5 py-4 rounded-r-xl text-left">
                                 <p>
                                     The <strong>GMC Yukon XL</strong> is our premier <strong>VIP Taxi</strong> and executive SUV for 7 passengers. Specializing in <strong>VIP Umrah transfers</strong>, we offer fixed-rate services from <strong>Jeddah Airport (JED)</strong> to <strong>Makkah (Jabal Omar)</strong> and <strong>Madinah (Markazia)</strong>. With a dedicated V8 engine and massive boot space for 7 large suitcases, it is the elite choice for dignitaries and high-net-worth pilgrims seeking 24/7 private transport in Saudi Arabia.

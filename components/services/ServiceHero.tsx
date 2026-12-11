@@ -56,7 +56,7 @@ export function ServiceHero({ title, subtitle, description, backgroundImage, onB
                         </div>
 
                         {/* Title with specialized styling for branding */}
-                        <h1 className="text-white mb-8 leading-[48px] text-[36px] font-thin font-serif tracking-tight drop-shadow-2xl">{title.split('–').map((part, i) => (<span key={i} className="block last:text-luxury-gold last:mt-2">{part.trim()}</span>))}</h1>
+                        <h1 className="text-white mb-8 leading-[48px] text-[36px] font-normal font-serif tracking-tight drop-shadow-2xl">{title.split('–').map((part, i) => (<span key={i} className="block last:text-luxury-gold last:mt-2">{part.trim()}</span>))}</h1>
 
                         <motion.div
                             initial={{ opacity: 0, scaleX: 0 }}

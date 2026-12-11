@@ -38,7 +38,7 @@ export function InformationSection() {
                                 Travel Across the Kingdom
                             </span>
 
-                            <h2 className="text-[36px] font-thin font-serif text-white mb-6 md:mb-10 leading-[48px]">
+                            <h2 className="text-[36px] font-normal font-serif text-white mb-6 md:mb-10 leading-[48px]">
                                 Experience <span className="text-luxury-gold italic">Premium</span> <br />
                                 Taxi Service with Driver
                             </h2>

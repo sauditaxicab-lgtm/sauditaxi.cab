@@ -81,7 +81,7 @@ export default function MadinahCityPage() {
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
                     <span className="text-luxury-gold uppercase tracking-[0.2em] font-bold text-xs mb-4 block">Destination: Madinah</span>
-                    <h1 className="text-[36px] font-serif font-thin mb-6 text-black leading-[48px]">Spiritual Transport in <span className="text-luxury-gold">The Radiant City</span></h1>
+                    <h1 className="text-[36px] font-serif font-normal mb-6 text-black leading-[48px]">Spiritual Transport in <span className="text-luxury-gold">The Radiant City</span></h1>
                     <div className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] mb-12 border-l-4 border-luxury-gold pl-6 bg-zinc-50 py-4 rounded-r-xl text-left">
                         <p>
                             Saudi Taxi offers premium <strong>Madinah Taxi</strong> services specializing in transfers from <strong>Prince Mohammad Bin Abdulaziz Airport (MED)</strong> to the <strong>Al-Masjid an-Nabawi (Prophet's Mosque)</strong> central area. We provide 24/7 private rides for <strong>Madinah Ziyarat tours</strong>, with direct access to <strong>Gate 25</strong> and <strong>Gate 7</strong> of the Haram. Our fleet includes <Link href="/fleet" className="text-luxury-gold hover:underline font-bold">7-seater SUVs</Link> and <strong>luxury sedans</strong> for seamless travel to Makkah.
@@ -135,7 +135,7 @@ export default function MadinahCityPage() {
             <section className="py-16 bg-zinc-50 border-y border-zinc-200">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <div className="bg-white p-10 rounded-2xl shadow-xl border-l-[6px] border-luxury-gold">
-                        <h2 className="text-[36px] font-serif font-thin text-black mb-8 leading-[48px]">
+                        <h2 className="text-[36px] font-serif font-normal text-black mb-8 leading-[48px]">
                             <Clock className="text-luxury-gold inline-block mr-3" />
                             Madinah Taxi Logistics & Guide
                         </h2>
@@ -176,7 +176,7 @@ export default function MadinahCityPage() {
                 <div className="container mx-auto px-4">
                     <div className="flex flex-col lg:flex-row items-center gap-16">
                         <div className="lg:w-1/2 space-y-8">
-                            <h2 className="text-[36px] font-serif font-thin text-white leading-[48px] pt-10">Respectful Service in <br /><span className="text-luxury-gold">The City of Peace</span></h2>
+                            <h2 className="text-[36px] font-serif font-normal text-white leading-[48px] pt-10">Respectful Service in <br /><span className="text-luxury-gold">The City of Peace</span></h2>
                             <p className="text-white/80 text-[16px] font-normal leading-[24px]">
                                 We understand the importance of your time in Madinah. Our drivers are trained to provide a quiet, comfortable environment, allowing you to focus on your prayers and reflections. We monitor the local prayer times to ensure your transport never interferes with your schedule.
                             </p>
@@ -214,7 +214,7 @@ export default function MadinahCityPage() {
             {/* 4. COMMON PROBLEMS WE SOLVE */}
             <section className="py-24 bg-white text-black">
                 <div className="container mx-auto px-4 max-w-4xl">
-                    <h2 className="text-[36px] font-serif font-thin mb-10 text-center leading-[48px]">Common Visitor Challenges in Madinah</h2>
+                    <h2 className="text-[36px] font-serif font-normal mb-10 text-center leading-[48px]">Common Visitor Challenges in Madinah</h2>
                     <div className="grid md:grid-cols-2 gap-10">
                         <div className="space-y-4">
                             <div className="flex gap-4">
@@ -262,7 +262,7 @@ export default function MadinahCityPage() {
             <section className="bg-white py-24 border-t border-zinc-100">
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-12">
-                        <h2 className="text-[36px] font-serif font-thin text-black mb-4 leading-[48px]">Reliable Fleet in Madinah</h2>
+                        <h2 className="text-[36px] font-serif font-normal text-black mb-4 leading-[48px]">Reliable Fleet in Madinah</h2>
                         <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px]">Find the perfect vehicle for your visit to the Holy City.</p>
                     </div>
                     <FleetGrid />
@@ -273,7 +273,7 @@ export default function MadinahCityPage() {
             <section className="py-24 bg-zinc-50 border-y border-zinc-200">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
                     <Award className="text-luxury-gold size-16 mx-auto mb-8" />
-                    <h2 className="text-[36px] font-serif font-thin text-black mb-8 leading-[48px]">Trusted Madinah Transport</h2>
+                    <h2 className="text-[36px] font-serif font-normal text-black mb-8 leading-[48px]">Trusted Madinah Transport</h2>
                     <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] mb-8">
                         Operating in Madinah requires specific knowledge of the local regulations and traffic patterns. Our team has over a decade of experience serving pilgrims from around the world. We are fully compliant with all local transport authority regulations and prioritize the safety and comfort of our guests above all else.
                     </p>

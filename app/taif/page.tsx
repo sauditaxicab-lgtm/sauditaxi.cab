@@ -55,7 +55,7 @@ export default function TaifCityPage() {
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
                     <span className="text-luxury-gold uppercase tracking-[0.2em] font-bold text-xs mb-4 block">Destination: Taif</span>
-                    <h1 className="text-[36px] font-serif font-thin mb-8 text-black leading-[48px]">
+                    <h1 className="text-[36px] font-serif font-normal mb-8 text-black leading-[48px]">
                         Professional <strong>Taif Taxi</strong> for City Tours and Transfers
                     </h1>
                     <div className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] space-y-6 text-justify md:text-center">
@@ -79,7 +79,7 @@ export default function TaifCityPage() {
             <section className="bg-white py-24 border-t border-zinc-100">
                 <div className="container mx-auto px-4">
                     <div className="text-center mb-12">
-                        <h2 className="text-[36px] font-serif font-thin text-black mb-4 leading-[48px]">Reliable Fleet in Taif</h2>
+                        <h2 className="text-[36px] font-serif font-normal text-black mb-4 leading-[48px]">Reliable Fleet in Taif</h2>
                         <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px]">Modern vehicles equipped for mountain terrain and long-distance travel.</p>
                     </div>
                     <FleetGrid />
@@ -90,7 +90,7 @@ export default function TaifCityPage() {
             <section className="py-24 bg-zinc-900 border-y border-white/5">
                 <div className="container mx-auto px-4 max-w-4xl text-center">
                     <Award className="text-luxury-gold size-16 mx-auto mb-8" />
-                    <h2 className="text-[36px] font-serif font-thin text-white mb-8 leading-[48px]">Trusted Taif Transport</h2>
+                    <h2 className="text-[36px] font-serif font-normal text-white mb-8 leading-[48px]">Trusted Taif Transport</h2>
                     <p className="text-white/80 text-[16px] font-normal leading-[24px] mb-8">
                         With years of experience in the Makkah and Taif regions, we provide a service that prioritizes safety on mountain routes and punctuality for airport transfers.
                     </p>

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Inter } from "next/font/google"; // Removed
+import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import { ConditionalLayout } from "@/components/layout/ConditionalLayout";
 import SchemaOrg from "@/components/seo/SchemaOrg";
@@ -7,7 +7,9 @@ import { Toaster } from "sonner";
 import Script from "next/script";
 
 
-// Removed Google Font instances
+// Self-hosted by next/font (no request to Google at runtime).
+const display = Playfair_Display({ subsets: ['latin'], weight: ['400', '500', '600', '700'], style: ['normal', 'italic'], display: 'swap', variable: '--font-display' });
+const body = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-body' });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://sauditaxi.cab'),
@@ -59,7 +61,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
         {/* Resource Hints - Establish connections early to reduce critical chain */}
         <link rel="preconnect" href="https://www.transparenttextures.com" crossOrigin="anonymous" />

@@ -75,7 +75,7 @@ export function SaudiArabiaSection() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.1 }}
-                                className="text-[36px] font-thin font-serif text-black leading-[48px] uppercase"
+                                className="text-[36px] font-normal font-serif text-black leading-[48px] uppercase"
                             >
                                 Trusted <span className="text-luxury-gold italic">Saudi Umrah</span> <br />
                                 Taxi Booking
