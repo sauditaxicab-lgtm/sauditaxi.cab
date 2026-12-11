@@ -240,6 +240,42 @@ export default function AirportTransfersPage() {
                             </div>
                             <span className="text-zinc-300 group-hover:text-luxury-gold transition-colors">→</span>
                         </Link>
+                        <Link href="/riyadh/airport-taxi" className="flex items-center justify-between p-6 bg-white border border-zinc-200 rounded-xl hover:border-luxury-gold transition-all group shadow-sm">
+                            <div className="flex items-center gap-4">
+                                <div className="p-3 bg-zinc-100 rounded-lg group-hover:bg-luxury-gold/10 transition-colors">
+                                    <Plane className="text-black group-hover:text-luxury-gold transition-colors" size={24} />
+                                </div>
+                                <div>
+                                    <span className="block font-bold text-black group-hover:text-luxury-gold transition-colors">Riyadh (RUH)</span>
+                                    <span className="text-xs text-zinc-500 uppercase tracking-tighter">King Khalid Transfers</span>
+                                </div>
+                            </div>
+                            <span className="text-zinc-300 group-hover:text-luxury-gold transition-colors">→</span>
+                        </Link>
+                        <Link href="/dammam/airport-taxi" className="flex items-center justify-between p-6 bg-white border border-zinc-200 rounded-xl hover:border-luxury-gold transition-all group shadow-sm">
+                            <div className="flex items-center gap-4">
+                                <div className="p-3 bg-zinc-100 rounded-lg group-hover:bg-luxury-gold/10 transition-colors">
+                                    <Plane className="text-black group-hover:text-luxury-gold transition-colors" size={24} />
+                                </div>
+                                <div>
+                                    <span className="block font-bold text-black group-hover:text-luxury-gold transition-colors">Dammam (DMM)</span>
+                                    <span className="text-xs text-zinc-500 uppercase tracking-tighter">King Fahd Transfers</span>
+                                </div>
+                            </div>
+                            <span className="text-zinc-300 group-hover:text-luxury-gold transition-colors">→</span>
+                        </Link>
+                        <Link href="/taif/airport-taxi" className="flex items-center justify-between p-6 bg-white border border-zinc-200 rounded-xl hover:border-luxury-gold transition-all group shadow-sm">
+                            <div className="flex items-center gap-4">
+                                <div className="p-3 bg-zinc-100 rounded-lg group-hover:bg-luxury-gold/10 transition-colors">
+                                    <Plane className="text-black group-hover:text-luxury-gold transition-colors" size={24} />
+                                </div>
+                                <div>
+                                    <span className="block font-bold text-black group-hover:text-luxury-gold transition-colors">Taif (TIF)</span>
+                                    <span className="text-xs text-zinc-500 uppercase tracking-tighter">Taif Airport Transfers</span>
+                                </div>
+                            </div>
+                            <span className="text-zinc-300 group-hover:text-luxury-gold transition-colors">→</span>
+                        </Link>
                     </div>
                 </div>
             </section>

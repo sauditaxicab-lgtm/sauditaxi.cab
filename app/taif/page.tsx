@@ -31,7 +31,8 @@ const taifRoutes = [
         toIcon: <Landmark size={16} />,
         price: "Ask for Price",
         time: "30 Mins",
-        features: ["Meet and Greet", "Punctual"]
+        features: ["Meet and Greet", "Punctual"],
+        link: "/taif/airport-taxi/"
     }
 ];
 

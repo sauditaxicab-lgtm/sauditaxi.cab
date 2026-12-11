@@ -9,6 +9,7 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { CTASection } from "@/components/home/CTASection";
 import { getCity, type SaudiCity } from "@/lib/cities";
 import { BUSINESS_CONFIG } from "@/lib/constants";
+import { AIRPORTS } from "@/lib/airports";
 
 const BASE = "https://sauditaxi.cab";
 
@@ -28,6 +29,8 @@ const icon = (kind: SaudiCity["routes"][number]["kind"]) =>
 
 export function CityPage({ slug }: { slug: string }) {
     const c = getCity(slug);
+    const ap = AIRPORTS.find((a) => a.cityPage === `/${c.slug}/`);
+    const airportPage = ap ? `/${ap.citySlug}/airport-taxi/` : null;
     const routes = c.routes.map((r) => ({
         from: r.from,
         fromIcon: icon(r.kind === "airport" ? "airport" : "city"),
@@ -90,6 +93,11 @@ export function CityPage({ slug }: { slug: string }) {
                         <Plane className="text-luxury-gold-dark mb-3" size={24} />
                         <h3 className="text-black text-lg font-sans font-bold mb-1">{c.airport.code} Airport Pickup</h3>
                         <p className="text-zinc-600 text-sm leading-6">{c.airport.name}, about {c.airport.drive} to the city. Flight tracking included.</p>
+                        {airportPage && (
+                            <Link href={airportPage} className="inline-block mt-3 text-sm font-semibold text-luxury-gold-dark hover:text-black underline underline-offset-4">
+                                {c.name} airport taxi details
+                            </Link>
+                        )}
                     </div>
                     <div className="rounded-xl bg-white border border-zinc-200 p-6">
                         <Clock className="text-luxury-gold-dark mb-3" size={24} />
