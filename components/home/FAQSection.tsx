@@ -6,8 +6,16 @@ import { Plus, Minus } from "lucide-react";
 
 const faqs = [
     {
+        question: "Which Cities in Saudi Arabia Do You Cover?",
+        answer: "We cover the whole Kingdom: Riyadh, Jeddah, Makkah, Madinah, Taif, Dammam, Al Khobar, Jubail, Al Ahsa, AlUla, Tabuk, Abha, Jazan, Najran, Hail, Qassim and Yanbu, plus the roads between them."
+    },
+    {
+        question: "Do You Offer Taxi From Saudi Arabia to Dubai, Bahrain, Qatar or Kuwait?",
+        answer: "Yes. We run private cross-border rides from Riyadh and the Eastern Province to Dubai, Abu Dhabi, Doha, Manama, Kuwait City and Muscat, and back. Your driver helps you through the border crossing."
+    },
+    {
         question: "Can I Book A Saudi Taxi For Umrah and Makkah Ziyarat Places?",
-        answer: "Yes, we specialize in Umrah transfers between Jeddah, Makkah, and Madinah. We also provide full-day private tours to all major Makkah Ziyarat places including Jabal Al-Noor and Mount Arafat."
+        answer: "Yes. We run Umrah transfers between Jeddah, Makkah and Madinah, and full-day private tours to Makkah and Madinah Ziyarat places such as Jabal Al-Noor and Mount Arafat."
     },
     {
         question: "Do You Offer Child Seats?",
@@ -19,26 +27,26 @@ const faqs = [
     },
     {
         question: "Are Your Drivers Licensed?",
-        answer: "Yes, all our drivers are fully licensed and experienced with the routes between holy cities. They are professional and respectful."
+        answer: "Yes, all our drivers are fully licensed and experienced on Saudi highways, from the Holy Cities to Riyadh, the Eastern Province and the GCC borders. They are professional and respectful."
     },
     {
         question: "What If My Flight Is Delayed?",
-        answer: "We monitor flight arrivals at Jeddah and Madinah airports. Your driver will adjust the pickup time accordingly, so you don't need to worry about delays."
+        answer: "We monitor flight arrivals at Jeddah, Riyadh, Madinah, Dammam and Taif airports. Your driver will adjust the pickup time accordingly, so you don't need to worry about delays."
     },
     {
         question: "How Can I Find A Saudi Taxi Cab Near Me?",
-        answer: "If you need a taxi cab near you in Makkah, Madinah, or Jeddah, our online taxi service is available 24/7. We provide instant bookings and fixed-price cabs that are always near the main airports and holy sites."
+        answer: "Whether you are in Riyadh, Jeddah, Dammam, Makkah or Madinah, our taxi service is available 24/7. Book on WhatsApp or online and a private driver comes to your hotel, home or airport terminal."
     },
     {
         question: "What is the Best Taxi App in Saudi Arabia?",
-        answer: "While there are many taxi apps in Saudi Arabia, Saudi Taxi offers a superior experience for pilgrims and long-distance travelers by providing fixed rates, no surge pricing, and a specialized modern fleet that apps often lack."
+        answer: "While there are many taxi apps in Saudi Arabia, Saudi Taxi offers a better experience for airport, intercity and long-distance travelers by providing fixed rates, no surge pricing, and a specialized modern fleet that apps often lack."
     },
     {
         question: "Do you provide a 24 hour taxi service in Saudi Arabia?",
         answer: "Yes, we are a fully operational 24 hour taxi service. Whether you require a luxury transfer at noon or a 24 hour airport taxi at midnight, our drivers are available around the clock to ensure your journey is never delayed."
     },
     {
-        question: "How to Book a Taxi in Saudi Arabia for Umrah?",
+        question: "How Do I Book a Taxi in Saudi Arabia?",
         answer: "The easiest way for your Saudi Taxi booking is via our professional WhatsApp service or our online form. Simply provide your pickup point, flight details, and destination to receive an instant fixed-price quote."
     },
     {
@@ -46,8 +54,8 @@ const faqs = [
         answer: "Yes, we provide 24/7 private taxi services from Jeddah Airport (JED) directly to your hotel in Mecca. Our private hire vehicles are pre-booked to ensure a seamless arrival experience."
     },
     {
-        question: "Can I book a private taxi from Madinah to Makkah?",
-        answer: "Absolutely. We specialize in private taxi transfers from Madinah to Makkah. You can choose from our luxury fleet for a comfortable, non-stop journey between the holy cities."
+        question: "Can I book a private taxi from Riyadh to Dammam or Jeddah?",
+        answer: "Yes. We drive Riyadh to Dammam and Al Khobar (about 4 hours), Riyadh to Jeddah, and every other intercity route in the Kingdom, with a sedan, van or GMC SUV."
     }
 ];
 

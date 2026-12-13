@@ -21,7 +21,7 @@ export function CitiesWeCover() {
                     <span className="text-luxury-gold-dark uppercase tracking-[0.2em] font-bold text-xs block mb-3">Kingdom-Wide Coverage</span>
                     <h2 id="cities-title" className="text-black text-3xl md:text-4xl leading-tight mb-4">Taxi Service in Every Major Saudi City</h2>
                     <p className="text-[rgb(31,33,43)] text-[16px] leading-[26px]">
-                        From the holy cities of Makkah and Madinah to Riyadh, the Eastern Province, AlUla and the Asir mountains, we provide private airport transfers, city rides and intercity trips across Saudi Arabia.
+                        From Riyadh and the Eastern Province to Jeddah, the Holy Cities, AlUla and the Asir mountains, we provide private airport transfers, city rides and intercity trips in every region of Saudi Arabia, and onward to the GCC.
                     </p>
                 </div>
                 <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-6xl mx-auto">

@@ -22,7 +22,7 @@ export function ReviewsSection() {
                     const mapped = data.result.reviews.map((r: any, idx: number) => ({
                         ...r,
                         id: r.id || `g-review-${idx}`,
-                        location: r.location || "Verified Pilgrim"
+                        location: r.location || "Verified Customer"
                     }));
                     setReviews(mapped);
                 }
@@ -48,7 +48,7 @@ export function ReviewsSection() {
                             viewport={{ once: true }}
                             className="text-luxury-gold uppercase tracking-[0.3em] text-[10px] font-bold block mb-4"
                         >
-                            Pilgrim Testimonials
+                            Customer Testimonials
                         </motion.span>
                         <motion.h2
                             initial={{ opacity: 0, y: 20 }}
@@ -57,7 +57,7 @@ export function ReviewsSection() {
                             className="text-[36px] font-serif font-normal text-black leading-[48px]"
                         >
                             Trusted by <span className="text-luxury-gold italic">Thousands</span> <br />
-                            of Sacred Travelers
+                            of Travelers
                         </motion.h2>
                     </div>
 

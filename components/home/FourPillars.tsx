@@ -8,25 +8,25 @@ const pillars = [
         id: "punctuality",
         title: "Punctuality Guarantee",
         subtitle: "The Saudi Taxi Signature.",
-        description: "We operate on precision, not promises. Whether it's an airport pickup or an Umrah journey, our dedicated service ensures you are always on time. If our driver is not present, your next ride is on us."
+        description: "We operate on precision, not promises. Whether it's an airport pickup, a business trip or an Umrah journey, our dedicated service ensures you are always on time. If our driver is not present, your next ride is on us."
     },
     {
         id: "vetted",
         title: "Experienced Drivers",
         subtitle: "The Face of Saudi Taxi.",
-        description: "Every Saudi Taxi driver is fully licensed and professionally trained. We provide the most comfortable and secure transport for pilgrims visiting the Holy Cities of Makkah and Madinah."
+        description: "Every Saudi Taxi driver is fully licensed and professionally trained. They know the highways from Jeddah to Riyadh, the Eastern Province and the GCC borders as well as the roads to Makkah and Madinah."
     },
     {
         id: "flight",
         title: "24/7 Flight Monitoring",
         subtitle: "Elite Airport Logistics.",
-        description: "Flights don’t always run on schedule, but Saudi Taxi does. Our team monitors your arrival in real-time, providing the most reliable airport transfer service in Jeddah and Madinah."
+        description: "Flights don’t always run on schedule, but Saudi Taxi does. Our team monitors your arrival in real-time, at Jeddah, Riyadh, Madinah, Dammam and Taif airports."
     },
     {
         id: "reviews",
         title: "Verified Excellence",
         subtitle: "Trusted by 10,000+ Guests",
-        description: "Our reputation is built on reliability. From international pilgrims to local families, Saudi Taxi is recognized as the Kingdom's top choice for safety and luxury."
+        description: "Our reputation is built on reliability. From business travelers and pilgrims to local families, Saudi Taxi is recognized as the Kingdom's top choice for safety and luxury."
     }
 ];
 
@@ -170,7 +170,7 @@ export function FourPillars() {
                         transition={{ delay: 0.05, duration: 0.3 }}
                         className="text-[36px] font-serif text-white mb-6 leading-[48px] font-normal"
                     >
-                        Why Pilgrims Trust <br />
+                        Why Travelers Trust <br />
                         <span className="text-luxury-gold">Saudi Taxi Transport?</span>
                     </motion.h2>
                     <motion.p
@@ -180,7 +180,7 @@ export function FourPillars() {
                         transition={{ delay: 0.08, duration: 0.3 }}
                         className="text-white/50 max-w-2xl mx-auto font-normal leading-[24px] text-[16px] uppercase tracking-wider"
                     >
-                        A service built on absolute punctuality, verified safety, and spiritual accountability.
+                        A service built on absolute punctuality, verified safety, and honest service.
                     </motion.p>
                 </div>
 

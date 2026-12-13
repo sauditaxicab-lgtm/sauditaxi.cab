@@ -14,11 +14,11 @@ const body = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-body
 export const metadata: Metadata = {
   metadataBase: new URL('https://sauditaxi.cab'),
   title: "Saudi Taxi Service – Umrah, Airport & Intercity Taxi Across Saudi Arabia | Book Now",
-  description: "Saudi Taxi is a trusted transportation company in Saudi Arabia serving Hajj and Umrah pilgrims and tourists. Book transfers between Makkah, Madinah, Jeddah, Taif, and AlUla sightseeing tours. WhatsApp +966 54 817 4726 for instant booking.",
+  description: "Private taxi across Saudi Arabia and the GCC: airport pickups, intercity rides between Riyadh, Jeddah, Dammam, Makkah and Madinah, Umrah transfers and trips to Dubai, Doha and Bahrain. Book on WhatsApp +966 54 817 4726.",
 
   openGraph: {
     title: "Saudi Taxi Service – Umrah, Airport & Intercity Taxi Across Saudi Arabia | Book Now",
-    description: "Saudi Taxi is a trusted transportation company in Saudi Arabia serving Hajj and Umrah pilgrims and tourists. Book transfers between Makkah, Madinah, Jeddah, Taif, and AlUla sightseeing tours. WhatsApp +966 54 817 4726 for instant booking.",
+    description: "Private taxi across Saudi Arabia and the GCC: airport pickups, intercity rides between Riyadh, Jeddah, Dammam, Makkah and Madinah, Umrah transfers and trips to Dubai, Doha and Bahrain. Book on WhatsApp +966 54 817 4726.",
     url: 'https://sauditaxi.cab',
     siteName: 'Saudi Taxi',
     images: [

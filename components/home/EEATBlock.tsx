@@ -26,7 +26,7 @@ export function EEATBlock() {
                             />
                             {/* Overlay Trust Banner */}
                             <div className="absolute bottom-0 left-0 right-0 bg-luxury-gold p-6 text-black">
-                                <p className="text-xl font-serif font-normal italic">"Trusted by 5,000+ pilgrims since 2015"</p>
+                                <p className="text-xl font-serif font-normal italic">"Trusted by 5,000+ travelers since 2015"</p>
                             </div>
                         </div>
                         {/* Decorative background circle */}
@@ -39,7 +39,7 @@ export function EEATBlock() {
                             <span className="text-luxury-gold font-bold uppercase tracking-widest text-xs mb-4 block">Our Authority</span>
                             <h2 className="text-[36px] font-normal font-serif mb-6 leading-[48px] text-black">Elite <span className="text-luxury-gold italic">Taxi Service</span> with Professional Drivers</h2>
                             <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px]">
-                                Led by industry veterans with over 15 years of experience in Saudi Arabian logistics, Saudi Taxi represents the pinnacle of reliability. We are a specialized taxi service providing professional drivers for all your travel needs, specifically for long-distance routes like <strong>Makkah to Madinah (450km)</strong>, <strong>Madinah to Taif (480km)</strong>, and <strong>Makkah to Jeddah (90km)</strong>. Every guest is treated with the highest level of hospitality and safety, aligned with Vision 2030 transport standards.
+                                Led by industry veterans with over 15 years of experience in Saudi Arabian logistics, Saudi Taxi represents the pinnacle of reliability. We are a specialized taxi service providing professional drivers for all your travel needs, from long-distance routes like <strong>Riyadh to Dammam (400km)</strong>, <strong>Makkah to Madinah (450km)</strong> and <strong>Jeddah to Riyadh (950km)</strong> to cross-border trips to <strong>Bahrain, Qatar and the UAE</strong>. Every guest is treated with the highest level of hospitality and safety, aligned with Vision 2030 transport standards.
                             </p>
                         </div>
 
@@ -59,7 +59,7 @@ export function EEATBlock() {
                                 </div>
                                 <div>
                                     <h3 className="text-black text-lg leading-snug font-sans font-bold mb-1">15+ Yrs Experience</h3>
-                                    <p className="text-zinc-500 text-sm">Decades of navigating the Makkah and Madinah routes.</p>
+                                    <p className="text-zinc-500 text-sm">Years on the roads from the Holy Cities to the Eastern Province.</p>
                                 </div>
                             </div>
                             <div className="flex gap-4">
@@ -67,8 +67,8 @@ export function EEATBlock() {
                                     <Users className="text-luxury-gold" />
                                 </div>
                                 <div>
-                                    <h3 className="text-black text-lg leading-snug font-sans font-bold mb-1">Pilgrim First</h3>
-                                    <p className="text-zinc-500 text-sm">Specialized training for Umrah and Hajj hospitality.</p>
+                                    <h3 className="text-black text-lg leading-snug font-sans font-bold mb-1">Guest First</h3>
+                                    <p className="text-zinc-500 text-sm">Trained for business guests, families and Umrah pilgrims alike.</p>
                                 </div>
                             </div>
                             <div className="flex gap-4">

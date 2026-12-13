@@ -8,39 +8,39 @@ import Image from "next/image";
 
 const vehicles = {
     camry: {
-        title: "Affordable Cabs in Makkah (4 Seater)",
+        title: "Economy Sedan (4 Seater)",
         models: "Toyota Camry",
-        description: "Looking for affordable cabs in Makkah? Our 4-seater sedans are perfect for Jeddah airport to Makkah taxi transfers and solo travelers.",
+        description: "Our most affordable car for airport pickups, city rides and intercity trips anywhere in Saudi Arabia. Ideal for solo travelers and couples.",
         image: "/camry/camry-main.jpeg"
     },
     staria: {
-        title: "Premium Staria Van Makkah",
+        title: "Premium Hyundai Staria Van",
         models: "Hyundai Staria Luxury",
-        description: "The luxury Staria vans Makkah residents and tourists prefer. Experience VIP taxi service in Makkah with our elite 7-seater fleet.",
+        description: "A modern 7-seater van for families and small groups, from Jeddah airport to Makkah or from Riyadh to Dammam and Bahrain.",
         image: "/staria/staria-main.jpeg"
     },
     starex: {
-        title: "7 Seater Taxi Makkah to Madina",
+        title: "7 Seater Family Taxi",
         models: "Hyundai H1 Starex",
-        description: "The most reliable 7 seater taxi Makkah to Madina. Ideal for family taxi Makkah service and comfortable intercity transfers.",
+        description: "A reliable 7-seater for long intercity drives such as Makkah to Madinah, Jeddah to Riyadh or Riyadh to the Eastern Province.",
         image: "/starax/starex-main.jpg"
     },
     gmc: {
-        title: "VIP Taxi Service Makkah (SUV)",
+        title: "VIP GMC Yukon SUV",
         models: "GMC Yukon XL / Suburban",
-        description: "Luxury transport Makkah with our VIP GMC fleet. Best for 7 seater taxi Makkah to Madina trips and executive airport transfers.",
+        description: "Our executive SUV for VIP guests, business travel and cross-border trips to Dubai, Doha, Bahrain and Kuwait.",
         image: "/gmc/gmc-main.jpg"
     },
     hiace: {
-        title: "10 Seater Family Van Makkah",
+        title: "10 Seater Family Van",
         models: "Toyota HiAce (10-12 Seater)",
-        description: "Spacious 10 seater van hire Makkah for group travel. Perfect Hiace rental Makkah for Ziyarat and family airport pickup/dropoff.",
+        description: "A spacious Toyota HiAce for big families and groups with lots of luggage, for airport runs, Ziyarat and intercity travel.",
         image: "/hiace/hiace-main.jpeg"
     },
     coaster: {
-        title: "Group Travel Taxi Makkah (Minibus)",
+        title: "Group Minibus (17+ Seater)",
         models: "Toyota Coaster (17+ Seater)",
-        description: "Large group travel taxi Makkah for Hajj and Umrah groups. High-capacity taxi service Makkah and Madina for all holy sites.",
+        description: "A Toyota Coaster for Umrah groups, company teams, events and tours anywhere in the Kingdom.",
         image: "/coaster/coaster-main.jpg"
     }
 };
@@ -75,7 +75,7 @@ export function VehicleFleet() {
                         Explore Our VIP Saudi Taxi Fleet
                     </h2>
                     <p className="text-white/80 text-[16px] font-normal mb-8 max-w-3xl mx-auto leading-[24px]">
-                        Book our reliable Saudi Taxi services for airport transfers, Makkah to Madinah trips, and luxury travel across Saudi Arabia.
+                        Book our reliable Saudi Taxi services for airport transfers, intercity trips, Umrah journeys and cross-border travel across Saudi Arabia and the GCC.
                     </p>
                     <div className="flex justify-center gap-3 flex-wrap relative z-10">
                         {(Object.keys(vehicles) as VehicleType[]).map((type) => (

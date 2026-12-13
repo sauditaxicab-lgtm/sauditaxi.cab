@@ -11,31 +11,31 @@ import { usePrefersReducedMotion } from "@/lib/motion-config";
 const services = [
     {
         id: "airport",
-        title: "Jeddah Airport to Makkah Ride",
-        description: "Reliable airport taxi pickup. Taxi Book Today for private transfers from Jeddah (KAIA) and Madinah (PRMA) with meet and greet.",
+        title: "Airport Transfers Across KSA",
+        description: "Meet and greet pickups at Jeddah (JED), Riyadh (RUH), Madinah (MED), Dammam (DMM) and Taif (TIF), with your flight tracked.",
         image: "/services/airport_transfer_luxury.png",
         link: "/services/airport-transfers"
     },
     {
         id: "umrah",
-        title: "Reliable Makkah Taxi",
-        description: "Book Now for comfortable spiritual journeys. Dedicated service for pilgrims needing a taxi with driver – 24/7 available.",
+        title: "Umrah & Holy City Transfers",
+        description: "Jeddah to Makkah, Makkah to Madinah and Miqat stops, with drivers who know the Haram hotels and pilgrim timings.",
         image: "/services/umrah_makkah.png",
         link: "/services/umrah-transfers"
     },
     {
         id: "intercity",
-        title: "Makkah Madinah Comfort Ride",
-        description: "Safe intercity travel. Find a reliable taxi near you for trips between Jeddah, Makkah, Madinah, and other major cities.",
+        title: "Intercity Taxi Kingdom-Wide",
+        description: "Door-to-door rides between Riyadh, Jeddah, Dammam, Al Khobar, Makkah, Madinah, Taif, AlUla, Abha and more.",
         image: "/services/intercity_jeddah_madinah.png",
         link: "/services/intercity-taxi"
     },
     {
-        id: "ziyarat",
-        title: "Luxury Taxi for Ziyarat Tours",
-        description: "Guided private tours to holy sites. Experience quality comfort in Makkah and Madinah with knowledgeable drivers.",
-        image: "/services/ziyarat_holy_sites.png",
-        link: "/services/ziyarat-tours"
+        id: "gcc",
+        title: "GCC Cross-Border Taxi",
+        description: "Private rides from Riyadh to Dubai, Abu Dhabi, Doha, Bahrain, Kuwait and Muscat, with help at the border.",
+        image: "/gmc/gmc-main.jpg",
+        link: "/riyadh"
     },
     {
         id: "luxury",
@@ -106,7 +106,7 @@ export function ServicesGrid() {
                         Our Exclusive <span className="text-luxury-gold italic">Saudi Taxi</span> Services
                     </h2>
                     <p className="text-[rgb(31,33,43)] leading-[24px] text-[16px] font-normal max-w-2xl mx-auto">
-                        Experience the gold standard in transportation. Whether you require a <strong>Jeddah Airport Taxi</strong>, an <strong>Umrah transfer</strong>, or a <strong>family ride</strong> across the Kingdom, Saudi Taxi delivers excellence every time.
+                        Experience the gold standard in transportation. Whether you need an <strong>airport pickup</strong>, an <strong>intercity ride</strong> from Riyadh to Dammam, an <strong>Umrah transfer</strong> or a <strong>cross-border trip</strong> to the UAE, Qatar or Bahrain, Saudi Taxi sends a private driver to your door.
                     </p>
                 </div>
             </div>

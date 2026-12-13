@@ -32,7 +32,7 @@ export function TwentyFourSeven() {
                             <div className="w-16 h-1 bg-luxury-gold/30 rounded-full mb-8"></div>
 
                             <p className="text-white/70 text-lg mb-12 leading-relaxed max-w-xl font-light">
-                                Whether it's a 3 AM airport pickup or a late-night transfer between Makkah and Madinah, we are your trusted <strong>24 hour taxi</strong> partner.
+                                Whether it's a 3 AM airport pickup or a late-night drive from Riyadh to Dammam or Makkah to Madinah, we are your trusted <strong>24 hour taxi</strong> partner.
                             </p>
 
                             {/* Trust Anchors - Cardified for rhythm */}

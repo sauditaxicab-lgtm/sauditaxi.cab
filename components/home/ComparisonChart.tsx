@@ -6,7 +6,7 @@ export function ComparisonChart() {
     const comparisons = [
         { feature: "Fixed Rates (No Surge)", us: true, others: false },
         { feature: "Professional Meet and Greet", us: true, others: false },
-        { feature: "Hajj/Umrah Luggage Space", us: true, others: false },
+        { feature: "Large Luggage Space", us: true, others: false },
         { feature: "24/7 Priority WhatsApp Support", us: true, others: false },
         { feature: "No Waiting in Long Queues", us: true, others: false },
         { feature: "Clean, Luxury MPVs (Yukon/Staria)", us: true, others: false },
@@ -17,7 +17,7 @@ export function ComparisonChart() {
             <div className="container mx-auto px-6 max-w-4xl">
                 <div className="text-center mb-16">
                     <h2 className="text-[36px] font-normal font-serif mb-4 leading-[48px] text-black">The Benefit of <span className="text-luxury-gold italic">Private Booking</span></h2>
-                    <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] max-w-2xl mx-auto">Why travelers choose Saudi Taxi over standard street cabs or unregulated apps for their spiritual journeys.</p>
+                    <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px] max-w-2xl mx-auto">Why travelers choose Saudi Taxi over standard street cabs or unregulated apps for every trip.</p>
                 </div>
 
                 <div className="overflow-hidden rounded-2xl border border-zinc-200 shadow-xl">
@@ -55,7 +55,7 @@ export function ComparisonChart() {
 
                 <div className="mt-12 text-center">
                     <p className="text-zinc-400 text-sm italic italic">
-                        *Comparison based on standard service levels for Jeddah to Makkah transfers in 2026.
+                        *Comparison based on standard service levels for airport and intercity transfers in Saudi Arabia in 2026.
                     </p>
                 </div>
             </div>

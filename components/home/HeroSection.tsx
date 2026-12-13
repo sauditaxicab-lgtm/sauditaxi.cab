@@ -47,21 +47,21 @@ export function HeroSection() {
                             className="flex flex-col items-center lg:items-start"
                         >
                             <span className="inline-block px-4 py-2 bg-luxury-gold text-black text-[10px] md:text-xs font-black uppercase tracking-[0.3em] rounded-sm mb-8 shadow-2xl shadow-gold/20 transform -rotate-1">
-                                Premium KSA Transport
+                                Saudi Arabia &amp; GCC Transport
                             </span>
 
                             <p className="text-luxury-gold italic text-lg sm:text-2xl font-serif mb-3">Experience the best</p>
                             <h1 className="text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.5)] mb-6 font-serif tracking-tight font-normal">
                                 <span className="block text-[38px] sm:text-5xl lg:text-[60px] leading-[1.1]">Saudi Taxi Service</span>
                                 <span className="block mt-4 text-xl sm:text-2xl lg:text-[28px] leading-snug text-white/90">
-                                    Umrah, Airport &amp; Intercity Transfers <span className="text-luxury-gold">Across Saudi Arabia</span>
+                                    Airport, Intercity, Umrah &amp; GCC Transfers <span className="text-luxury-gold">Across Saudi Arabia</span>
                                 </span>
                             </h1>
 
                             <div className="h-1 w-24 bg-luxury-gold mb-7 rounded-full"></div>
 
                             <p className="text-white/80 text-[16px] font-normal leading-[24px] max-w-2xl mb-8 drop-shadow-md text-center lg:text-left">
-                                Book your <strong>private Umrah taxi</strong> with ease. We specialize in <strong>airport taxi Jeddah to Makkah</strong>, reliable <strong>Makkah to Madinah taxi</strong> transfers, <strong>Taif taxi</strong> services and <strong>umrah transport Makkah</strong> tours, plus Riyadh, Dammam, AlUla, Abha and every major city in the Kingdom.
+                                One private driver for every trip in the Kingdom: <strong>airport pickups</strong> at Jeddah, Riyadh, Madinah, Dammam and Taif, <strong>intercity taxi</strong> between Riyadh, Jeddah, Makkah, Madinah and the Eastern Province, <strong>Umrah transfers</strong>, and <strong>cross-border rides</strong> to Dubai, Doha, Bahrain, Kuwait and Muscat.
                                 <span className="block mt-4 text-luxury-gold font-bold uppercase tracking-widest text-sm">✓ Fixed 2026 Rates ✓ Professional Drivers</span>
                             </p>
 
@@ -94,7 +94,7 @@ export function HeroSection() {
                                         Trusted by 15,000+ Travelers
                                     </p>
                                     <p className="text-white/50 text-[10px] md:text-xs uppercase tracking-[0.2em] font-medium">
-                                        Verified Saudi Umrah Taxi Booking
+                                        Verified Taxi Booking Across KSA &amp; GCC
                                     </p>
                                 </div>
                             </div>

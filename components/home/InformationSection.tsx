@@ -45,36 +45,36 @@ export function InformationSection() {
 
                             <div className="space-y-8 text-white/80 font-normal text-[16px] leading-[24px] max-w-2xl">
                                 <p className="text-white border-l-4 border-luxury-gold pl-6 py-2 bg-white/5 rounded-r-lg">
-                                    Saudi Taxi provides the fastest private transfers across the Kingdom for 2026. We specialize in <Link href="/services/umrah-transfers" className="text-luxury-gold hover:underline">Umrah transfers</Link> between <strong>Makkah and Madinah (4.5 hours)</strong>, <strong>Jeddah to Makkah (1 hour)</strong>, and <strong>Taif excursions</strong>. All services include 24/7 flight monitoring, professional meet-and-greet at KAIA Terminal 1, and dedicated pilgrim support.
+                                    Saudi Taxi provides private transfers across the whole Kingdom and into the GCC: <strong>Riyadh to Dammam (4 hours)</strong>, <strong>Jeddah to Makkah (1 hour)</strong>, <strong>Makkah to Madinah (4.5 hours)</strong>, <Link href="/riyadh-to-manama-taxi" className="text-luxury-gold hover:underline">Riyadh to Bahrain</Link> and <Link href="/riyadh-to-dubai-taxi" className="text-luxury-gold hover:underline">Riyadh to Dubai</Link>. Every airport pickup includes flight monitoring and meet and greet.
                                 </p>
                                 <p>
-                                    From the holy cities of <Link href="/makkah" className="text-white hover:text-luxury-gold transition-colors font-medium">Makkah</Link> and <Link href="/madinah" className="text-white hover:text-luxury-gold transition-colors font-medium">Madinah</Link> to Jeddah and Taif, we provide a reliable <Link href="/makkah" className="text-white/80 hover:text-luxury-gold font-medium transition-colors">taxi in Mecca</Link>, professional <Link href="/madinah" className="text-white/80 hover:text-luxury-gold font-medium transition-colors">taxi service in medina saudi arabia</Link>, and <Link href="/" className="text-white/80 hover:text-luxury-gold font-medium transition-colors">Saudi Taxi transfers near you</Link> for all passengers.
+                                    From <Link href="/riyadh-taxi" className="text-white hover:text-luxury-gold transition-colors font-medium">Riyadh</Link> and <Link href="/jeddah" className="text-white hover:text-luxury-gold transition-colors font-medium">Jeddah</Link> to <Link href="/makkah" className="text-white hover:text-luxury-gold transition-colors font-medium">Makkah</Link>, <Link href="/madinah" className="text-white hover:text-luxury-gold transition-colors font-medium">Madinah</Link>, <Link href="/dammam" className="text-white hover:text-luxury-gold transition-colors font-medium">Dammam</Link>, <Link href="/al-khobar" className="text-white hover:text-luxury-gold transition-colors font-medium">Al Khobar</Link>, <Link href="/alula" className="text-white hover:text-luxury-gold transition-colors font-medium">AlUla</Link> and <Link href="/abha" className="text-white hover:text-luxury-gold transition-colors font-medium">Abha</Link>, we provide a reliable <Link href="/" className="text-white/80 hover:text-luxury-gold font-medium transition-colors">Saudi taxi near you</Link> for residents, business travelers, tourists and pilgrims.
                                 </p>
                                 <p className="text-white/40 italic text-sm border-t border-white/5 pt-8">
-                                    With our professional <Link href="/" className="hover:text-white transition-colors">Saudi Taxi service</Link>, you can focus on your spiritual journey or business goals while we handle all your transport logistics.
+                                    With our professional <Link href="/" className="hover:text-white transition-colors">Saudi Taxi service</Link>, you can focus on your business, your family or your Umrah while we handle the driving.
                                 </p>
                                 <div className="bg-white/5 border border-white/10 rounded-2xl p-6 my-10 backdrop-blur-sm">
                                     <h3 className="text-luxury-gold text-lg leading-snug font-sans font-bold mb-4">Saudi Taxi at a Glance</h3>
                                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-sm text-white/70">
                                         <div className="flex justify-between border-b border-white/5 pb-1">
-                                            <span>Makkah to Madinah:</span>
-                                            <span className="text-white font-bold">~4.5 Hours</span>
+                                            <span>Riyadh to Dammam:</span>
+                                            <span className="text-white font-bold">~4 Hours</span>
                                         </div>
                                         <div className="flex justify-between border-b border-white/5 pb-1">
-                                            <span>Jeddah Arrivals:</span>
-                                            <span className="text-white font-bold">Terminal 1 / North</span>
+                                            <span>Makkah to Madinah:</span>
+                                            <span className="text-white font-bold">~4.5 Hours</span>
                                         </div>
                                         <div className="flex justify-between border-b border-white/5 pb-1">
                                             <span>Airport Meet & Greet:</span>
                                             <span className="text-white font-bold">Included</span>
                                         </div>
                                         <div className="flex justify-between border-b border-white/5 pb-1">
-                                            <span>Meeqat (Ihram) Stop:</span>
-                                            <span className="text-white font-bold">Complimentary</span>
+                                            <span>Riyadh to Dubai:</span>
+                                            <span className="text-white font-bold">~10 Hours</span>
                                         </div>
                                     </div>
                                     <p className="text-[10px] text-white/30 mt-3 italic uppercase tracking-[0.2em]">
-                                        *Fastest private taxi service for pilgrims and tourists in Saudi Arabia 2026.
+                                        *Approximate driving times. Your driver will confirm the exact time when you book.
                                     </p>
                                 </div>
                             </div>
@@ -82,7 +82,7 @@ export function InformationSection() {
                             <div className="mt-12 flex flex-col sm:flex-row gap-6">
                                 <Link href="/booking">
                                     <Button variant="gold" className="bg-luxury-gold hover:bg-white text-black h-14 px-10 rounded-xl font-bold tracking-[0.1em] text-xs uppercase shadow-[0_15px_30px_-5px_rgba(212,175,55,0.3)] transition-all active:scale-[0.98]">
-                                        BOOK YOUR TOUR NOW
+                                        BOOK YOUR RIDE NOW
                                     </Button>
                                 </Link>
                                 <div className="flex items-center gap-4 px-6 border-l border-white/10">
@@ -107,8 +107,8 @@ export function InformationSection() {
 
                             <div className="relative z-10 rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-20px_rgba(0,0,0,0.6)] border border-white/5 aspect-[4/5]">
                                 <Image
-                                    src="/about/makkah_skyline_premium.png"
-                                    alt="Makkah Skyline"
+                                    src="/gmc/gmc-main.jpg"
+                                    alt="Saudi Taxi GMC Yukon for intercity and GCC trips"
                                     fill
                                     className="object-cover transform scale-100 group-hover:scale-105 transition-transform duration-[4s]"
                                     sizes="(max-width: 768px) 100vw, 40vw"
@@ -116,7 +116,7 @@ export function InformationSection() {
                                 {/* Bottom Content Overlay */}
                                 <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black via-black/40 to-transparent">
                                     <p className="text-luxury-gold text-xs font-bold tracking-widest uppercase mb-1">Serving All Regions</p>
-                                    <p className="text-white/70 text-[10px] font-medium leading-relaxed">Makkah • Madinah • Jeddah • Riyadh • Taif</p>
+                                    <p className="text-white/70 text-[10px] font-medium leading-relaxed">Riyadh • Jeddah • Makkah • Madinah • Dammam • AlUla • GCC</p>
                                 </div>
                             </div>
                         </motion.div>

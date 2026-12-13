@@ -25,7 +25,7 @@ export function SaudiArabiaSection() {
                         <div className="relative h-full min-h-[500px] rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white group-hover:shadow-luxury-gold/20 transition-all duration-700">
                             <Image
                                 src="/about/makkah_skyline_premium.png"
-                                alt="Saudi Umrah Taxi Booking"
+                                alt="Saudi Taxi private transfers across Saudi Arabia"
                                 fill
                                 className="object-cover transform group-hover:scale-105 transition-transform duration-[4s] ease-out"
                             />
@@ -38,7 +38,7 @@ export function SaudiArabiaSection() {
                                     <span className="text-[10px] font-black uppercase tracking-[0.2em]">Authorized Transport</span>
                                 </div>
                                 <p className="text-white text-[16px] font-serif italic font-light">
-                                    "Your reliable choice for <strong>private Umrah taxi</strong> across all major Saudi landmarks."
+                                    "Your reliable choice for a <strong>private taxi</strong> in every major Saudi city."
                                 </p>
                             </div>
                         </div>
@@ -77,19 +77,19 @@ export function SaudiArabiaSection() {
                                 transition={{ delay: 0.1 }}
                                 className="text-[36px] font-normal font-serif text-black leading-[48px] uppercase"
                             >
-                                Trusted <span className="text-luxury-gold italic">Saudi Umrah</span> <br />
+                                Trusted <span className="text-luxury-gold italic">Saudi Arabia</span> <br />
                                 Taxi Booking
                             </motion.h2>
 
                             <p className="text-[rgb(31,33,43)] text-[16px] font-normal leading-[24px]">
-                                <strong className="text-black font-bold">Saudi Taxi</strong> is more than just a ride; we are your dedicated travel partner in the Kingdom. Whether you need a <strong>umrah taxi service</strong> for local commutes or long-distance <strong>Makkah to Madinah taxi</strong> transfers, our fleet and drivers represent the pinnacle of Saudi hospitality.
+                                <strong className="text-black font-bold">Saudi Taxi</strong> is more than just a ride; we are your dedicated travel partner in the Kingdom. Whether you need a city ride in <strong>Riyadh</strong>, an airport pickup in <strong>Dammam</strong>, an <strong>Umrah transfer</strong> from Jeddah to Makkah or a long drive to <strong>AlUla</strong> or <strong>Dubai</strong>, our fleet and drivers bring Saudi hospitality to every trip.
                             </p>
                         </div>
 
                         {/* Authority Pillars */}
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
                             {[
-                                { title: "Kingdom-Wide", icon: <Map className="w-5 h-5" />, desc: "Coverage spanning Jeddah, Makkah, Madinah, and Riyadh." },
+                                { title: "Kingdom-Wide", icon: <Map className="w-5 h-5" />, desc: "Every region of the Kingdom, 5 airports and the GCC capitals by road." },
                                 { title: "Fixed Transparency", icon: <CheckCircle className="w-5 h-5" />, desc: "Zero hidden fees with upfront pricing for all routes." }
                             ].map((pillar, idx) => (
                                 <motion.div
@@ -114,9 +114,13 @@ export function SaudiArabiaSection() {
                             <p className="text-[10px] font-black uppercase tracking-[0.2em] text-zinc-400 mb-6 font-sans">Discover Regional Hubs</p>
                             <div className="flex flex-wrap gap-4">
                                 {[
+                                    { name: "Riyadh Taxi", href: "/riyadh-taxi" },
                                     { name: "Jeddah Taxi", href: "/jeddah" },
                                     { name: "Makkah Taxi", href: "/makkah" },
                                     { name: "Madinah Taxi", href: "/madinah" },
+                                    { name: "Dammam Taxi", href: "/dammam" },
+                                    { name: "AlUla Taxi", href: "/alula" },
+                                    { name: "GCC Routes", href: "/riyadh" },
                                     { name: "Airport Service", href: "/services/airport-transfers" },
                                 ].map((city) => (
                                     <Link

@@ -29,7 +29,7 @@ export function IntroductionSection() {
                                 <span className="flex h-3 w-3 relative">
                                     <span className="relative inline-flex rounded-full h-3 w-3 bg-luxury-gold"></span>
                                 </span>
-                                <span className="text-[10px] uppercase font-black tracking-[0.25em] text-zinc-900 font-sans">Premium Umrah Transport Makkah</span>
+                                <span className="text-[10px] uppercase font-black tracking-[0.25em] text-zinc-900 font-sans">Umrah &amp; Holy City Transport</span>
                             </motion.div>
 
                             <motion.h2

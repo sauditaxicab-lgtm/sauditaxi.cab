@@ -57,13 +57,30 @@ const defaultRoutes: Route[] = [
     }
 ];
 
+// Homepage mix: airports, Umrah, intercity and GCC, so the table reflects the
+// whole Kingdom rather than only the Holy Cities. Kept here because route icons
+// are JSX and this module is a client component.
+const nationwideRoutes: Route[] = [
+    { from: "Jeddah Airport (JED)", fromIcon: <Plane size={16} />, to: "Makkah Hotels / Haram", toIcon: <Building2 size={16} />, price: "Contact for Quote", time: "60-90 Mins", features: ["Meet and Greet", "Miqat Stop"], link: "/jeddah-to-makkah-taxi" },
+    { from: "Riyadh Airport (RUH)", fromIcon: <Plane size={16} />, to: "Riyadh City / Olaya", toIcon: <Building2 size={16} />, price: "Contact for Quote", time: "30-45 Mins", features: ["Meet and Greet", "Flight Tracking"], link: "/riyadh/airport-taxi" },
+    { from: "Makkah", fromIcon: <MapPin size={16} />, to: "Madinah (Any Hotel)", toIcon: <MapPin size={16} />, price: "Contact for Quote", time: "4.5 Hours", features: ["Professional Driver", "Refreshment Stops"], link: "/makkah-to-madinah-taxi" },
+    { from: "Riyadh", fromIcon: <MapPin size={16} />, to: "Dammam / Al Khobar", toIcon: <MapPin size={16} />, price: "Contact for Quote", time: "About 4 Hours", features: ["Door to Door", "Business Travel"], link: "/riyadh-taxi" },
+    { from: "Dammam / Al Khobar", fromIcon: <MapPin size={16} />, to: "Bahrain (Manama)", toIcon: <MapPin size={16} />, price: "Contact for Quote", time: "1-1.5 Hours + Causeway", features: ["Border Help", "Return Trips"], link: "/dammam" },
+    { from: "Madinah", fromIcon: <MapPin size={16} />, to: "AlUla", toIcon: <MapPin size={16} />, price: "Contact for Quote", time: "About 4 Hours", features: ["Day Trips", "Sightseeing Stops"], link: "/alula" },
+    { from: "Riyadh", fromIcon: <MapPin size={16} />, to: "Dubai (UAE)", toIcon: <Building2 size={16} />, price: "Contact for Quote", time: "10-11 Hours", features: ["Cross-Border", "Executive SUV"], link: "/riyadh-to-dubai-taxi" },
+];
+
 export function PopularRoutesTable({
     title = "KSA Taxi Fares and Popular Routes",
-    routes = defaultRoutes
+    routes,
+    preset,
 }: {
     title?: string;
     routes?: Route[];
+    /** "nationwide" shows Kingdom-wide and GCC routes instead of the Holy City defaults. */
+    preset?: "nationwide";
 }) {
+    routes = routes ?? (preset === "nationwide" ? nationwideRoutes : defaultRoutes);
     return (
         <section className="py-24 bg-white overflow-hidden">
             <div className="container mx-auto px-4 max-w-6xl">
@@ -71,7 +88,7 @@ export function PopularRoutesTable({
                     <span className="text-luxury-gold uppercase tracking-[0.2em] font-bold text-xs mb-4 block">Transparent Pricing</span>
                     <h2 className="text-[36px] font-normal font-serif text-black mb-6 leading-[48px]">{title}</h2>
                     <p className="text-[rgb(31,33,43)] text-[16px] font-normal max-w-2xl mx-auto leading-[24px]">
-                        Explore our fixed-rate taxi fares between major hubs. Our prices are all-inclusive with no hidden surprises, tailored for pilgrims and travelers.
+                        Explore our fixed-rate taxi fares between major hubs. Our prices are all-inclusive with no hidden surprises, for residents, business travelers, tourists and pilgrims.
                     </p>
                 </div>
 

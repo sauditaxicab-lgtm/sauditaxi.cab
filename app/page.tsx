@@ -31,15 +31,15 @@ export default function Home() {
 
       {/* 2. What we do and what it costs */}
       <ServicesGrid />
-      <PopularRoutesTable title="Popular Taxi Routes in Saudi Arabia" />
+      <CitiesWeCover />
+      <GccRoutesBanner />
+      <PopularRoutesTable title="Popular Taxi Routes in Saudi Arabia & the GCC" preset="nationwide" />
       <HowItWorks />
 
       {/* 3. Cars and proof */}
       <VehicleFleet />
       <FourPillars />
       <ReviewsSection />
-      <CitiesWeCover />
-      <GccRoutesBanner />
 
       {/* 4. Detail for readers and search engines */}
       <SaudiArabiaSection />
@@ -57,12 +57,12 @@ export default function Home() {
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "TaxiService",
-          "name": "Saudi Taxi - Executive Transport & Umrah Transfers",
+          "name": "Saudi Taxi – Airport, Intercity, Umrah & GCC Transfers",
           "alternateName": "SaudiTaxi.cab",
-          "description": "Professional 24/7 taxi service in Saudi Arabia specializing in Jeddah Airport transfers, Makkah Umrah transport, and Madinah Ziyarat tours.",
+          "description": "Private 24/7 taxi service across Saudi Arabia: airport transfers in Jeddah, Riyadh, Madinah, Dammam and Taif, intercity rides between every major city, Umrah transfers, and cross-border trips to the UAE, Qatar, Bahrain, Kuwait and Oman.",
           "url": "https://sauditaxi.cab",
           "logo": "https://sauditaxi.cab/logo.png",
-          "areaServed": [{ "@type": "Country", "name": "Saudi Arabia" }, ...ALL_CITY_LINKS.filter((c) => !c.name.includes(" to ")).map((c) => ({ "@type": "City", "name": c.name }))],
+          "areaServed": [{ "@type": "Country", "name": "Saudi Arabia" }, ...ALL_CITY_LINKS.filter((c) => !c.name.includes(" to ")).map((c) => ({ "@type": "City", "name": c.name })), ...["United Arab Emirates", "Qatar", "Bahrain", "Kuwait", "Oman"].map((name) => ({ "@type": "Country", name }))],
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "Transport Categories",
@@ -71,14 +71,28 @@ export default function Home() {
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "Jeddah Airport to Makkah Taxi"
+                  "name": "Airport Transfers in Saudi Arabia"
                 }
               },
               {
                 "@type": "Offer",
                 "itemOffered": {
                   "@type": "Service",
-                  "name": "Makkah to Madinah Private Transfer"
+                  "name": "Intercity Taxi Between Saudi Cities"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Umrah Transfers: Jeddah, Makkah and Madinah"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "GCC Cross-Border Taxi from Riyadh"
                 }
               }
             ]
